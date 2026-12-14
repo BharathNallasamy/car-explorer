@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: 'ApexGear Car Explorer — Vehicle Generations & Trims',
   description:
     'Browse car brands, model release timelines, generations, engine variants, and multi-angle reference photos.',
+  icons: {
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
+    shortcut: '/favicon.svg',
+  },
 };
 
 const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/shop';
