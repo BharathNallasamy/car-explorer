@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
+import { Inter } from 'next/font/google';
 import Link from 'next/link';
 import { Car, ExternalLink } from 'lucide-react';
 import './globals.css';
+
+const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: 'ApexGear Car Explorer — Vehicle Generations & Trims',
@@ -22,7 +25,7 @@ const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/sh
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className="flex min-h-dvh flex-col bg-carbon-950 text-slate-100 antialiased">
+      <body className={`${inter.className} flex min-h-dvh flex-col bg-carbon-950 text-slate-100 antialiased`}>
         <header className="sticky top-0 z-40 border-b border-carbon-700/80 bg-carbon-950/90 backdrop-blur">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
             <div className="flex items-center gap-6">
