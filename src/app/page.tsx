@@ -3,7 +3,12 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { Car } from 'lucide-react';
-import { getCarMakes, getDistinctCountries, searchCarModels } from '@/lib/cars-data';
+import {
+  getCarMakes,
+  getDistinctCountries,
+  searchCarModels,
+  withBasePath,
+} from '@/lib/cars-data';
 import { SelectField } from '@/components/ui/SelectField';
 import { VehicleSearchBox } from '@/components/cars/VehicleSearchBox';
 
@@ -110,7 +115,7 @@ export default function CarsDirectoryPage() {
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-carbon-800 text-brand-500 group-hover:bg-brand-600 group-hover:text-white">
                   {make.logoUrl ? (
                     <img
-                      src={make.logoUrl}
+                      src={withBasePath(make.logoUrl)}
                       alt={make.name}
                       className="h-7 w-7 object-contain"
                     />

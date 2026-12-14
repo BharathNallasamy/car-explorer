@@ -6,17 +6,18 @@ import './globals.css';
 
 const inter = Inter({ subsets: ['latin'] });
 
+const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/shop';
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 export const metadata: Metadata = {
   title: 'ApexGear Car Explorer — Vehicle Generations & Trims',
   description:
     'Browse car brands, model release timelines, generations, engine variants, and multi-angle reference photos.',
   icons: {
-    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
-    shortcut: '/favicon.svg',
+    icon: [{ url: `${BASE_PATH}/favicon.svg`, type: 'image/svg+xml' }],
+    shortcut: `${BASE_PATH}/favicon.svg`,
   },
 };
-
-const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/shop';
 
 /**
  * Root layout for the standalone Car Explorer application with dark carbon styling

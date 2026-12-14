@@ -22,6 +22,33 @@ interface RawMake extends CarMake {
 const catalog = rawCatalog as { makes: RawMake[] };
 
 /**
+ * Prefixes local asset paths (starting with '/') with NEXT_PUBLIC_BASE_PATH
+ * so images and icons resolve correctly on GitHub Pages subpaths.
+ */
+export function withBasePath(assetPath?: string | null): string {
+  if (!assetPath) return '';
+  if (!assetPath.startsWith('/')) return assetPath;
+  const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
+  return `${base}${assetPath}`;
+}
+
+/**
+ * Returns all make slugs for static route generation (`generateStaticParams`).
+ */
+export function getAllMakeSlugs(): string[] {
+  return catalog.makes.map((m) => m.slug);
+}
+
+/**
+ * Returns all make + model slug pairs for static route generation (`generateStaticParams`).
+ */
+export function getAllModelParams(): Array<{ make: string; model: string }> {
+  return catalog.makes.flatMap((make) =>
+    make.models.map((model) => ({ make: make.slug, model: model.slug }))
+  );
+}
+
+/**
  * Returns all distinct countries present across active car makes, sorted alphabetically.
  */
 export function getDistinctCountries(): string[] {
