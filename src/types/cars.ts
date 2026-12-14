@@ -1,0 +1,83 @@
+export type BodyType =
+  | 'HATCHBACK'
+  | 'SEDAN'
+  | 'SUV'
+  | 'MUV'
+  | 'COUPE'
+  | 'CONVERTIBLE'
+  | 'WAGON'
+  | 'PICKUP'
+  | 'VAN'
+  | 'OTHER';
+
+export type FuelType =
+  | 'PETROL'
+  | 'DIESEL'
+  | 'CNG'
+  | 'HYBRID'
+  | 'PLUGIN_HYBRID'
+  | 'ELECTRIC';
+
+export interface CarMake {
+  id: string;
+  name: string;
+  slug: string;
+  logo?: string | null;
+  logoUrl?: string | null;
+  country?: string | null;
+  description?: string | null;
+  _count?: { models: number };
+}
+
+export interface CarModelSummary {
+  id: string;
+  makeId: string;
+  name: string;
+  slug: string;
+  bodyType?: BodyType | null;
+  segment?: string | null;
+  description?: string | null;
+  firstReleaseYear?: number | null;
+  lastReleaseYear?: number | null;
+  heroImageUrl?: string | null;
+  _count?: { generations: number; years: number };
+}
+
+export interface CarImage {
+  id: string;
+  url: string;
+  thumbUrl?: string | null;
+  altText: string;
+  type: string;
+  credit?: string | null;
+  licence?: string | null;
+  sourceUrl?: string | null;
+}
+
+export interface CarGeneration {
+  id: string;
+  name: string;
+  code?: string | null;
+  startYear: number;
+  endYear?: number | null;
+  launchDate?: string | null;
+  isFacelift: boolean;
+  fuelTypes: FuelType[];
+  description?: string | null;
+  images: CarImage[];
+  variants?: CarYearVariant[];
+}
+
+export interface CarYearVariant {
+  id: string;
+  year: number;
+  trim: string;
+  generationId?: string | null;
+}
+
+export interface CarModelDetail extends CarModelSummary {
+  make: CarMake;
+  generations: CarGeneration[];
+  images: CarImage[];
+  years: CarYearVariant[];
+}

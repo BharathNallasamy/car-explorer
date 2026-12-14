@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0a0d12;
+  color: #f8fafc;
+  min-block-size: 100dvh;
+}
+
+.media-frame {
+  aspect-ratio: 4 / 3;
+  inline-size: 100%;
+  overflow: hidden;
+}
+
+.media-frame > img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
