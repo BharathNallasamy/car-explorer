@@ -555,7 +555,7 @@ export function CarModelDetailClient({
           >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="flex max-h-[92dvh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-carbon-700 bg-carbon-900 shadow-2xl"
+              className="flex max-h-[90dvh] w-[calc(100vw-1.25rem)] max-w-4xl flex-col overflow-hidden rounded-2xl border border-carbon-700 bg-carbon-900 shadow-2xl"
             >
               <div className="flex shrink-0 items-center justify-between gap-3 border-b border-carbon-800 px-4 py-3 sm:px-5 sm:py-3.5">
                 <div className="min-w-0">
@@ -576,11 +576,11 @@ export function CarModelDetailClient({
                 </button>
               </div>
 
-              <div className="relative flex min-h-0 flex-1 items-center justify-center bg-carbon-950">
+              <div className="relative flex min-h-0 flex-1 items-center justify-center bg-carbon-950 p-2 sm:p-0">
                 <img
                   src={withBasePath(currentModalImg.url)}
                   alt={currentModalImg.altText}
-                  className="max-h-[54dvh] w-full object-contain sm:max-h-[65dvh]"
+                  className="max-h-[50dvh] w-auto max-w-full object-contain sm:max-h-[62dvh]"
                 />
 
                 {modalImages.length > 1 && (
