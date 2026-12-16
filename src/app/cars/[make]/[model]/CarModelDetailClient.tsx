@@ -551,15 +551,15 @@ export function CarModelDetailClient({
             aria-modal="true"
             aria-label={`${model.make.name} ${model.name} ${modalGen.name} gallery`}
             onClick={() => setModalGen(null)}
-            className="fixed inset-0 z-[100] !mt-0 flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+            className="fixed inset-0 z-[100] !mt-0 flex items-center justify-center bg-black/85 p-2.5 backdrop-blur-sm sm:p-4"
           >
             <div
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-4xl overflow-hidden rounded-2xl border border-carbon-700 bg-carbon-900 shadow-2xl"
+              className="flex max-h-[92dvh] w-full max-w-4xl flex-col overflow-hidden rounded-2xl border border-carbon-700 bg-carbon-900 shadow-2xl"
             >
-              <div className="flex items-center justify-between border-b border-carbon-800 px-5 py-3.5">
-                <div>
-                  <h3 className="text-base font-bold text-white">
+              <div className="flex shrink-0 items-center justify-between gap-3 border-b border-carbon-800 px-4 py-3 sm:px-5 sm:py-3.5">
+                <div className="min-w-0">
+                  <h3 className="truncate text-sm font-bold text-white sm:text-base">
                     {model.make.name} {model.name} &mdash; {modalGen.name}
                   </h3>
                   <p className="text-xs text-brand-500">
@@ -570,17 +570,17 @@ export function CarModelDetailClient({
                   type="button"
                   onClick={() => setModalGen(null)}
                   aria-label="Close modal"
-                  className="rounded-lg p-1.5 text-slate-400 hover:bg-carbon-800 hover:text-white"
+                  className="shrink-0 rounded-lg p-1.5 text-slate-400 hover:bg-carbon-800 hover:text-white"
                 >
                   <X className="h-5 w-5" />
                 </button>
               </div>
 
-              <div className="relative flex aspect-video items-center justify-center bg-carbon-950">
+              <div className="relative flex min-h-0 flex-1 items-center justify-center bg-carbon-950">
                 <img
                   src={withBasePath(currentModalImg.url)}
                   alt={currentModalImg.altText}
-                  className="max-h-[65dvh] w-full object-contain"
+                  className="max-h-[54dvh] w-full object-contain sm:max-h-[65dvh]"
                 />
 
                 {modalImages.length > 1 && (
@@ -593,9 +593,9 @@ export function CarModelDetailClient({
                         )
                       }
                       aria-label="Previous image"
-                      className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-carbon-950/85 p-2.5 text-white ring-1 ring-white/10 transition-colors hover:bg-brand-600"
+                      className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full bg-carbon-950/85 p-1.5 text-white ring-1 ring-white/10 transition-colors hover:bg-brand-600 sm:left-3 sm:p-2.5"
                     >
-                      <ChevronLeft className="h-5 w-5" />
+                      <ChevronLeft className="h-4 w-4 sm:h-5 sm:w-5" />
                     </button>
                     <button
                       type="button"
@@ -603,15 +603,15 @@ export function CarModelDetailClient({
                         setModalImgIdx((i) => (i + 1) % modalImages.length)
                       }
                       aria-label="Next image"
-                      className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-carbon-950/85 p-2.5 text-white ring-1 ring-white/10 transition-colors hover:bg-brand-600"
+                      className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full bg-carbon-950/85 p-1.5 text-white ring-1 ring-white/10 transition-colors hover:bg-brand-600 sm:right-3 sm:p-2.5"
                     >
-                      <ChevronRight className="h-5 w-5" />
+                      <ChevronRight className="h-4 w-4 sm:h-5 sm:w-5" />
                     </button>
                   </>
                 )}
               </div>
 
-              <div className="space-y-3 border-t border-carbon-800 px-5 py-3.5">
+              <div className="shrink-0 space-y-2.5 border-t border-carbon-800 px-4 py-3 sm:space-y-3 sm:px-5 sm:py-3.5">
                 {modalImages.length > 1 && (
                   <div className="flex gap-2 overflow-x-auto pb-1">
                     {modalImages.map((img, idx) => (
@@ -619,7 +619,7 @@ export function CarModelDetailClient({
                         key={img.id}
                         type="button"
                         onClick={() => setModalImgIdx(idx)}
-                        className={`h-14 w-20 shrink-0 overflow-hidden rounded-lg border transition-all ${
+                        className={`h-11 w-16 shrink-0 overflow-hidden rounded-lg border transition-all sm:h-14 sm:w-20 ${
                           idx === modalImgIdx
                             ? 'border-brand-500 ring-2 ring-brand-500/30'
                             : 'border-carbon-700 opacity-65 hover:opacity-100'
@@ -636,9 +636,9 @@ export function CarModelDetailClient({
                 )}
 
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
-                  <span>{currentModalImg.altText}</span>
+                  <span className="truncate">{currentModalImg.altText}</span>
                   {modalImages.length > 1 && (
-                    <span className="font-medium text-slate-300">
+                    <span className="shrink-0 font-medium text-slate-300">
                       {modalImgIdx + 1} / {modalImages.length}
                     </span>
                   )}
