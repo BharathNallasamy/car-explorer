@@ -472,24 +472,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wepq0145vpvslkil4e02",
-              "modelId": "cmx97wepn0141vpvsdb0dy9cr",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2008,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Refined TFSI executive sedan with Virtual Cockpit.",
-              "createdAt": "2026-12-04T16:48:12.159Z",
-              "updatedAt": "2026-12-04T16:56:12.267Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv2ms029qvppwjf3vuzbn",
               "modelId": "cmx97wepn0141vpvsdb0dy9cr",
               "name": "B8",
@@ -505,6 +487,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:39:02.548Z",
               "updatedAt": "2026-12-05T01:39:02.548Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97wepq0145vpvslkil4e02",
+              "modelId": "cmx97wepn0141vpvsdb0dy9cr",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2008,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Refined TFSI executive sedan with Virtual Cockpit.",
+              "createdAt": "2026-12-04T16:48:12.159Z",
+              "updatedAt": "2026-12-04T16:56:12.267Z",
               "images": [],
               "variants": []
             },
@@ -1410,6 +1410,24 @@
           ],
           "generations": [
             {
+              "id": "cmx97wewo015nvpvsm3j4jpo2",
+              "modelId": "cmx97wewl015jvpvs3jbin31i",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2009,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "All-round quattro luxury SUV.",
+              "createdAt": "2026-12-04T16:48:12.408Z",
+              "updatedAt": "2026-12-04T16:56:12.523Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qv31p02c4vppwdyrtaqu3",
               "modelId": "cmx97wewl015jvpvs3jbin31i",
               "name": "1st Gen",
@@ -1425,24 +1443,6 @@
               "description": null,
               "createdAt": "2026-12-05T01:39:03.086Z",
               "updatedAt": "2026-12-05T01:39:03.086Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx97wewo015nvpvsm3j4jpo2",
-              "modelId": "cmx97wewl015jvpvs3jbin31i",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2009,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "All-round quattro luxury SUV.",
-              "createdAt": "2026-12-04T16:48:12.408Z",
-              "updatedAt": "2026-12-04T16:56:12.523Z",
               "images": [],
               "variants": []
             },
@@ -1764,6 +1764,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986pm901pvvp7sa559uh39",
+              "modelId": "cmx986pm601prvp7s8pjlpjql",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2020,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Sporty flagship SUV-coupe.",
+              "createdAt": "2026-12-04T16:56:12.850Z",
+              "updatedAt": "2026-12-04T16:56:12.850Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qv37k02d4vppwltw5oj5q",
               "modelId": "cmx986pm601prvp7s8pjlpjql",
               "name": "All generations",
@@ -1823,24 +1841,6 @@
                   "generationId": "cmx9qv37k02d4vppwltw5oj5q"
                 }
               ]
-            },
-            {
-              "id": "cmx986pm901pvvp7sa559uh39",
-              "modelId": "cmx986pm601prvp7s8pjlpjql",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Sporty flagship SUV-coupe.",
-              "createdAt": "2026-12-04T16:56:12.850Z",
-              "updatedAt": "2026-12-04T16:56:12.850Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -2973,6 +2973,25 @@
           ],
           "generations": [
             {
+              "id": "cmx97s4db00idvppkgp13sr6k",
+              "modelId": "cmx97s4d800i9vppkzcaqdg3x",
+              "name": "7th Gen (G28)",
+              "code": "G28",
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Extra rear legroom tailored for India.",
+              "createdAt": "2026-12-04T16:44:52.127Z",
+              "updatedAt": "2026-12-04T16:56:10.184Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quztv01uwvppwn2k9ygwy",
               "modelId": "cmx97s4d800i9vppkzcaqdg3x",
               "name": "All generations",
@@ -3026,25 +3045,6 @@
                   "generationId": "cmx9quztv01uwvppwn2k9ygwy"
                 }
               ]
-            },
-            {
-              "id": "cmx97s4db00idvppkgp13sr6k",
-              "modelId": "cmx97s4d800i9vppkzcaqdg3x",
-              "name": "7th Gen (G28)",
-              "code": "G28",
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Extra rear legroom tailored for India.",
-              "createdAt": "2026-12-04T16:44:52.127Z",
-              "updatedAt": "2026-12-04T16:56:10.184Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -3118,6 +3118,24 @@
           ],
           "generations": [
             {
+              "id": "cmx97we3800znvpvsso7pf4rm",
+              "modelId": "cmx97we3400zjvpvslvi5dt2a",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2003,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Long-wheelbase LWB executive business sedan.",
+              "createdAt": "2026-12-04T16:48:11.348Z",
+              "updatedAt": "2026-12-04T16:56:10.505Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quzwa01vavppwowh5v80o",
               "modelId": "cmx97we3400zjvpvslvi5dt2a",
               "name": "E60",
@@ -3134,24 +3152,6 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:59.003Z",
               "updatedAt": "2026-12-05T01:38:59.003Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx97we3800znvpvsso7pf4rm",
-              "modelId": "cmx97we3400zjvpvslvi5dt2a",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2003,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Long-wheelbase LWB executive business sedan.",
-              "createdAt": "2026-12-04T16:48:11.348Z",
-              "updatedAt": "2026-12-04T16:56:10.505Z",
               "images": [],
               "variants": []
             },
@@ -4093,24 +4093,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986ob901invp7seuaipnw7",
-              "modelId": "cmx986ob501ijvp7s3qa45aa3",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "ELECTRIC"
-              ],
-              "description": "All-electric compact luxury SAV.",
-              "createdAt": "2026-12-04T16:56:11.158Z",
-              "updatedAt": "2026-12-04T16:56:11.158Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv1030220vppwc8w4l370",
               "modelId": "cmx986ob501ijvp7s3qa45aa3",
               "name": "All generations",
@@ -4149,6 +4131,24 @@
                   "generationId": "cmx9qv1030220vppwc8w4l370"
                 }
               ]
+            },
+            {
+              "id": "cmx986ob901invp7seuaipnw7",
+              "modelId": "cmx986ob501ijvp7s3qa45aa3",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2023,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "ELECTRIC"
+              ],
+              "description": "All-electric compact luxury SAV.",
+              "createdAt": "2026-12-04T16:56:11.158Z",
+              "updatedAt": "2026-12-04T16:56:11.158Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -4476,26 +4476,6 @@
               ]
             },
             {
-              "id": "cmx97s4fj00itvppk4fggkmog",
-              "modelId": "cmx97s4fg00ipvppkamayfx47",
-              "name": "3rd Gen (U11)",
-              "code": "U11",
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL",
-                "ELECTRIC"
-              ],
-              "description": "Includes iX1 electric variant.",
-              "createdAt": "2026-12-04T16:44:52.207Z",
-              "updatedAt": "2026-12-04T16:56:10.303Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv01l01wqvppwf24o5eq4",
               "modelId": "cmx97s4fg00ipvppkamayfx47",
               "name": "U11",
@@ -4535,6 +4515,26 @@
                   "generationId": "cmx9qv01l01wqvppwf24o5eq4"
                 }
               ]
+            },
+            {
+              "id": "cmx97s4fj00itvppk4fggkmog",
+              "modelId": "cmx97s4fg00ipvppkamayfx47",
+              "name": "3rd Gen (U11)",
+              "code": "U11",
+              "startYear": 2023,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL",
+                "ELECTRIC"
+              ],
+              "description": "Includes iX1 electric variant.",
+              "createdAt": "2026-12-04T16:44:52.207Z",
+              "updatedAt": "2026-12-04T16:56:10.303Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -4615,25 +4615,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9qv04p01x0vppwo1sw7das",
-              "modelId": "cmx97we5r0101vpvsejyapeer",
-              "name": "F25",
-              "code": null,
-              "startYear": 2011,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:59.306Z",
-              "updatedAt": "2026-12-05T01:38:59.306Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx97we5v0105vpvspfsx1gkx",
               "modelId": "cmx97we5r0101vpvsejyapeer",
               "name": "Current Generation",
@@ -4649,6 +4630,25 @@
               "description": "xDrive AWD luxury SUV.",
               "createdAt": "2026-12-04T16:48:11.443Z",
               "updatedAt": "2026-12-04T16:56:10.605Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9qv04p01x0vppwo1sw7das",
+              "modelId": "cmx97we5r0101vpvsejyapeer",
+              "name": "F25",
+              "code": null,
+              "startYear": 2011,
+              "endYear": 2017,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:59.306Z",
+              "updatedAt": "2026-12-05T01:38:59.306Z",
               "images": [],
               "variants": []
             },
@@ -4933,25 +4933,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97we8r010nvpvsgcrylf1p",
-              "modelId": "cmx97we8n010jvpvst6cp5i4e",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2007,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Flagship luxury SAV with air suspension.",
-              "createdAt": "2026-12-04T16:48:11.547Z",
-              "updatedAt": "2026-12-04T16:56:10.708Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv0aa01y0vppw4jlbeya3",
               "modelId": "cmx97we8n010jvpvst6cp5i4e",
               "name": "E70",
@@ -4967,6 +4948,25 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:59.506Z",
               "updatedAt": "2026-12-05T01:38:59.506Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97we8r010nvpvsgcrylf1p",
+              "modelId": "cmx97we8n010jvpvst6cp5i4e",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2007,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Flagship luxury SAV with air suspension.",
+              "createdAt": "2026-12-04T16:48:11.547Z",
+              "updatedAt": "2026-12-04T16:56:10.708Z",
               "images": [],
               "variants": []
             },
@@ -6875,90 +6875,729 @@
           "description": "Status: Discontinued • Fuel: PETROL • Brand exited India; cars still on road",
           "firstReleaseYear": 2014,
           "lastReleaseYear": 2022,
-          "heroImageUrl": "/cars/datsun-go.webp",
+          "heroImageUrl": "/cars/datsun-go-1st-gen-front-34.webp",
           "isActive": true,
-          "images": [
-            {
-              "id": "cmx9quz8w01sdvppwo9a8nkpe",
-              "modelId": "cmx9quz8v01sbvppwrya9chgd",
-              "generationId": null,
-              "vehicleYearId": null,
-              "url": "/cars/datsun-go.webp",
-              "thumbUrl": "/cars/datsun-go-thumb.webp",
-              "altText": "Datsun GO",
-              "type": "HERO",
-              "sortOrder": 0,
-              "width": 1200,
-              "height": 750,
-              "credit": "ApexGear Studio",
-              "licence": "CC0-1.0 / Own Asset",
-              "sourceUrl": null,
-              "createdAt": "2026-12-05T01:38:58.161Z"
-            }
-          ],
+          "images": [],
           "generations": [
             {
-              "id": "cmx9quz8y01sfvppwj1ay45n5",
+              "id": "cmxqck3ie0005vpb8kq1rryy6",
               "modelId": "cmx9quz8v01sbvppwrya9chgd",
-              "name": "All generations",
-              "code": null,
+              "name": "DATSUN GO 1ST GEN",
+              "code": "HR12DE",
               "startYear": 2014,
-              "endYear": 2022,
-              "launchDate": null,
+              "endYear": 2018,
+              "launchDate": "2014-03-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:58.162Z",
-              "updatedAt": "2026-12-05T01:38:58.162Z",
-              "images": [],
+              "description": "03.2014 - 08.2018 • 1.2 L Petrol Hatchback (BS4, HR12DE, 68 h.p.).",
+              "createdAt": "2026-12-16T16:30:40.839Z",
+              "updatedAt": "2026-12-16T16:30:40.839Z",
+              "images": [
+                {
+                  "id": "cmxqck3qk000dvpb8hp34v62j",
+                  "modelId": null,
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-front-34.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-front-34-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN - DATSUN GO 1ST GEN - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:41.132Z"
+                },
+                {
+                  "id": "cmxqck3y1000fvpb8alxlmv8u",
+                  "modelId": null,
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-front.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-front-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN - DATSUN GO 1ST GEN - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:41.402Z"
+                },
+                {
+                  "id": "cmxqck44j000hvpb8cnscvllt",
+                  "modelId": null,
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-rear.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-rear-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN - DATSUN GO 1ST GEN - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:41.635Z"
+                },
+                {
+                  "id": "cmxqck4b5000jvpb8g2fm8haj",
+                  "modelId": null,
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-left.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-left-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN - DATSUN GO 1ST GEN - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:41.874Z"
+                },
+                {
+                  "id": "cmxqck4hy000lvpb8ewu8l7xl",
+                  "modelId": null,
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-right.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-right-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN - DATSUN GO 1ST GEN - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:42.118Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx9quz9001slvppwwpn64tzc",
+                  "id": "cmxqck3ip0007vpb857u2hgke",
                   "modelId": "cmx9quz8v01sbvppwrya9chgd",
-                  "year": 2022,
-                  "trim": "Standard",
-                  "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+                  "year": 2014,
+                  "trim": "1.2L A MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6"
                 },
                 {
-                  "id": "cmx9quz8z01sjvppwd56v0vtg",
+                  "id": "cmxqck3jm0009vpb8ayrl8m5r",
                   "modelId": "cmx9quz8v01sbvppwrya9chgd",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+                  "year": 2014,
+                  "trim": "1.2L D MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6"
                 },
                 {
-                  "id": "cmx9quz8y01shvppw9ou7h1su",
+                  "id": "cmxqck3jq000bvpb8csuiyvuy",
                   "modelId": "cmx9quz8v01sbvppwrya9chgd",
-                  "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+                  "year": 2014,
+                  "trim": "1.2L T MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqck3ie0005vpb8kq1rryy6"
+                }
+              ]
+            },
+            {
+              "id": "cmxqck4i2000nvpb8hmagozub",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "name": "DATSUN GO 1ST GEN F/L",
+              "code": "HR12DE",
+              "startYear": 2018,
+              "endYear": 2020,
+              "launchDate": "2018-09-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "09.2018 - 04.2020 • 1.2 L Petrol Hatchback (BS4, HR12DE, 67 h.p.).",
+              "createdAt": "2026-12-16T16:30:42.123Z",
+              "updatedAt": "2026-12-16T16:30:42.123Z",
+              "images": [
+                {
+                  "id": "cmxqck4ph0013vpb832w7426g",
+                  "modelId": null,
+                  "generationId": "cmxqck4i2000nvpb8hmagozub",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-fl-front-34.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-fl-front-34-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN F/L - DATSUN GO 1ST GEN F/L - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:42.389Z"
+                },
+                {
+                  "id": "cmxqck4wr0015vpb8fzemzpen",
+                  "modelId": null,
+                  "generationId": "cmxqck4i2000nvpb8hmagozub",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-fl-front.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-fl-front-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN F/L - DATSUN GO 1ST GEN F/L - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:42.651Z"
+                },
+                {
+                  "id": "cmxqck53m0017vpb8jzw29hbi",
+                  "modelId": null,
+                  "generationId": "cmxqck4i2000nvpb8hmagozub",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-fl-rear.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-fl-rear-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN F/L - DATSUN GO 1ST GEN F/L - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:42.899Z"
+                },
+                {
+                  "id": "cmxqck5a10019vpb8t46koq5e",
+                  "modelId": null,
+                  "generationId": "cmxqck4i2000nvpb8hmagozub",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-fl-left.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-fl-left-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN F/L - DATSUN GO 1ST GEN F/L - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:43.129Z"
+                },
+                {
+                  "id": "cmxqck5gn001bvpb832isnvpl",
+                  "modelId": null,
+                  "generationId": "cmxqck4i2000nvpb8hmagozub",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-1st-gen-fl-right.webp",
+                  "thumbUrl": "/cars/datsun-go-1st-gen-fl-right-thumb.webp",
+                  "altText": "DATSUN GO 1ST GEN F/L - DATSUN GO 1ST GEN F/L - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:30:43.368Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "cmxqck4i5000pvpb8cg1vh5qo",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L A MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4i8000rvpb8k08yw4f2",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L A(O) MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4ia000tvpb8l6m62sc6",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L D MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4id000vvpb8hyuhzn6b",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L T CVT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4if000xvpb8le1peqs9",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L T MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4ih000zvpb86zskg8ky",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L T(O) CVT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
+                },
+                {
+                  "id": "cmxqck4ij0011vpb87qx1g5m9",
+                  "modelId": "cmx9quz8v01sbvppwrya9chgd",
+                  "year": 2018,
+                  "trim": "1.2L T(O) MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+                  "generationId": "cmxqck4i2000nvpb8hmagozub"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx9quz9001slvppwwpn64tzc",
+              "id": "cmxqck4i5000pvpb8cg1vh5qo",
               "modelId": "cmx9quz8v01sbvppwrya9chgd",
-              "year": 2022,
-              "trim": "Standard",
-              "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+              "year": 2018,
+              "trim": "1.2L A MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
             },
             {
-              "id": "cmx9quz8z01sjvppwd56v0vtg",
+              "id": "cmxqck4i8000rvpb8k08yw4f2",
               "modelId": "cmx9quz8v01sbvppwrya9chgd",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+              "year": 2018,
+              "trim": "1.2L A(O) MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
             },
             {
-              "id": "cmx9quz8y01shvppw9ou7h1su",
+              "id": "cmxqck4ia000tvpb8l6m62sc6",
               "modelId": "cmx9quz8v01sbvppwrya9chgd",
-              "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quz8y01sfvppwj1ay45n5"
+              "year": 2018,
+              "trim": "1.2L D MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
+            },
+            {
+              "id": "cmxqck4id000vvpb8hyuhzn6b",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2018,
+              "trim": "1.2L T CVT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
+            },
+            {
+              "id": "cmxqck4if000xvpb8le1peqs9",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2018,
+              "trim": "1.2L T MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
+            },
+            {
+              "id": "cmxqck4ih000zvpb86zskg8ky",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2018,
+              "trim": "1.2L T(O) CVT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
+            },
+            {
+              "id": "cmxqck4ij0011vpb87qx1g5m9",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2018,
+              "trim": "1.2L T(O) MT | Petrol | BS4 | 09.2018 - 04.2020 | 67 h.p. | HR12DE",
+              "generationId": "cmxqck4i2000nvpb8hmagozub"
+            },
+            {
+              "id": "cmxqck3ip0007vpb857u2hgke",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2014,
+              "trim": "1.2L A MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqck3ie0005vpb8kq1rryy6"
+            },
+            {
+              "id": "cmxqck3jm0009vpb8ayrl8m5r",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2014,
+              "trim": "1.2L D MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqck3ie0005vpb8kq1rryy6"
+            },
+            {
+              "id": "cmxqck3jq000bvpb8csuiyvuy",
+              "modelId": "cmx9quz8v01sbvppwrya9chgd",
+              "year": 2014,
+              "trim": "1.2L T MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqck3ie0005vpb8kq1rryy6"
+            }
+          ]
+        },
+        {
+          "id": "cmxqcr3qy0003vp2wtjywf823",
+          "makeId": "cmx9quz6h01s9vppw7hqsdcpt",
+          "name": "GO+",
+          "slug": "go-plus",
+          "bodyType": "MUV",
+          "segment": null,
+          "description": null,
+          "firstReleaseYear": 2015,
+          "lastReleaseYear": null,
+          "heroImageUrl": "/cars/datsun-go-plus-1st-gen-front-34.webp",
+          "isActive": true,
+          "images": [],
+          "generations": [
+            {
+              "id": "cmxqd4h1t0005vp40d0b13pgg",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "name": "DATSUN GO+ 1ST GEN",
+              "code": "HR12DE",
+              "startYear": 2015,
+              "endYear": 2018,
+              "launchDate": "2015-01-01T00:00:00.000Z",
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "01.2015 - 09.2018 • 1.2 L Petrol MPV (BS4, HR12DE, 68 h.p.).",
+              "createdAt": "2026-12-16T16:46:31.505Z",
+              "updatedAt": "2026-12-16T16:46:31.505Z",
+              "images": [
+                {
+                  "id": "cmxqd4h82000dvp40reiuhlp8",
+                  "modelId": null,
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-front-34.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-front-34-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN - DATSUN GO+ 1ST GEN - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:31.730Z"
+                },
+                {
+                  "id": "cmxqd4hdu000fvp40xin0v4x5",
+                  "modelId": null,
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-front.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-front-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN - DATSUN GO+ 1ST GEN - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:31.938Z"
+                },
+                {
+                  "id": "cmxqd4hjj000hvp40xwdy9j3y",
+                  "modelId": null,
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-rear.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-rear-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN - DATSUN GO+ 1ST GEN - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:32.143Z"
+                },
+                {
+                  "id": "cmxqd4hp0000jvp408wy22tgb",
+                  "modelId": null,
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-left.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-left-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN - DATSUN GO+ 1ST GEN - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:32.340Z"
+                },
+                {
+                  "id": "cmxqd4hup000lvp40pdhd91rs",
+                  "modelId": null,
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-right.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-right-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN - DATSUN GO+ 1ST GEN - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:32.545Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "cmxqd4h210007vp40kxxdqbf3",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2015,
+                  "trim": "1.2L A | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg"
+                },
+                {
+                  "id": "cmxqd4h250009vp40nia8n177",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2015,
+                  "trim": "1.2L D | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg"
+                },
+                {
+                  "id": "cmxqd4h27000bvp40uzm294bn",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2015,
+                  "trim": "1.2L T | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4h1t0005vp40d0b13pgg"
+                }
+              ]
+            },
+            {
+              "id": "cmxqd4hus000nvp40j8w032gk",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "name": "DATSUN GO+ 1ST GEN F/L",
+              "code": "HR12DE",
+              "startYear": 2018,
+              "endYear": 2020,
+              "launchDate": "2018-10-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "10.2018 - 04.2020 • 1.2 L Petrol MPV (BS4, HR12DE, 68 h.p.).",
+              "createdAt": "2026-12-16T16:46:32.549Z",
+              "updatedAt": "2026-12-16T16:46:32.549Z",
+              "images": [
+                {
+                  "id": "cmxqd4i190013vp40v35j8zha",
+                  "modelId": null,
+                  "generationId": "cmxqd4hus000nvp40j8w032gk",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-fl-front-34.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-fl-front-34-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN F/L - DATSUN GO+ 1ST GEN F/L - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:32.781Z"
+                },
+                {
+                  "id": "cmxqd4i5c0015vp40xu0o361f",
+                  "modelId": null,
+                  "generationId": "cmxqd4hus000nvp40j8w032gk",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-fl-front.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-fl-front-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN F/L - DATSUN GO+ 1ST GEN F/L - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:32.928Z"
+                },
+                {
+                  "id": "cmxqd4iat0017vp40q6o7eouu",
+                  "modelId": null,
+                  "generationId": "cmxqd4hus000nvp40j8w032gk",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-fl-rear.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-fl-rear-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN F/L - DATSUN GO+ 1ST GEN F/L - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:33.125Z"
+                },
+                {
+                  "id": "cmxqd4igs0019vp40531ynb2a",
+                  "modelId": null,
+                  "generationId": "cmxqd4hus000nvp40j8w032gk",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-fl-left.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-fl-left-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN F/L - DATSUN GO+ 1ST GEN F/L - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:33.340Z"
+                },
+                {
+                  "id": "cmxqd4img001bvp407dmuj6ci",
+                  "modelId": null,
+                  "generationId": "cmxqd4hus000nvp40j8w032gk",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-go-plus-1st-gen-fl-right.webp",
+                  "thumbUrl": "/cars/datsun-go-plus-1st-gen-fl-right-thumb.webp",
+                  "altText": "DATSUN GO+ 1ST GEN F/L - DATSUN GO+ 1ST GEN F/L - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:46:33.544Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "cmxqd4huv000pvp407nnk766d",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L A MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4hux000rvp40rdowvbff",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L A(O) MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4huz000tvp40owt42zx8",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L D MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4hv2000vvp40sq89z5ii",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L T CVT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4hv4000xvp40nb94plfh",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L T MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4hv6000zvp40n6kax1xs",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L T(O) CVT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                },
+                {
+                  "id": "cmxqd4hv80011vp40fuchy0b5",
+                  "modelId": "cmxqcr3qy0003vp2wtjywf823",
+                  "year": 2018,
+                  "trim": "1.2L T(O) MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+                  "generationId": "cmxqd4hus000nvp40j8w032gk"
+                }
+              ]
+            }
+          ],
+          "years": [
+            {
+              "id": "cmxqd4huv000pvp407nnk766d",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L A MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4hux000rvp40rdowvbff",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L A(O) MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4huz000tvp40owt42zx8",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L D MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4hv2000vvp40sq89z5ii",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L T CVT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4hv4000xvp40nb94plfh",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L T MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4hv6000zvp40n6kax1xs",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L T(O) CVT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4hv80011vp40fuchy0b5",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2018,
+              "trim": "1.2L T(O) MT | Petrol | BS4 | 10.2018 - 04.2020 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4hus000nvp40j8w032gk"
+            },
+            {
+              "id": "cmxqd4h210007vp40kxxdqbf3",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2015,
+              "trim": "1.2L A | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4h1t0005vp40d0b13pgg"
+            },
+            {
+              "id": "cmxqd4h250009vp40nia8n177",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2015,
+              "trim": "1.2L D | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4h1t0005vp40d0b13pgg"
+            },
+            {
+              "id": "cmxqd4h27000bvp40uzm294bn",
+              "modelId": "cmxqcr3qy0003vp2wtjywf823",
+              "year": 2015,
+              "trim": "1.2L T | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
+              "generationId": "cmxqd4h1t0005vp40d0b13pgg"
             }
           ]
         },
@@ -6972,90 +7611,431 @@
           "description": "Status: Discontinued • Fuel: PETROL • Brand exited India; cars still on road",
           "firstReleaseYear": 2016,
           "lastReleaseYear": 2022,
-          "heroImageUrl": "/cars/datsun-redi-go.webp",
+          "heroImageUrl": "/cars/datsun-redi-go-1st-gen-front-34.webp",
           "isActive": true,
-          "images": [
-            {
-              "id": "cmx9quzbb01spvppwv4w1v3dm",
-              "modelId": "cmx9quzb901snvppwwsz3h78n",
-              "generationId": null,
-              "vehicleYearId": null,
-              "url": "/cars/datsun-redi-go.webp",
-              "thumbUrl": "/cars/datsun-redi-go-thumb.webp",
-              "altText": "Datsun redi-GO",
-              "type": "HERO",
-              "sortOrder": 0,
-              "width": 1200,
-              "height": 750,
-              "credit": "ApexGear Studio",
-              "licence": "CC0-1.0 / Own Asset",
-              "sourceUrl": null,
-              "createdAt": "2026-12-05T01:38:58.248Z"
-            }
-          ],
+          "images": [],
           "generations": [
             {
-              "id": "cmx9quzbc01srvppw16q1kcvj",
+              "id": "cmxqdiwrl0005vp1gvi4mz2mg",
               "modelId": "cmx9quzb901snvppwwsz3h78n",
-              "name": "All generations",
-              "code": null,
+              "name": "DATSUN REDI GO 1ST GEN",
+              "code": "B4A / B4D",
               "startYear": 2016,
-              "endYear": 2022,
-              "launchDate": null,
+              "endYear": 2020,
+              "launchDate": "2016-04-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:58.249Z",
-              "updatedAt": "2026-12-05T01:38:58.249Z",
-              "images": [],
+              "description": "04.2016 - 04.2020 • 0.8 - 1.0 L Petrol Hatchback (BS4, B4A 54 h.p. / B4D 67 h.p.).",
+              "createdAt": "2026-12-16T16:57:45.058Z",
+              "updatedAt": "2026-12-16T16:57:45.058Z",
+              "images": [
+                {
+                  "id": "cmxqdiwyd000pvp1gd6bq9xk0",
+                  "modelId": null,
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-front-34.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-front-34-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN - DATSUN REDI GO 1ST GEN - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:45.301Z"
+                },
+                {
+                  "id": "cmxqdix2f000rvp1gyn4nwc4z",
+                  "modelId": null,
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-front.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-front-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN - DATSUN REDI GO 1ST GEN - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:45.447Z"
+                },
+                {
+                  "id": "cmxqdix68000tvp1gfh1ecysh",
+                  "modelId": null,
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-rear.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-rear-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN - DATSUN REDI GO 1ST GEN - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:45.584Z"
+                },
+                {
+                  "id": "cmxqdixa9000vvp1g2zagznmz",
+                  "modelId": null,
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-left.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-left-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN - DATSUN REDI GO 1ST GEN - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:45.729Z"
+                },
+                {
+                  "id": "cmxqdixeb000xvp1g6auw9qvg",
+                  "modelId": null,
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-right.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-right-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN - DATSUN REDI GO 1ST GEN - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:45.875Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx9quzbg01sxvppwys4uh8rl",
+                  "id": "cmxqdiwru0007vp1g3dteqc42",
                   "modelId": "cmx9quzb901snvppwwsz3h78n",
-                  "year": 2022,
-                  "trim": "Standard",
-                  "generationId": "cmx9quzbc01srvppw16q1kcvj"
+                  "year": 2016,
+                  "trim": "0.8L A MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
                 },
                 {
-                  "id": "cmx9quzbe01svvppw9o7deijt",
+                  "id": "cmxqdiwrx0009vp1gr6v9cpdz",
                   "modelId": "cmx9quzb901snvppwwsz3h78n",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quzbc01srvppw16q1kcvj"
+                  "year": 2016,
+                  "trim": "0.8L D MT | Petrol | BS4 | 06.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
                 },
                 {
-                  "id": "cmx9quzbd01stvppwvet0omnc",
+                  "id": "cmxqdiwrz000bvp1gyokyx2ur",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "0.8L S MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiws2000dvp1gclndqgm4",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "0.8L S(O) MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiws4000fvp1gdj6xhudp",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "0.8L T MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiwsg000hvp1go1ns11wq",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "0.8L T(O) MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiwsj000jvp1gseiusqx6",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "1.0L S AT | Petrol | BS4 | 04.2016 - 04.2020 | 67 h.p. | B4D",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiwsl000lvp1guy2259nh",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "1.0L T(O) AT | Petrol | BS4 | 04.2016 - 04.2020 | 67 h.p. | B4D",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                },
+                {
+                  "id": "cmxqdiwsn000nvp1ggdvqq6vn",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2016,
+                  "trim": "1.0L T(O) MT | Petrol | BS4 | 06.2016 - 04.2020 | 67 h.p. | B4D",
+                  "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+                }
+              ]
+            },
+            {
+              "id": "cmxqdixef000zvp1gxcn64s10",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "name": "DATSUN REDI GO 1ST GEN F/L",
+              "code": "BR08DE / BR10DE",
+              "startYear": 2020,
+              "endYear": 2022,
+              "launchDate": "2020-05-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "05.2020 - 05.2022 • 0.8 - 1.0 L Petrol Hatchback (BS6, BR08DE 54 h.p. / BR10DE 67 h.p.).",
+              "createdAt": "2026-12-16T16:57:45.880Z",
+              "updatedAt": "2026-12-16T16:57:45.880Z",
+              "images": [
+                {
+                  "id": "cmxqdixkk001dvp1g1kdq6ahz",
+                  "modelId": null,
+                  "generationId": "cmxqdixef000zvp1gxcn64s10",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-fl-front-34.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-fl-front-34-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN F/L - DATSUN REDI GO 1ST GEN F/L - Front 3/4 View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 0,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:46.100Z"
+                },
+                {
+                  "id": "cmxqdixqf001fvp1glgel55gj",
+                  "modelId": null,
+                  "generationId": "cmxqdixef000zvp1gxcn64s10",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-fl-front.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-fl-front-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN F/L - DATSUN REDI GO 1ST GEN F/L - Front View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 1,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:46.311Z"
+                },
+                {
+                  "id": "cmxqdixw9001hvp1g64v704wu",
+                  "modelId": null,
+                  "generationId": "cmxqdixef000zvp1gxcn64s10",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-fl-rear.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-fl-rear-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN F/L - DATSUN REDI GO 1ST GEN F/L - Rear View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 2,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:46.521Z"
+                },
+                {
+                  "id": "cmxqdiy21001jvp1g3w37kxbn",
+                  "modelId": null,
+                  "generationId": "cmxqdixef000zvp1gxcn64s10",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-fl-left.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-fl-left-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN F/L - DATSUN REDI GO 1ST GEN F/L - Left Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 3,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:46.729Z"
+                },
+                {
+                  "id": "cmxqdiy7u001lvp1gdj6sm3ql",
+                  "modelId": null,
+                  "generationId": "cmxqdixef000zvp1gxcn64s10",
+                  "vehicleYearId": null,
+                  "url": "/cars/datsun-redi-go-1st-gen-fl-right.webp",
+                  "thumbUrl": "/cars/datsun-redi-go-1st-gen-fl-right-thumb.webp",
+                  "altText": "DATSUN REDI GO 1ST GEN F/L - DATSUN REDI GO 1ST GEN F/L - Right Side View",
+                  "type": "EXTERIOR",
+                  "sortOrder": 4,
+                  "width": 1024,
+                  "height": 768,
+                  "credit": "User Uploaded",
+                  "licence": "User Provided",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-16T16:57:46.938Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "cmxqdixei0011vp1gtw3cj159",
                   "modelId": "cmx9quzb901snvppwwsz3h78n",
                   "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quzbc01srvppw16q1kcvj"
+                  "trim": "0.8L A MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
+                },
+                {
+                  "id": "cmxqdixek0013vp1gjlwbom7k",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2020,
+                  "trim": "0.8L D MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
+                },
+                {
+                  "id": "cmxqdixem0015vp1g5lpsl8kl",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2020,
+                  "trim": "0.8L T MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
+                },
+                {
+                  "id": "cmxqdixeo0017vp1gnwn34i7h",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2020,
+                  "trim": "0.8L T(O) MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
+                },
+                {
+                  "id": "cmxqdixeq0019vp1gccefqdxg",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2020,
+                  "trim": "1.0L T(O) AT | Petrol | BS6 | 05.2020 - 05.2022 | 67 h.p. | BR10DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
+                },
+                {
+                  "id": "cmxqdixes001bvp1ge5xhe85e",
+                  "modelId": "cmx9quzb901snvppwwsz3h78n",
+                  "year": 2020,
+                  "trim": "1.0L T(O) MT | Petrol | BS6 | 05.2020 - 05.2022 | 67 h.p. | BR10DE",
+                  "generationId": "cmxqdixef000zvp1gxcn64s10"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx9quzbg01sxvppwys4uh8rl",
-              "modelId": "cmx9quzb901snvppwwsz3h78n",
-              "year": 2022,
-              "trim": "Standard",
-              "generationId": "cmx9quzbc01srvppw16q1kcvj"
-            },
-            {
-              "id": "cmx9quzbe01svvppw9o7deijt",
-              "modelId": "cmx9quzb901snvppwwsz3h78n",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quzbc01srvppw16q1kcvj"
-            },
-            {
-              "id": "cmx9quzbd01stvppwvet0omnc",
+              "id": "cmxqdixei0011vp1gtw3cj159",
               "modelId": "cmx9quzb901snvppwwsz3h78n",
               "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quzbc01srvppw16q1kcvj"
+              "trim": "0.8L A MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdixek0013vp1gjlwbom7k",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2020,
+              "trim": "0.8L D MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdixem0015vp1g5lpsl8kl",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2020,
+              "trim": "0.8L T MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdixeo0017vp1gnwn34i7h",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2020,
+              "trim": "0.8L T(O) MT | Petrol | BS6 | 05.2020 - 05.2022 | 54 h.p. | BR08DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdixeq0019vp1gccefqdxg",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2020,
+              "trim": "1.0L T(O) AT | Petrol | BS6 | 05.2020 - 05.2022 | 67 h.p. | BR10DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdixes001bvp1ge5xhe85e",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2020,
+              "trim": "1.0L T(O) MT | Petrol | BS6 | 05.2020 - 05.2022 | 67 h.p. | BR10DE",
+              "generationId": "cmxqdixef000zvp1gxcn64s10"
+            },
+            {
+              "id": "cmxqdiwru0007vp1g3dteqc42",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L A MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwrx0009vp1gr6v9cpdz",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L D MT | Petrol | BS4 | 06.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwrz000bvp1gyokyx2ur",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L S MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiws2000dvp1gclndqgm4",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L S(O) MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiws4000fvp1gdj6xhudp",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L T MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwsg000hvp1go1ns11wq",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "0.8L T(O) MT | Petrol | BS4 | 04.2016 - 04.2020 | 54 h.p. | B4A",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwsj000jvp1gseiusqx6",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "1.0L S AT | Petrol | BS4 | 04.2016 - 04.2020 | 67 h.p. | B4D",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwsl000lvp1guy2259nh",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "1.0L T(O) AT | Petrol | BS4 | 04.2016 - 04.2020 | 67 h.p. | B4D",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
+            },
+            {
+              "id": "cmxqdiwsn000nvp1ggdvqq6vn",
+              "modelId": "cmx9quzb901snvppwwsz3h78n",
+              "year": 2016,
+              "trim": "1.0L T(O) MT | Petrol | BS4 | 06.2016 - 04.2020 | 67 h.p. | B4D",
+              "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
             }
           ]
         }
@@ -8754,24 +9734,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wc6q00o7vpvsvtlbhud1",
-              "modelId": "cmx97wc6m00o3vpvsjl807gjn",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2013,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Practical sub-4m family sedan with CVT option.",
-              "createdAt": "2026-12-04T16:48:08.882Z",
-              "updatedAt": "2026-12-04T16:56:05.271Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quug7014lvppwvm22pwlz",
               "modelId": "cmx97wc6m00o3vpvsjl807gjn",
               "name": "1st Gen",
@@ -8787,6 +9749,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:51.944Z",
               "updatedAt": "2026-12-05T01:38:51.944Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97wc6q00o7vpvsvtlbhud1",
+              "modelId": "cmx97wc6m00o3vpvsjl807gjn",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2013,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Practical sub-4m family sedan with CVT option.",
+              "createdAt": "2026-12-04T16:48:08.882Z",
+              "updatedAt": "2026-12-04T16:56:05.271Z",
               "images": [],
               "variants": []
             },
@@ -8951,6 +9931,25 @@
           ],
           "generations": [
             {
+              "id": "cmx986k7r00zdvp7sq9r2x4i0",
+              "modelId": "cmx986k7n00z9vp7sbf1vu4m6",
+              "name": "Production (2016–2020)",
+              "code": null,
+              "startYear": 2016,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "3-row urban crossover.",
+              "createdAt": "2026-12-04T16:56:05.848Z",
+              "updatedAt": "2026-12-04T16:56:05.848Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quuoc015vvppw0g6himxq",
               "modelId": "cmx986k7n00z9vp7sbf1vu4m6",
               "name": "All generations",
@@ -8976,25 +9975,6 @@
                   "generationId": "cmx9quuoc015vvppw0g6himxq"
                 }
               ]
-            },
-            {
-              "id": "cmx986k7r00zdvp7sq9r2x4i0",
-              "modelId": "cmx986k7n00z9vp7sbf1vu4m6",
-              "name": "Production (2016–2020)",
-              "code": null,
-              "startYear": 2016,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "3-row urban crossover.",
-              "createdAt": "2026-12-04T16:56:05.848Z",
-              "updatedAt": "2026-12-04T16:56:05.848Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -9040,24 +10020,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986k3500z1vp7sr73735g4",
-              "modelId": "cmx986k3100yxvp7sbnk3vd1g",
-              "name": "Production (2011–2019)",
-              "code": null,
-              "startYear": 2011,
-              "endYear": 2019,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Peppy 1.2L i-VTEC city hatch.",
-              "createdAt": "2026-12-04T16:56:05.682Z",
-              "updatedAt": "2026-12-04T16:56:05.682Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quuke015fvppw0xuoja0h",
               "modelId": "cmx986k3100yxvp7sbnk3vd1g",
               "name": "All generations",
@@ -9072,6 +10034,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:52.094Z",
               "updatedAt": "2026-12-05T01:38:52.094Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx986k3500z1vp7sr73735g4",
+              "modelId": "cmx986k3100yxvp7sbnk3vd1g",
+              "name": "Production (2011–2019)",
+              "code": null,
+              "startYear": 2011,
+              "endYear": 2019,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Peppy 1.2L i-VTEC city hatch.",
+              "createdAt": "2026-12-04T16:56:05.682Z",
+              "updatedAt": "2026-12-04T16:56:05.682Z",
               "images": [],
               "variants": []
             }
@@ -9373,25 +10353,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quusa0165vppwek13w769",
-              "modelId": "cmx986jyi00ybvp7szqnjlqgw",
-              "name": "8th Gen",
-              "code": null,
-              "startYear": 2006,
-              "endYear": 2013,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:52.378Z",
-              "updatedAt": "2026-12-05T01:38:52.378Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986jym00yfvp7s6bjmq6la",
               "modelId": "cmx986jyi00ybvp7szqnjlqgw",
               "name": "Production (2006–2020)",
@@ -9407,6 +10368,25 @@
               "description": "Enthusiast-favourite low-slung sedan.",
               "createdAt": "2026-12-04T16:56:05.518Z",
               "updatedAt": "2026-12-04T16:56:05.518Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quusa0165vppwek13w769",
+              "modelId": "cmx986jyi00ybvp7szqnjlqgw",
+              "name": "8th Gen",
+              "code": null,
+              "startYear": 2006,
+              "endYear": 2013,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:52.378Z",
+              "updatedAt": "2026-12-05T01:38:52.378Z",
               "images": [],
               "variants": []
             },
@@ -9481,25 +10461,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986jwa00y7vp7sz892xrbu",
-              "modelId": "cmx986jw700y3vp7snz771mj5",
-              "name": "Production (2003–2020)",
-              "code": null,
-              "startYear": 2003,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Comfortable global monocoque SUV.",
-              "createdAt": "2026-12-04T16:56:05.434Z",
-              "updatedAt": "2026-12-04T16:56:05.434Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quuwb016nvppwnfn3ttib",
               "modelId": "cmx986jw700y3vp7snz771mj5",
               "name": "All generations",
@@ -9525,6 +10486,25 @@
                   "generationId": "cmx9quuwb016nvppwnfn3ttib"
                 }
               ]
+            },
+            {
+              "id": "cmx986jwa00y7vp7sz892xrbu",
+              "modelId": "cmx986jw700y3vp7snz771mj5",
+              "name": "Production (2003–2020)",
+              "code": null,
+              "startYear": 2003,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Comfortable global monocoque SUV.",
+              "createdAt": "2026-12-04T16:56:05.434Z",
+              "updatedAt": "2026-12-04T16:56:05.434Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -9570,24 +10550,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97s3lj00clvppkolzzr9w7",
-              "modelId": "cmx97s3lg00chvppkva9evqdz",
-              "name": "1st Gen",
-              "code": "DG",
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "1.5L i-VTEC with Honda Sensing ADAS.",
-              "createdAt": "2026-12-04T16:44:51.128Z",
-              "updatedAt": "2026-12-04T16:56:05.192Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quuya016tvppwlxkutq6y",
               "modelId": "cmx97s3lg00chvppkva9evqdz",
               "name": "All generations",
@@ -9626,6 +10588,24 @@
                   "generationId": "cmx9quuya016tvppwlxkutq6y"
                 }
               ]
+            },
+            {
+              "id": "cmx97s3lj00clvppkolzzr9w7",
+              "modelId": "cmx97s3lg00chvppkva9evqdz",
+              "name": "1st Gen",
+              "code": "DG",
+              "startYear": 2023,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "1.5L i-VTEC with Honda Sensing ADAS.",
+              "createdAt": "2026-12-04T16:44:51.128Z",
+              "updatedAt": "2026-12-04T16:56:05.192Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -9685,25 +10665,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quuie0157vppwfjeu8m0o",
-              "modelId": "cmx986k0s00yjvp7skbcs2cyn",
-              "name": "1st Gen",
-              "code": null,
-              "startYear": 2009,
-              "endYear": 2015,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:52.022Z",
-              "updatedAt": "2026-12-05T01:38:52.022Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986k0w00ynvp7swz1d1ndu",
               "modelId": "cmx986k0s00yjvp7skbcs2cyn",
               "name": "Production (2009–2023)",
@@ -9743,6 +10704,25 @@
                   "generationId": "cmx986k0w00ynvp7swz1d1ndu"
                 }
               ]
+            },
+            {
+              "id": "cmx9quuie0157vppwfjeu8m0o",
+              "modelId": "cmx986k0s00yjvp7skbcs2cyn",
+              "name": "1st Gen",
+              "code": null,
+              "startYear": 2009,
+              "endYear": 2015,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:52.022Z",
+              "updatedAt": "2026-12-05T01:38:52.022Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9quuif0159vppw234enfbq",
@@ -10052,25 +11032,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9qupb500c6vppwx8jtt0zp",
-              "modelId": "cmx986fcy00divp7sue65zhw9",
-              "name": "All generations",
-              "code": null,
-              "startYear": 1999,
-              "endYear": 2013,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:45.282Z",
-              "updatedAt": "2026-12-05T01:38:45.282Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986fd100dmvp7shbkbauts",
               "modelId": "cmx986fcy00divp7sue65zhw9",
               "name": "Production (1999–2013)",
@@ -10086,6 +11047,25 @@
               "description": "Popular executive sedan across CRDi & petrol trims.",
               "createdAt": "2026-12-04T16:55:59.558Z",
               "updatedAt": "2026-12-04T16:55:59.558Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9qupb500c6vppwx8jtt0zp",
+              "modelId": "cmx986fcy00divp7sue65zhw9",
+              "name": "All generations",
+              "code": null,
+              "startYear": 1999,
+              "endYear": 2013,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:45.282Z",
+              "updatedAt": "2026-12-05T01:38:45.282Z",
               "images": [],
               "variants": []
             }
@@ -10124,6 +11104,25 @@
             }
           ],
           "generations": [
+            {
+              "id": "cmx97w9s0009wvpvs737pwgji",
+              "modelId": "cmx97w9rx009svpvsc7mfme6x",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "6/7-seater premium SUV with ventilated 1st & 2nd row seats.",
+              "createdAt": "2026-12-04T16:48:05.761Z",
+              "updatedAt": "2026-12-04T16:55:59.241Z",
+              "images": [],
+              "variants": []
+            },
             {
               "id": "cmx9qupy200fwvppwpuk3nvm6",
               "modelId": "cmx97w9rx009svpvsc7mfme6x",
@@ -10164,25 +11163,6 @@
                   "generationId": "cmx9qupy200fwvppwpuk3nvm6"
                 }
               ]
-            },
-            {
-              "id": "cmx97w9s0009wvpvs737pwgji",
-              "modelId": "cmx97w9rx009svpvsc7mfme6x",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "6/7-seater premium SUV with ventilated 1st & 2nd row seats.",
-              "createdAt": "2026-12-04T16:48:05.761Z",
-              "updatedAt": "2026-12-04T16:55:59.241Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx9qupy600g4vppwu09qu8w2",
@@ -10290,6 +11270,25 @@
           ],
           "generations": [
             {
+              "id": "cmx97w9nd0092vpvsfstsh91q",
+              "modelId": "cmx97w9na008yvpvsxnx0nko0",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2020,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "Feature-packed sub-4m family sedan.",
+              "createdAt": "2026-12-04T16:48:05.593Z",
+              "updatedAt": "2026-12-04T16:55:59.083Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qupf100cevppwaa5g3ug7",
               "modelId": "cmx97w9na008yvpvsxnx0nko0",
               "name": "1st Gen",
@@ -10330,25 +11329,6 @@
                   "generationId": "cmx9qupf100cevppwaa5g3ug7"
                 }
               ]
-            },
-            {
-              "id": "cmx97w9nd0092vpvsfstsh91q",
-              "modelId": "cmx97w9na008yvpvsxnx0nko0",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "Feature-packed sub-4m family sedan.",
-              "createdAt": "2026-12-04T16:48:05.593Z",
-              "updatedAt": "2026-12-04T16:55:59.083Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx9qupf400cmvppw1u925drr",
@@ -10788,25 +11768,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986fj900e4vp7srytnnx6f",
-              "modelId": "cmx986fj600e0vp7s23d2zz6i",
-              "name": "Production (2004–2021)",
-              "code": null,
-              "startYear": 2004,
-              "endYear": 2021,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Fluidic executive sedan.",
-              "createdAt": "2026-12-04T16:55:59.782Z",
-              "updatedAt": "2026-12-04T16:55:59.782Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qupjb00dkvppwg4p6tkgw",
               "modelId": "cmx986fj600e0vp7s23d2zz6i",
               "name": "All generations",
@@ -10846,6 +11807,25 @@
                   "generationId": "cmx9qupjb00dkvppwg4p6tkgw"
                 }
               ]
+            },
+            {
+              "id": "cmx986fj900e4vp7srytnnx6f",
+              "modelId": "cmx986fj600e0vp7s23d2zz6i",
+              "name": "Production (2004–2021)",
+              "code": null,
+              "startYear": 2004,
+              "endYear": 2021,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Fluidic executive sedan.",
+              "createdAt": "2026-12-04T16:55:59.782Z",
+              "updatedAt": "2026-12-04T16:55:59.782Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -11452,6 +12432,25 @@
               "variants": []
             },
             {
+              "id": "cmx9qup6t00b4vppwugyb5hy8",
+              "modelId": "cmx1z37my000jvpn4q3fzpdn7",
+              "name": "Elite i20",
+              "code": null,
+              "startYear": 2014,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:45.125Z",
+              "updatedAt": "2026-12-05T01:38:45.125Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx97s2l7003wvppkxc7n2p47",
               "modelId": "cmx1z37my000jvpn4q3fzpdn7",
               "name": "2nd Gen (Elite i20)",
@@ -11471,21 +12470,20 @@
               "variants": []
             },
             {
-              "id": "cmx9qup6t00b4vppwugyb5hy8",
+              "id": "cmx97s2l90040vppksrjomvoe",
               "modelId": "cmx1z37my000jvpn4q3fzpdn7",
-              "name": "Elite i20",
-              "code": null,
-              "startYear": 2014,
-              "endYear": 2020,
+              "name": "3rd Gen",
+              "code": "BI3",
+              "startYear": 2020,
+              "endYear": null,
               "launchDate": null,
               "isFacelift": false,
               "fuelTypes": [
-                "PETROL",
-                "DIESEL"
+                "PETROL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:45.125Z",
-              "updatedAt": "2026-12-05T01:38:45.125Z",
+              "description": "Sensuous Sportiness styling with digital cluster and sunroof.",
+              "createdAt": "2026-12-04T16:44:49.821Z",
+              "updatedAt": "2026-12-04T16:55:58.768Z",
               "images": [],
               "variants": []
             },
@@ -11529,24 +12527,6 @@
                   "generationId": "cmx9qup6v00b8vppw2f7b14kc"
                 }
               ]
-            },
-            {
-              "id": "cmx97s2l90040vppksrjomvoe",
-              "modelId": "cmx1z37my000jvpn4q3fzpdn7",
-              "name": "3rd Gen",
-              "code": "BI3",
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Sensuous Sportiness styling with digital cluster and sunroof.",
-              "createdAt": "2026-12-04T16:44:49.821Z",
-              "updatedAt": "2026-12-04T16:55:58.768Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx9qup6y00bgvppwiiuehg8r",
@@ -14730,24 +15710,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wdir00wpvpvs4ehuqzrl",
-              "modelId": "cmx97wdin00wlvpvsn34ij5yq",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2016,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Trail-rated Rubicon & Unlimited 4x4.",
-              "createdAt": "2026-12-04T16:48:10.611Z",
-              "updatedAt": "2026-12-04T16:56:09.630Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quxnj01kpvppwcenyphor",
               "modelId": "cmx97wdin00wlvpvsn34ij5yq",
               "name": "JK",
@@ -14762,6 +15724,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:56.095Z",
               "updatedAt": "2026-12-05T01:38:56.095Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97wdir00wpvpvs4ehuqzrl",
+              "modelId": "cmx97wdin00wlvpvsn34ij5yq",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2016,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Trail-rated Rubicon & Unlimited 4x4.",
+              "createdAt": "2026-12-04T16:48:10.611Z",
+              "updatedAt": "2026-12-04T16:56:09.630Z",
               "images": [],
               "variants": []
             },
@@ -18625,6 +19605,24 @@
           ],
           "generations": [
             {
+              "id": "cmx97wata00givpvsjx8xzwpb",
+              "modelId": "cmx97wat600gevpvszxz8igcw",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "Sub-4m rear-wheel-drive 7-seater SUV.",
+              "createdAt": "2026-12-04T16:48:07.102Z",
+              "updatedAt": "2026-12-04T16:56:02.126Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qurnl00pivppwz6owyi8q",
               "modelId": "cmx97wat600gevpvszxz8igcw",
               "name": "All generations",
@@ -18677,24 +19675,6 @@
                   "generationId": "cmx9qurnl00pivppwz6owyi8q"
                 }
               ]
-            },
-            {
-              "id": "cmx97wata00givpvsjx8xzwpb",
-              "modelId": "cmx97wat600gevpvszxz8igcw",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "Sub-4m rear-wheel-drive 7-seater SUV.",
-              "createdAt": "2026-12-04T16:48:07.102Z",
-              "updatedAt": "2026-12-04T16:56:02.126Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -18997,6 +19977,32 @@
           ],
           "generations": [
             {
+              "id": "cmx986i0r00ouvp7sk53odtli",
+              "modelId": "cmx986i0o00oqvp7s5ty037zt",
+              "name": "Production (2018–2024)",
+              "code": null,
+              "startYear": 2018,
+              "endYear": 2024,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "Quiet cabin 7/8-seater MPV.",
+              "createdAt": "2026-12-04T16:56:03.003Z",
+              "updatedAt": "2026-12-04T16:56:03.003Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "cmx986i0u00p4vp7sbgscz9ad",
+                  "modelId": "cmx986i0o00oqvp7s5ty037zt",
+                  "year": 2024,
+                  "trim": "Standard",
+                  "generationId": "cmx986i0r00ouvp7sk53odtli"
+                }
+              ]
+            },
+            {
               "id": "cmx9qus5p00rwvppw8tzvhs1j",
               "modelId": "cmx986i0o00oqvp7s5ty037zt",
               "name": "All generations",
@@ -19040,32 +20046,6 @@
                   "year": 2020,
                   "trim": "Standard",
                   "generationId": "cmx9qus5p00rwvppw8tzvhs1j"
-                }
-              ]
-            },
-            {
-              "id": "cmx986i0r00ouvp7sk53odtli",
-              "modelId": "cmx986i0o00oqvp7s5ty037zt",
-              "name": "Production (2018–2024)",
-              "code": null,
-              "startYear": 2018,
-              "endYear": 2024,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "Quiet cabin 7/8-seater MPV.",
-              "createdAt": "2026-12-04T16:56:03.003Z",
-              "updatedAt": "2026-12-04T16:56:03.003Z",
-              "images": [],
-              "variants": [
-                {
-                  "id": "cmx986i0u00p4vp7sbgscz9ad",
-                  "modelId": "cmx986i0o00oqvp7s5ty037zt",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx986i0r00ouvp7sk53odtli"
                 }
               ]
             }
@@ -19975,6 +20955,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986hwg00oavp7sfj7pyjkz",
+              "modelId": "cmx986hwd00o6vp7sacd197s1",
+              "name": "Production (2015–2020)",
+              "code": null,
+              "startYear": 2015,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "Battle-tank inspired compact SUV.",
+              "createdAt": "2026-12-04T16:56:02.848Z",
+              "updatedAt": "2026-12-04T16:56:02.848Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qus3r00rovppwg7yx1p49",
               "modelId": "cmx986hwd00o6vp7sacd197s1",
               "name": "All generations",
@@ -20006,24 +21004,6 @@
                   "generationId": "cmx9qus3r00rovppwg7yx1p49"
                 }
               ]
-            },
-            {
-              "id": "cmx986hwg00oavp7sfj7pyjkz",
-              "modelId": "cmx986hwd00o6vp7sacd197s1",
-              "name": "Production (2015–2020)",
-              "code": null,
-              "startYear": 2015,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "Battle-tank inspired compact SUV.",
-              "createdAt": "2026-12-04T16:56:02.848Z",
-              "updatedAt": "2026-12-04T16:56:02.848Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -20859,25 +21839,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97s34h008qvppknk2tc0yw",
-              "modelId": "cmx1z37pu0024vpn4n9z3accy",
-              "name": "1st Gen",
-              "code": "W601",
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "200hp mStallion petrol & 185hp mHawk diesel with AWD.",
-              "createdAt": "2026-12-04T16:44:50.513Z",
-              "updatedAt": "2026-12-04T16:56:01.809Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qusht00tsvppwpvl95l9g",
               "modelId": "cmx1z37pu0024vpn4n9z3accy",
               "name": "All generations",
@@ -20931,6 +21892,25 @@
                   "generationId": "cmx9qusht00tsvppwpvl95l9g"
                 }
               ]
+            },
+            {
+              "id": "cmx97s34h008qvppknk2tc0yw",
+              "modelId": "cmx1z37pu0024vpn4n9z3accy",
+              "name": "1st Gen",
+              "code": "W601",
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "200hp mStallion petrol & 185hp mHawk diesel with AWD.",
+              "createdAt": "2026-12-04T16:44:50.513Z",
+              "updatedAt": "2026-12-04T16:56:01.809Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -21004,24 +21984,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9qurvt00r2vppw76xel1z5",
-              "modelId": "cmx986hqb00nkvp7sgbcmur2g",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2009,
-              "endYear": 2019,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:48.617Z",
-              "updatedAt": "2026-12-05T01:38:48.617Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986hqe00novp7slne3aazt",
               "modelId": "cmx986hqb00nkvp7sgbcmur2g",
               "name": "Production (2009–2019)",
@@ -21036,6 +21998,24 @@
               "description": "Spacious 7/8-seater family MPV.",
               "createdAt": "2026-12-04T16:56:02.631Z",
               "updatedAt": "2026-12-04T16:56:02.631Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9qurvt00r2vppw76xel1z5",
+              "modelId": "cmx986hqb00nkvp7sgbcmur2g",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2009,
+              "endYear": 2019,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:48.617Z",
+              "updatedAt": "2026-12-05T01:38:48.617Z",
               "images": [],
               "variants": []
             }
@@ -21087,24 +22067,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9qung2000vvppwdjwfdnhn",
-              "modelId": "cmx986ebq007jvp7s2aykcvhq",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2008,
-              "endYear": 2014,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:42.867Z",
-              "updatedAt": "2026-12-05T01:38:42.867Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986ebs007nvp7s6vv3uu2w",
               "modelId": "cmx986ebq007jvp7s2aykcvhq",
               "name": "Production (2008–2014)",
@@ -21119,6 +22081,24 @@
               "description": "Global compact hatchback with K10B engine.",
               "createdAt": "2026-12-04T16:55:58.217Z",
               "updatedAt": "2026-12-04T16:55:58.217Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9qung2000vvppwdjwfdnhn",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2008,
+              "endYear": 2014,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:42.867Z",
+              "updatedAt": "2026-12-05T01:38:42.867Z",
               "images": [],
               "variants": []
             }
@@ -23351,24 +24331,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97w97g005vvpvsg3juem7c",
-              "modelId": "cmx97w97d005rvpvs25s90t1f",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2014,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Spacious executive sedan with rear legroom.",
-              "createdAt": "2026-12-04T16:48:05.021Z",
-              "updatedAt": "2026-12-04T16:55:57.180Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quoqb008pvppwflskc0e5",
               "modelId": "cmx97w97d005rvpvs25s90t1f",
               "name": "1st Gen",
@@ -23384,6 +24346,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:44.531Z",
               "updatedAt": "2026-12-05T01:38:44.531Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97w97g005vvpvsg3juem7c",
+              "modelId": "cmx97w97d005rvpvs25s90t1f",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2014,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Spacious executive sedan with rear legroom.",
+              "createdAt": "2026-12-04T16:48:05.021Z",
+              "updatedAt": "2026-12-04T16:55:57.180Z",
               "images": [],
               "variants": []
             },
@@ -23528,6 +24508,25 @@
           ],
           "generations": [
             {
+              "id": "cmx97w8vv003pvpvs3wbn61lf",
+              "modelId": "cmx97w8vs003lvpvsyk9h9b07",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2008,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "India’s bestselling sub-4m compact sedan.",
+              "createdAt": "2026-12-04T16:48:04.604Z",
+              "updatedAt": "2026-12-04T16:55:56.776Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quo0o003zvppwi33qsemd",
               "modelId": "cmx97w8vs003lvpvsyk9h9b07",
               "name": "1st Gen",
@@ -23544,25 +24543,6 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:43.608Z",
               "updatedAt": "2026-12-05T01:38:43.608Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx97w8vv003pvpvs3wbn61lf",
-              "modelId": "cmx97w8vs003lvpvsyk9h9b07",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2008,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "India’s bestselling sub-4m compact sedan.",
-              "createdAt": "2026-12-04T16:48:04.604Z",
-              "updatedAt": "2026-12-04T16:55:56.776Z",
               "images": [],
               "variants": []
             },
@@ -25854,26 +26834,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97s2dd0025vppkhc0oxx95",
-              "modelId": "cmx97s2d90021vppktmmbesaa",
-              "name": "2nd Gen (India)",
-              "code": "YFG",
-              "startYear": 2022,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "HYBRID",
-                "CNG"
-              ],
-              "description": "Panoramic sunroof, strong hybrid e-CVT, and AWD option.",
-              "createdAt": "2026-12-04T16:44:49.537Z",
-              "updatedAt": "2026-12-04T16:55:56.341Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quofx007fvppwbbdfws7j",
               "modelId": "cmx97s2d90021vppktmmbesaa",
               "name": "All generations",
@@ -25921,6 +26881,26 @@
                   "generationId": "cmx9quofx007fvppwbbdfws7j"
                 }
               ]
+            },
+            {
+              "id": "cmx97s2dd0025vppkhc0oxx95",
+              "modelId": "cmx97s2d90021vppktmmbesaa",
+              "name": "2nd Gen (India)",
+              "code": "YFG",
+              "startYear": 2022,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "HYBRID",
+                "CNG"
+              ],
+              "description": "Panoramic sunroof, strong hybrid e-CVT, and AWD option.",
+              "createdAt": "2026-12-04T16:44:49.537Z",
+              "updatedAt": "2026-12-04T16:55:56.341Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -26058,24 +27038,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quo560055vppwe4npyq0e",
-              "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "name": "1st Gen",
-              "code": null,
-              "startYear": 2017,
-              "endYear": 2019,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:43.771Z",
-              "updatedAt": "2026-12-05T01:38:43.771Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx97w92w004vvpvszwpbzud3",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
               "name": "Current Generation",
@@ -26090,6 +27052,24 @@
               "description": "Funky tall urban hatch sold through NEXA.",
               "createdAt": "2026-12-04T16:48:04.856Z",
               "updatedAt": "2026-12-04T16:55:57.026Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quo560055vppwe4npyq0e",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "name": "1st Gen",
+              "code": null,
+              "startYear": 2017,
+              "endYear": 2019,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:43.771Z",
+              "updatedAt": "2026-12-05T01:38:43.771Z",
               "images": [],
               "variants": []
             },
@@ -27598,25 +28578,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986emi008zvp7ss5qtwnrk",
-              "modelId": "cmx986emf008vvp7set138wg0",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2019,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "High-seating urban mini-SUV.",
-              "createdAt": "2026-12-04T16:55:58.602Z",
-              "updatedAt": "2026-12-04T16:55:58.602Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qunr7001zvppwmjugdbqh",
               "modelId": "cmx986emf008vvp7set138wg0",
               "name": "1st Gen",
@@ -27649,6 +28610,25 @@
                   "generationId": "cmx9qunr7001zvppwmjugdbqh"
                 }
               ]
+            },
+            {
+              "id": "cmx986emi008zvp7ss5qtwnrk",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2019,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "High-seating urban mini-SUV.",
+              "createdAt": "2026-12-04T16:55:58.602Z",
+              "updatedAt": "2026-12-04T16:55:58.602Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9qunr90025vppwitstn9nw",
@@ -29392,25 +30372,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97w952005dvpvs53odc92j",
-              "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2019,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "6-seater captain-chair MPV with ventilated seats.",
-              "createdAt": "2026-12-04T16:48:04.935Z",
-              "updatedAt": "2026-12-04T16:55:57.106Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quo9h0063vppwstqu4ipc",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
               "name": "1st Gen",
@@ -29443,6 +30404,25 @@
                   "generationId": "cmx9quo9h0063vppwstqu4ipc"
                 }
               ]
+            },
+            {
+              "id": "cmx97w952005dvpvs53odc92j",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2019,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "6-seater captain-chair MPV with ventilated seats.",
+              "createdAt": "2026-12-04T16:48:04.935Z",
+              "updatedAt": "2026-12-04T16:55:57.106Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9quo9k0069vppwzo9b0uw7",
@@ -29643,6 +30623,24 @@
           ],
           "generations": [
             {
+              "id": "cmx9qune2000rvppw2szpf0vq",
+              "modelId": "cmx986e7j0077vp7swo862e5v",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2006,
+              "endYear": 2014,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:42.794Z",
+              "updatedAt": "2026-12-05T01:38:42.794Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx986e7m007bvp7stbq0esom",
               "modelId": "cmx986e7j0077vp7swo862e5v",
               "name": "Production (2006–2014)",
@@ -29658,24 +30656,6 @@
               "description": "Tall-boy successor to the Zen.",
               "createdAt": "2026-12-04T16:55:58.067Z",
               "updatedAt": "2026-12-04T16:55:58.067Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx9qune2000rvppw2szpf0vq",
-              "modelId": "cmx986e7j0077vp7swo862e5v",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2006,
-              "endYear": 2014,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:42.794Z",
-              "updatedAt": "2026-12-05T01:38:42.794Z",
               "images": [],
               "variants": []
             }
@@ -31641,25 +32621,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wel40134vpvsdr0livlq",
-              "modelId": "cmx97wel10130vpvsii95x2ry",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2016,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Refined 4MATIC luxury SUV.",
-              "createdAt": "2026-12-04T16:48:11.992Z",
-              "updatedAt": "2026-12-04T16:56:11.725Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv1sx025tvppwd0v3yryc",
               "modelId": "cmx97wel10130vpvsii95x2ry",
               "name": "X253",
@@ -31699,6 +32660,25 @@
                   "generationId": "cmx9qv1sx025tvppwd0v3yryc"
                 }
               ]
+            },
+            {
+              "id": "cmx97wel40134vpvsdr0livlq",
+              "modelId": "cmx97wel10130vpvsii95x2ry",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2016,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Refined 4MATIC luxury SUV.",
+              "createdAt": "2026-12-04T16:48:11.992Z",
+              "updatedAt": "2026-12-04T16:56:11.725Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9qv1t20261vppwzfe41vat",
@@ -31820,25 +32800,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wend013mvpvslnfhzxrg",
-              "modelId": "cmx97wena013ivpvsesvkczs6",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2015,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Flagship luxury SUV with air suspension.",
-              "createdAt": "2026-12-04T16:48:12.074Z",
-              "updatedAt": "2026-12-04T16:56:11.822Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv1vx026bvppwx3dwinyz",
               "modelId": "cmx97wena013ivpvsesvkczs6",
               "name": "W166",
@@ -31854,6 +32815,25 @@
               "description": null,
               "createdAt": "2026-12-05T01:39:01.582Z",
               "updatedAt": "2026-12-05T01:39:01.582Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx97wend013mvpvslnfhzxrg",
+              "modelId": "cmx97wena013ivpvsesvkczs6",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2015,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Flagship luxury SUV with air suspension.",
+              "createdAt": "2026-12-04T16:48:12.074Z",
+              "updatedAt": "2026-12-04T16:56:11.822Z",
               "images": [],
               "variants": []
             },
@@ -31998,25 +32978,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986oyx01lsvp7srmjybo4s",
-              "modelId": "cmx986oyu01lovp7s7xum3hgb",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2016,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "The S-Class of SUVs.",
-              "createdAt": "2026-12-04T16:56:12.009Z",
-              "updatedAt": "2026-12-04T16:56:12.009Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qv1yw026tvppwwqi3y8kn",
               "modelId": "cmx986oyu01lovp7s7xum3hgb",
               "name": "X166",
@@ -32032,6 +32993,25 @@
               "description": null,
               "createdAt": "2026-12-05T01:39:01.688Z",
               "updatedAt": "2026-12-05T01:39:01.688Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx986oyx01lsvp7srmjybo4s",
+              "modelId": "cmx986oyu01lovp7s7xum3hgb",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2016,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "The S-Class of SUVs.",
+              "createdAt": "2026-12-04T16:56:12.009Z",
+              "updatedAt": "2026-12-04T16:56:12.009Z",
               "images": [],
               "variants": []
             },
@@ -32622,24 +33602,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wcds00pkvpvsbm54b1it",
-              "modelId": "cmx97wcdo00pgvpvsnmpn6u17",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Mid-size SUV with AI assistant and ADAS.",
-              "createdAt": "2026-12-04T16:48:09.136Z",
-              "updatedAt": "2026-12-04T16:56:06.189Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quv4g017yvppwg0116kx5",
               "modelId": "cmx97wcdo00pgvpvsnmpn6u17",
               "name": "All generations",
@@ -32692,6 +33654,24 @@
                   "generationId": "cmx9quv4g017yvppwg0116kx5"
                 }
               ]
+            },
+            {
+              "id": "cmx97wcds00pkvpvsbm54b1it",
+              "modelId": "cmx97wcdo00pgvpvsnmpn6u17",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Mid-size SUV with AI assistant and ADAS.",
+              "createdAt": "2026-12-04T16:48:09.136Z",
+              "updatedAt": "2026-12-04T16:56:06.189Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -33268,6 +34248,25 @@
           ],
           "generations": [
             {
+              "id": "cmx986kq2011yvp7swo70x1if",
+              "modelId": "cmx986kpz011uvp7sy9phqv92",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2020,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "6/7-seater connected flagship.",
+              "createdAt": "2026-12-04T16:56:06.506Z",
+              "updatedAt": "2026-12-04T16:56:06.506Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quv2e017ivppw9j9t8zyz",
               "modelId": "cmx986kpz011uvp7sy9phqv92",
               "name": "All generations",
@@ -33328,25 +34327,6 @@
                   "generationId": "cmx9quv2e017ivppw9j9t8zyz"
                 }
               ]
-            },
-            {
-              "id": "cmx986kq2011yvp7swo70x1if",
-              "modelId": "cmx986kpz011uvp7sy9phqv92",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "6/7-seater connected flagship.",
-              "createdAt": "2026-12-04T16:56:06.506Z",
-              "updatedAt": "2026-12-04T16:56:06.506Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -34672,33 +35652,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quxba01iuvppwpanbeuf7",
-              "modelId": "cmx986my201b2vp7s8idyiqlx",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2019,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:55.655Z",
-              "updatedAt": "2026-12-05T01:38:55.655Z",
-              "images": [],
-              "variants": [
-                {
-                  "id": "cmx986my601b8vp7s8iwmcu0v",
-                  "modelId": "cmx986my201b2vp7s8idyiqlx",
-                  "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quxba01iuvppwpanbeuf7"
-                }
-              ]
-            },
-            {
               "id": "cmx986my501b6vp7sjvykvcft",
               "modelId": "cmx986my201b2vp7s8idyiqlx",
               "name": "Production (2019–2023)",
@@ -34736,6 +35689,33 @@
                   "year": 2021,
                   "trim": "Standard",
                   "generationId": "cmx986my501b6vp7sjvykvcft"
+                }
+              ]
+            },
+            {
+              "id": "cmx9quxba01iuvppwpanbeuf7",
+              "modelId": "cmx986my201b2vp7s8idyiqlx",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2019,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:55.655Z",
+              "updatedAt": "2026-12-05T01:38:55.655Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "cmx986my601b8vp7s8iwmcu0v",
+                  "modelId": "cmx986my201b2vp7s8idyiqlx",
+                  "year": 2020,
+                  "trim": "Standard",
+                  "generationId": "cmx9quxba01iuvppwpanbeuf7"
                 }
               ]
             }
@@ -36539,6 +37519,25 @@
           ],
           "generations": [
             {
+              "id": "cmx986m86018fvp7s6mh0w1qh",
+              "modelId": "cmx986m83018bvp7srqvc3yc6",
+              "name": "Production (2012–2022)",
+              "code": null,
+              "startYear": 2012,
+              "endYear": 2022,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Pioneered the modern monocoque SUV wave in India.",
+              "createdAt": "2026-12-04T16:56:08.454Z",
+              "updatedAt": "2026-12-04T16:56:08.454Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qux3a01hzvppwwrepf015",
               "modelId": "cmx986m83018bvp7srqvc3yc6",
               "name": "1st Gen",
@@ -36579,25 +37578,6 @@
                   "generationId": "cmx9qux3a01hzvppwwrepf015"
                 }
               ]
-            },
-            {
-              "id": "cmx986m86018fvp7s6mh0w1qh",
-              "modelId": "cmx986m83018bvp7srqvc3yc6",
-              "name": "Production (2012–2022)",
-              "code": null,
-              "startYear": 2012,
-              "endYear": 2022,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Pioneered the modern monocoque SUV wave in India.",
-              "createdAt": "2026-12-04T16:56:08.454Z",
-              "updatedAt": "2026-12-04T16:56:08.454Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx9qux3d01i7vppw6fidj16q",
@@ -36874,24 +37854,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quwwz01glvppwc1o4bb0h",
-              "modelId": "cmx97wd7a00ujvpvskxtu02nn",
-              "name": "1st Gen",
-              "code": null,
-              "startYear": 2015,
-              "endYear": 2018,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:55.139Z",
-              "updatedAt": "2026-12-05T01:38:55.139Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx97wd7d00unvpvso3qg3enj",
               "modelId": "cmx97wd7a00ujvpvskxtu02nn",
               "name": "Current Generation",
@@ -36906,6 +37868,24 @@
               "description": "SUV-inspired entry hatchback with digital cluster.",
               "createdAt": "2026-12-04T16:48:10.202Z",
               "updatedAt": "2026-12-04T16:56:08.376Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quwwz01glvppwc1o4bb0h",
+              "modelId": "cmx97wd7a00ujvpvskxtu02nn",
+              "name": "1st Gen",
+              "code": null,
+              "startYear": 2015,
+              "endYear": 2018,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:55.139Z",
+              "updatedAt": "2026-12-05T01:38:55.139Z",
               "images": [],
               "variants": []
             },
@@ -37068,6 +38048,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986men0193vp7s0j0wac1t",
+              "modelId": "cmx986mek018zvp7suur5d4un",
+              "name": "Production (2015–2020)",
+              "code": null,
+              "startYear": 2015,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "7/8-seater dCi highway MPV.",
+              "createdAt": "2026-12-04T16:56:08.688Z",
+              "updatedAt": "2026-12-04T16:56:08.688Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quwsz01g9vppwzr0s04lz",
               "modelId": "cmx986mek018zvp7suur5d4un",
               "name": "All generations",
@@ -37092,24 +38090,6 @@
                   "generationId": "cmx9quwsz01g9vppwzr0s04lz"
                 }
               ]
-            },
-            {
-              "id": "cmx986men0193vp7s0j0wac1t",
-              "modelId": "cmx986mek018zvp7suur5d4un",
-              "name": "Production (2015–2020)",
-              "code": null,
-              "startYear": 2015,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "7/8-seater dCi highway MPV.",
-              "createdAt": "2026-12-04T16:56:08.688Z",
-              "updatedAt": "2026-12-04T16:56:08.688Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -37155,25 +38135,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quwn501fvvppwpc8io4p5",
-              "modelId": "cmx986ma8018nvp7sa2seba6u",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2012,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:54.785Z",
-              "updatedAt": "2026-12-05T01:38:54.785Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986mab018rvp7swc5m3h7n",
               "modelId": "cmx986ma8018nvp7sa2seba6u",
               "name": "Production (2012–2017)",
@@ -37189,6 +38150,25 @@
               "description": "City hatchback.",
               "createdAt": "2026-12-04T16:56:08.531Z",
               "updatedAt": "2026-12-04T16:56:08.531Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quwn501fvvppwpc8io4p5",
+              "modelId": "cmx986ma8018nvp7sa2seba6u",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2012,
+              "endYear": 2017,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:54.785Z",
+              "updatedAt": "2026-12-05T01:38:54.785Z",
               "images": [],
               "variants": []
             }
@@ -37228,25 +38208,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quwp301fzvppwe3qbnuae",
-              "modelId": "cmx986mce018tvp7svipyrm2w",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2012,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:54.856Z",
-              "updatedAt": "2026-12-05T01:38:54.856Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986mch018xvp7s9gje7o1r",
               "modelId": "cmx986mce018tvp7svipyrm2w",
               "name": "Production (2012–2017)",
@@ -37262,6 +38223,25 @@
               "description": "Spacious rear-seat sedan.",
               "createdAt": "2026-12-04T16:56:08.609Z",
               "updatedAt": "2026-12-04T16:56:08.609Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quwp301fzvppwe3qbnuae",
+              "modelId": "cmx986mce018tvp7svipyrm2w",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2012,
+              "endYear": 2017,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:54.856Z",
+              "updatedAt": "2026-12-05T01:38:54.856Z",
               "images": [],
               "variants": []
             }
@@ -38074,39 +39054,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wcr700rrvpvsx1hry74o",
-              "modelId": "cmx97wcr400rnvpvsss8968lj",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2017,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "4x4 7-seater European SUV with DCC.",
-              "createdAt": "2026-12-04T16:48:09.620Z",
-              "updatedAt": "2026-12-04T16:56:06.750Z",
-              "images": [],
-              "variants": [
-                {
-                  "id": "cmx97wcrb00s1vpvs7wfqpaim",
-                  "modelId": "cmx97wcr400rnvpvsss8968lj",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx97wcr700rrvpvsx1hry74o"
-                },
-                {
-                  "id": "cmx97wcrb00rzvpvss9f8zvi1",
-                  "modelId": "cmx97wcr400rnvpvsss8968lj",
-                  "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx97wcr700rrvpvsx1hry74o"
-                }
-              ]
-            },
-            {
               "id": "cmx9quvqu01bjvppwev38zvlw",
               "modelId": "cmx97wcr400rnvpvsss8968lj",
               "name": "1st Gen",
@@ -38144,6 +39091,39 @@
                   "year": 2020,
                   "trim": "Standard",
                   "generationId": "cmx9quvqu01bjvppwev38zvlw"
+                }
+              ]
+            },
+            {
+              "id": "cmx97wcr700rrvpvsx1hry74o",
+              "modelId": "cmx97wcr400rnvpvsss8968lj",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2017,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "4x4 7-seater European SUV with DCC.",
+              "createdAt": "2026-12-04T16:48:09.620Z",
+              "updatedAt": "2026-12-04T16:56:06.750Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "cmx97wcrb00s1vpvs7wfqpaim",
+                  "modelId": "cmx97wcr400rnvpvsss8968lj",
+                  "year": 2024,
+                  "trim": "Standard",
+                  "generationId": "cmx97wcr700rrvpvsx1hry74o"
+                },
+                {
+                  "id": "cmx97wcrb00rzvpvss9f8zvi1",
+                  "modelId": "cmx97wcr400rnvpvsss8968lj",
+                  "year": 2023,
+                  "trim": "Standard",
+                  "generationId": "cmx97wcr700rrvpvsx1hry74o"
                 }
               ]
             },
@@ -38253,6 +39233,24 @@
           ],
           "generations": [
             {
+              "id": "cmx97s3sg00e3vppkbso1z351",
+              "modelId": "cmx97s3sd00dzvppkheb5y7ve",
+              "name": "1st Gen",
+              "code": "MQB-A0-IN",
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Engineered specifically for India under Project 2.0.",
+              "createdAt": "2026-12-04T16:44:51.376Z",
+              "updatedAt": "2026-12-04T16:56:06.587Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quvsv01bxvppw4dbjuioy",
               "modelId": "cmx97s3sd00dzvppkheb5y7ve",
               "name": "All generations",
@@ -38305,24 +39303,6 @@
                   "generationId": "cmx9quvsv01bxvppw4dbjuioy"
                 }
               ]
-            },
-            {
-              "id": "cmx97s3sg00e3vppkbso1z351",
-              "modelId": "cmx97s3sd00dzvppkheb5y7ve",
-              "name": "1st Gen",
-              "code": "MQB-A0-IN",
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Engineered specifically for India under Project 2.0.",
-              "createdAt": "2026-12-04T16:44:51.376Z",
-              "updatedAt": "2026-12-04T16:56:06.587Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -38519,25 +39499,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986l2p013vvp7sk13qmvn1",
-              "modelId": "cmx986l2m013rvp7sx1cflyau",
-              "name": "Production (2001–2023)",
-              "code": null,
-              "startYear": 2001,
-              "endYear": 2023,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Iconic notchback with TSI performance & vRS.",
-              "createdAt": "2026-12-04T16:56:06.961Z",
-              "updatedAt": "2026-12-04T16:56:06.961Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quvml01alvppwfr6oflm0",
               "modelId": "cmx986l2m013rvp7sx1cflyau",
               "name": "1st Gen",
@@ -38553,6 +39514,25 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:53.469Z",
               "updatedAt": "2026-12-05T01:38:53.469Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx986l2p013vvp7sk13qmvn1",
+              "modelId": "cmx986l2m013rvp7sx1cflyau",
+              "name": "Production (2001–2023)",
+              "code": null,
+              "startYear": 2001,
+              "endYear": 2023,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Iconic notchback with TSI performance & vRS.",
+              "createdAt": "2026-12-04T16:56:06.961Z",
+              "updatedAt": "2026-12-04T16:56:06.961Z",
               "images": [],
               "variants": []
             },
@@ -38708,25 +39688,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986ld7014rvp7su0e7svd1",
-              "modelId": "cmx986ld4014nvp7s3upfim83",
-              "name": "Production (2011–2021)",
-              "code": null,
-              "startYear": 2011,
-              "endYear": 2021,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Solid European mid-size sedan.",
-              "createdAt": "2026-12-04T16:56:07.340Z",
-              "updatedAt": "2026-12-04T16:56:07.340Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quvkk01abvppwmu95pe50",
               "modelId": "cmx986ld4014nvp7s3upfim83",
               "name": "All generations",
@@ -38766,6 +39727,25 @@
                   "generationId": "cmx9quvkk01abvppwmu95pe50"
                 }
               ]
+            },
+            {
+              "id": "cmx986ld7014rvp7su0e7svd1",
+              "modelId": "cmx986ld4014nvp7s3upfim83",
+              "name": "Production (2011–2021)",
+              "code": null,
+              "startYear": 2011,
+              "endYear": 2021,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Solid European mid-size sedan.",
+              "createdAt": "2026-12-04T16:56:07.340Z",
+              "updatedAt": "2026-12-04T16:56:07.340Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -38954,6 +39934,25 @@
           ],
           "generations": [
             {
+              "id": "cmx9quvor01b3vppw9vjrw2lp",
+              "modelId": "cmx97wcta00s5vpvskzb0sdl4",
+              "name": "1st Gen",
+              "code": null,
+              "startYear": 2004,
+              "endYear": 2008,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:53.548Z",
+              "updatedAt": "2026-12-05T01:38:53.548Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx97wcte00s9vpvse84t7ksi",
               "modelId": "cmx97wcta00s5vpvskzb0sdl4",
               "name": "Current Generation",
@@ -38985,25 +39984,6 @@
                   "generationId": "cmx97wcte00s9vpvse84t7ksi"
                 }
               ]
-            },
-            {
-              "id": "cmx9quvor01b3vppw9vjrw2lp",
-              "modelId": "cmx97wcta00s5vpvskzb0sdl4",
-              "name": "1st Gen",
-              "code": null,
-              "startYear": 2004,
-              "endYear": 2008,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:53.548Z",
-              "updatedAt": "2026-12-05T01:38:53.548Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx9quvos01b5vppwzrh02nza",
@@ -39151,24 +40131,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quvin01a7vppwmx58v8w2",
-              "modelId": "cmx986lag014hvp7si7yvs89x",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2010,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:53.327Z",
-              "updatedAt": "2026-12-05T01:38:53.327Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986laj014lvp7s9grv1l1o",
               "modelId": "cmx986lag014hvp7si7yvs89x",
               "name": "Production (2010–2017)",
@@ -39183,6 +40145,24 @@
               "description": "Quirky Haldex 4x4 European crossover.",
               "createdAt": "2026-12-04T16:56:07.243Z",
               "updatedAt": "2026-12-04T16:56:07.243Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quvin01a7vppwmx58v8w2",
+              "modelId": "cmx986lag014hvp7si7yvs89x",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2010,
+              "endYear": 2017,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:53.327Z",
+              "updatedAt": "2026-12-05T01:38:53.327Z",
               "images": [],
               "variants": []
             }
@@ -39233,26 +40213,6 @@
             }
           ],
           "generations": [
-            {
-              "id": "cmx97wacq00dvvpvskj4201rw",
-              "modelId": "cmx97wacn00drvpvsmxgi9g1f",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL",
-                "CNG"
-              ],
-              "description": "5-star GNCAP premium hatchback with Racer turbo.",
-              "createdAt": "2026-12-04T16:48:06.507Z",
-              "updatedAt": "2026-12-04T16:56:00.724Z",
-              "images": [],
-              "variants": []
-            },
             {
               "id": "cmx9ququc00k3vppwk6tnv2ot",
               "modelId": "cmx97wacn00drvpvsmxgi9g1f",
@@ -39308,6 +40268,26 @@
                   "generationId": "cmx9ququc00k3vppwk6tnv2ot"
                 }
               ]
+            },
+            {
+              "id": "cmx97wacq00dvvpvskj4201rw",
+              "modelId": "cmx97wacn00drvpvsmxgi9g1f",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2020,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL",
+                "CNG"
+              ],
+              "description": "5-star GNCAP premium hatchback with Racer turbo.",
+              "createdAt": "2026-12-04T16:48:06.507Z",
+              "updatedAt": "2026-12-04T16:56:00.724Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9ququh00kfvppwwpk9ia4q",
@@ -39416,24 +40396,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986gso00jrvp7sxrvi2olv",
-              "modelId": "cmx986gsl00jnvp7sngu5nj3u",
-              "name": "Production (2010–2017)",
-              "code": null,
-              "startYear": 2010,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "AWD 7-seater crossover MPV.",
-              "createdAt": "2026-12-04T16:56:01.416Z",
-              "updatedAt": "2026-12-04T16:56:01.416Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quqa700hhvppw6xzwq59t",
               "modelId": "cmx986gsl00jnvp7sngu5nj3u",
               "name": "All generations",
@@ -39448,6 +40410,24 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:46.543Z",
               "updatedAt": "2026-12-05T01:38:46.543Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx986gso00jrvp7sxrvi2olv",
+              "modelId": "cmx986gsl00jnvp7sngu5nj3u",
+              "name": "Production (2010–2017)",
+              "code": null,
+              "startYear": 2010,
+              "endYear": 2017,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "AWD 7-seater crossover MPV.",
+              "createdAt": "2026-12-04T16:56:01.416Z",
+              "updatedAt": "2026-12-04T16:56:01.416Z",
               "images": [],
               "variants": []
             }
@@ -40209,25 +41189,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quqc500hlvppwostlij93",
-              "modelId": "cmx986gqh00jhvp7s9nvwu451",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2009,
-              "endYear": 2015,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:46.614Z",
-              "updatedAt": "2026-12-05T01:38:46.614Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986gqk00jlvp7s93htp3w6",
               "modelId": "cmx986gqh00jhvp7s9nvwu451",
               "name": "Production (2009–2015)",
@@ -40243,6 +41204,25 @@
               "description": "Lounge-like rear legroom sedan.",
               "createdAt": "2026-12-04T16:56:01.340Z",
               "updatedAt": "2026-12-04T16:56:01.340Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quqc500hlvppwostlij93",
+              "modelId": "cmx986gqh00jhvp7s9nvwu451",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2009,
+              "endYear": 2015,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:46.614Z",
+              "updatedAt": "2026-12-05T01:38:46.614Z",
               "images": [],
               "variants": []
             }
@@ -40282,24 +41262,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quq8900hdvppw3vlxr4wf",
-              "modelId": "cmx986goe00jbvp7srnkk6pg2",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2008,
-              "endYear": 2018,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:46.474Z",
-              "updatedAt": "2026-12-05T01:38:46.474Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986goh00jfvp7s4cumw9ij",
               "modelId": "cmx986goe00jbvp7srnkk6pg2",
               "name": "Production (2008–2018)",
@@ -40315,6 +41277,24 @@
               "description": "Rear-engine ultra-compact city car.",
               "createdAt": "2026-12-04T16:56:01.265Z",
               "updatedAt": "2026-12-04T16:56:01.265Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quq8900hdvppw3vlxr4wf",
+              "modelId": "cmx986goe00jbvp7srnkk6pg2",
+              "name": "All generations",
+              "code": null,
+              "startYear": 2008,
+              "endYear": 2018,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:46.474Z",
+              "updatedAt": "2026-12-05T01:38:46.474Z",
               "images": [],
               "variants": []
             }
@@ -40941,6 +41921,24 @@
               "variants": []
             },
             {
+              "id": "cmx97s2zj007jvppkny2bunkk",
+              "modelId": "cmx97s2zf007fvppkkqb6t8cm",
+              "name": "2nd Gen (OMEGARC)",
+              "code": "Q502",
+              "startYear": 2021,
+              "endYear": 2023,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "Revived the iconic Safari nameplate in 3-row guise.",
+              "createdAt": "2026-12-04T16:44:50.335Z",
+              "updatedAt": "2026-12-04T16:56:00.489Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qurd000ndvppwlu87o0c4",
               "modelId": "cmx97s2zf007fvppkkqb6t8cm",
               "name": "2nd Gen",
@@ -40973,24 +41971,6 @@
                   "generationId": "cmx9qurd000ndvppwlu87o0c4"
                 }
               ]
-            },
-            {
-              "id": "cmx97s2zj007jvppkny2bunkk",
-              "modelId": "cmx97s2zf007fvppkkqb6t8cm",
-              "name": "2nd Gen (OMEGARC)",
-              "code": "Q502",
-              "startYear": 2021,
-              "endYear": 2023,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": "Revived the iconic Safari nameplate in 3-row guise.",
-              "createdAt": "2026-12-04T16:44:50.335Z",
-              "updatedAt": "2026-12-04T16:56:00.489Z",
-              "images": [],
-              "variants": []
             },
             {
               "id": "cmx97s2zn007rvppk3ufiksbm",
@@ -41265,24 +42245,6 @@
           ],
           "generations": [
             {
-              "id": "cmx9quqe300hpvppwm2ykzne7",
-              "modelId": "cmx986gft00invp7slh6935hm",
-              "name": "All generations",
-              "code": null,
-              "startYear": 1994,
-              "endYear": 2019,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:46.683Z",
-              "updatedAt": "2026-12-05T01:38:46.683Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986gfw00irvp7srn9iao4c",
               "modelId": "cmx986gft00invp7slh6935hm",
               "name": "Production (1994–2019)",
@@ -41297,6 +42259,24 @@
               "description": "Tough 7/9-seater MUV built for Indian highways.",
               "createdAt": "2026-12-04T16:56:00.956Z",
               "updatedAt": "2026-12-04T16:56:00.956Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx9quqe300hpvppwm2ykzne7",
+              "modelId": "cmx986gft00invp7slh6935hm",
+              "name": "All generations",
+              "code": null,
+              "startYear": 1994,
+              "endYear": 2019,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:46.683Z",
+              "updatedAt": "2026-12-05T01:38:46.683Z",
               "images": [],
               "variants": []
             }
@@ -41646,26 +42626,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97waaf00ddvpvs2k6korm6",
-              "modelId": "cmx97waab00d9vpvsld47gcn1",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2017,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG",
-                "ELECTRIC"
-              ],
-              "description": "4-star rated compact sedan with EV & CNG options.",
-              "createdAt": "2026-12-04T16:48:06.423Z",
-              "updatedAt": "2026-12-04T16:56:00.647Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quqq200j5vppwj33hpvrz",
               "modelId": "cmx97waab00d9vpvsld47gcn1",
               "name": "1st Gen",
@@ -41691,6 +42651,26 @@
                   "generationId": "cmx9quqq200j5vppwj33hpvrz"
                 }
               ]
+            },
+            {
+              "id": "cmx97waaf00ddvpvs2k6korm6",
+              "modelId": "cmx97waab00d9vpvsld47gcn1",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2017,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG",
+                "ELECTRIC"
+              ],
+              "description": "4-star rated compact sedan with EV & CNG options.",
+              "createdAt": "2026-12-04T16:48:06.423Z",
+              "updatedAt": "2026-12-04T16:56:00.647Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9quqq400j9vppwhtlit3cw",
@@ -42310,25 +43290,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986j5i00ugvp7s6twj75tg",
-              "modelId": "cmx986j5f00ucvp7sszudadc4",
-              "name": "Production (2003–2020)",
-              "code": null,
-              "startYear": 2003,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "World’s bestselling sedan nameplate.",
-              "createdAt": "2026-12-04T16:56:04.471Z",
-              "updatedAt": "2026-12-04T16:56:04.471Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qutnc00zwvppwzrcb6nea",
               "modelId": "cmx986j5f00ucvp7sszudadc4",
               "name": "All generations",
@@ -42354,6 +43315,25 @@
                   "generationId": "cmx9qutnc00zwvppwzrcb6nea"
                 }
               ]
+            },
+            {
+              "id": "cmx986j5i00ugvp7s6twj75tg",
+              "modelId": "cmx986j5f00ucvp7sszudadc4",
+              "name": "Production (2003–2020)",
+              "code": null,
+              "startYear": 2003,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "World’s bestselling sedan nameplate.",
+              "createdAt": "2026-12-04T16:56:04.471Z",
+              "updatedAt": "2026-12-04T16:56:04.471Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -42881,25 +43861,6 @@
           ],
           "generations": [
             {
-              "id": "cmx97wbss00luvpvsumxzvg8z",
-              "modelId": "cmx97wbsp00lqvpvsbsvfi3te",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2019,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "Refined premium hatchback with 360 camera and HUD.",
-              "createdAt": "2026-12-04T16:48:08.380Z",
-              "updatedAt": "2026-12-04T16:56:04.057Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qutxf0114vppw6z880mk8",
               "modelId": "cmx97wbsp00lqvpvsbsvfi3te",
               "name": "1st Gen",
@@ -42932,6 +43893,25 @@
                   "generationId": "cmx9qutxf0114vppw6z880mk8"
                 }
               ]
+            },
+            {
+              "id": "cmx97wbss00luvpvsumxzvg8z",
+              "modelId": "cmx97wbsp00lqvpvsbsvfi3te",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2019,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "Refined premium hatchback with 360 camera and HUD.",
+              "createdAt": "2026-12-04T16:48:08.380Z",
+              "updatedAt": "2026-12-04T16:56:04.057Z",
+              "images": [],
+              "variants": []
             },
             {
               "id": "cmx9qutxi011avppwit16l2bq",
@@ -43189,25 +44169,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986j7p00uovp7s37c9qn1c",
-              "modelId": "cmx986j7l00ukvp7sw1nxhk4s",
-              "name": "Production (2005–2016)",
-              "code": null,
-              "startYear": 2005,
-              "endYear": 2016,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "DIESEL",
-                "PETROL"
-              ],
-              "description": "1st-gen benchmark highway MPV.",
-              "createdAt": "2026-12-04T16:56:04.549Z",
-              "updatedAt": "2026-12-04T16:56:04.549Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qutct00y0vppwx7ane6s5",
               "modelId": "cmx986j7l00ukvp7sw1nxhk4s",
               "name": "All generations",
@@ -43223,6 +44184,25 @@
               "description": null,
               "createdAt": "2026-12-05T01:38:50.526Z",
               "updatedAt": "2026-12-05T01:38:50.526Z",
+              "images": [],
+              "variants": []
+            },
+            {
+              "id": "cmx986j7p00uovp7s37c9qn1c",
+              "modelId": "cmx986j7l00ukvp7sw1nxhk4s",
+              "name": "Production (2005–2016)",
+              "code": null,
+              "startYear": 2005,
+              "endYear": 2016,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL",
+                "PETROL"
+              ],
+              "description": "1st-gen benchmark highway MPV.",
+              "createdAt": "2026-12-04T16:56:04.549Z",
+              "updatedAt": "2026-12-04T16:56:04.549Z",
               "images": [],
               "variants": []
             }
@@ -43917,6 +44897,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986jg800vkvp7sg3su766o",
+              "modelId": "cmx986jg500vgvp7se9tk2804",
+              "name": "Production (2020–2022)",
+              "code": null,
+              "startYear": 2020,
+              "endYear": 2022,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "Compact urban SUV.",
+              "createdAt": "2026-12-04T16:56:04.857Z",
+              "updatedAt": "2026-12-04T16:56:04.857Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qutzl011mvppwxwr1cw51",
               "modelId": "cmx986jg500vgvp7se9tk2804",
               "name": "All generations",
@@ -43955,24 +44953,6 @@
                   "generationId": "cmx9qutzl011mvppwxwr1cw51"
                 }
               ]
-            },
-            {
-              "id": "cmx986jg800vkvp7sg3su766o",
-              "modelId": "cmx986jg500vgvp7se9tk2804",
-              "name": "Production (2020–2022)",
-              "code": null,
-              "startYear": 2020,
-              "endYear": 2022,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Compact urban SUV.",
-              "createdAt": "2026-12-04T16:56:04.857Z",
-              "updatedAt": "2026-12-04T16:56:04.857Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -44268,6 +45248,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986jih00vwvp7s5jbqy9aw",
+              "modelId": "cmx986jie00vsvp7shrd43ufg",
+              "name": "Current Generation",
+              "code": null,
+              "startYear": 2020,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "HYBRID"
+              ],
+              "description": "Ultra-luxury hybrid VIP lounge MPV.",
+              "createdAt": "2026-12-04T16:56:04.937Z",
+              "updatedAt": "2026-12-04T16:56:04.937Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quubt013ivppwg1s8lela",
               "modelId": "cmx986jie00vsvp7shrd43ufg",
               "name": "All generations",
@@ -44327,24 +45325,6 @@
                   "generationId": "cmx9quubt013ivppwg1s8lela"
                 }
               ]
-            },
-            {
-              "id": "cmx986jih00vwvp7s5jbqy9aw",
-              "modelId": "cmx986jie00vsvp7shrd43ufg",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "HYBRID"
-              ],
-              "description": "Ultra-luxury hybrid VIP lounge MPV.",
-              "createdAt": "2026-12-04T16:56:04.937Z",
-              "updatedAt": "2026-12-04T16:56:04.937Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -44425,6 +45405,24 @@
           ],
           "generations": [
             {
+              "id": "cmx986jdz00vavp7s2x45b8iy",
+              "modelId": "cmx986jdw00v6vp7sywd5yr92",
+              "name": "Production (2018–2021)",
+              "code": null,
+              "startYear": 2018,
+              "endYear": 2021,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "7-airbag standard executive sedan.",
+              "createdAt": "2026-12-04T16:56:04.775Z",
+              "updatedAt": "2026-12-04T16:56:04.775Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9qutvf010wvppwqt785vbu",
               "modelId": "cmx986jdw00v6vp7sywd5yr92",
               "name": "All generations",
@@ -44456,24 +45454,6 @@
                   "generationId": "cmx9qutvf010wvppwqt785vbu"
                 }
               ]
-            },
-            {
-              "id": "cmx986jdz00vavp7s2x45b8iy",
-              "modelId": "cmx986jdw00v6vp7sywd5yr92",
-              "name": "Production (2018–2021)",
-              "code": null,
-              "startYear": 2018,
-              "endYear": 2021,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "7-airbag standard executive sedan.",
-              "createdAt": "2026-12-04T16:56:04.775Z",
-              "updatedAt": "2026-12-04T16:56:04.775Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -44991,25 +45971,6 @@
           ],
           "generations": [
             {
-              "id": "cmx986lt0016evp7s7u8u1ig8",
-              "modelId": "cmx986lsx016avp7sbqd7qjfi",
-              "name": "Production (2010–2022)",
-              "code": null,
-              "startYear": 2010,
-              "endYear": 2022,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": "Timeless German hatchback including GT TSI.",
-              "createdAt": "2026-12-04T16:56:07.909Z",
-              "updatedAt": "2026-12-04T16:56:07.909Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quvyx01cwvppwc6bai34x",
               "modelId": "cmx986lsx016avp7sbqd7qjfi",
               "name": "All generations",
@@ -45049,6 +46010,25 @@
                   "generationId": "cmx9quvyx01cwvppwc6bai34x"
                 }
               ]
+            },
+            {
+              "id": "cmx986lt0016evp7s7u8u1ig8",
+              "modelId": "cmx986lsx016avp7sbqd7qjfi",
+              "name": "Production (2010–2022)",
+              "code": null,
+              "startYear": 2010,
+              "endYear": 2022,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "Timeless German hatchback including GT TSI.",
+              "createdAt": "2026-12-04T16:56:07.909Z",
+              "updatedAt": "2026-12-04T16:56:07.909Z",
+              "images": [],
+              "variants": []
             }
           ],
           "years": [
@@ -45205,6 +46185,24 @@
           ],
           "generations": [
             {
+              "id": "cmx97s3wy00eyvppkorlomsdl",
+              "modelId": "cmx97s3wv00euvppkc2lafsbj",
+              "name": "1st Gen",
+              "code": "MQB-A0-IN",
+              "startYear": 2021,
+              "endYear": null,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL"
+              ],
+              "description": "5-star GNCAP adult & child safety.",
+              "createdAt": "2026-12-04T16:44:51.538Z",
+              "updatedAt": "2026-12-04T16:56:07.434Z",
+              "images": [],
+              "variants": []
+            },
+            {
               "id": "cmx9quwh001ewvppwc76pvibk",
               "modelId": "cmx97s3wv00euvppkc2lafsbj",
               "name": "All generations",
@@ -45257,24 +46255,6 @@
                   "generationId": "cmx9quwh001ewvppwc76pvibk"
                 }
               ]
-            },
-            {
-              "id": "cmx97s3wy00eyvppkorlomsdl",
-              "modelId": "cmx97s3wv00euvppkc2lafsbj",
-              "name": "1st Gen",
-              "code": "MQB-A0-IN",
-              "startYear": 2021,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "5-star GNCAP adult & child safety.",
-              "createdAt": "2026-12-04T16:44:51.538Z",
-              "updatedAt": "2026-12-04T16:56:07.434Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
@@ -45348,6 +46328,33 @@
           ],
           "generations": [
             {
+              "id": "cmx9quwaz01e6vppwpcujof4g",
+              "modelId": "cmx97wd0300tavpvsved86tcx",
+              "name": "1st Gen",
+              "code": null,
+              "startYear": 2017,
+              "endYear": 2020,
+              "launchDate": null,
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": null,
+              "createdAt": "2026-12-05T01:38:54.347Z",
+              "updatedAt": "2026-12-05T01:38:54.347Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "cmx97wd0800tgvpvsifmeqwmr",
+                  "modelId": "cmx97wd0300tavpvsved86tcx",
+                  "year": 2020,
+                  "trim": "Standard",
+                  "generationId": "cmx9quwaz01e6vppwpcujof4g"
+                }
+              ]
+            },
+            {
               "id": "cmx97wd0700tevpvsg3l1sgo4",
               "modelId": "cmx97wd0300tavpvsved86tcx",
               "name": "Current Generation",
@@ -45398,33 +46405,6 @@
                   "year": 2021,
                   "trim": "Standard",
                   "generationId": "cmx97wd0700tevpvsg3l1sgo4"
-                }
-              ]
-            },
-            {
-              "id": "cmx9quwaz01e6vppwpcujof4g",
-              "modelId": "cmx97wd0300tavpvsved86tcx",
-              "name": "1st Gen",
-              "code": null,
-              "startYear": 2017,
-              "endYear": 2020,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:54.347Z",
-              "updatedAt": "2026-12-05T01:38:54.347Z",
-              "images": [],
-              "variants": [
-                {
-                  "id": "cmx97wd0800tgvpvsifmeqwmr",
-                  "modelId": "cmx97wd0300tavpvsved86tcx",
-                  "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quwaz01e6vppwpcujof4g"
                 }
               ]
             }
