@@ -22043,67 +22043,387 @@
           "segment": "Discontinued",
           "description": "Status: Discontinued • Fuel: PETROL",
           "firstReleaseYear": 2008,
-          "lastReleaseYear": 2014,
-          "heroImageUrl": "/cars/maruti-suzuki-a-star.webp",
+          "lastReleaseYear": 2013,
+          "heroImageUrl": "/cars/maruti-suzuki-a-star-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx986ebr007lvp7sc5r9w4qo",
+              "id": "astar-model-crossway",
               "modelId": "cmx986ebq007jvp7s2aykcvhq",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-a-star.webp",
-              "thumbUrl": "/cars/maruti-suzuki-a-star-thumb.webp",
-              "altText": "Maruti Suzuki A-Star",
+              "url": "/cars/maruti-suzuki-a-star-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-a-star-crossway.jpg",
+              "altText": "Maruti Suzuki A-Star - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:55:58.216Z"
+              "createdAt": "2026-12-21T16:58:18.853Z"
+            },
+            {
+              "id": "astar-model-front",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-a-star-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-a-star-front.jpg",
+              "altText": "Maruti Suzuki A-Star - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:58:18.853Z"
+            },
+            {
+              "id": "astar-model-left-side",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-a-star-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-a-star-left-side.jpg",
+              "altText": "Maruti Suzuki A-Star - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:58:18.853Z"
+            },
+            {
+              "id": "astar-model-right-side",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-a-star-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-a-star-right-side.jpg",
+              "altText": "Maruti Suzuki A-Star - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:58:18.853Z"
+            },
+            {
+              "id": "astar-model-rear",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-a-star-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-a-star-rear.jpg",
+              "altText": "Maruti Suzuki A-Star - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:58:18.853Z"
             }
           ],
           "generations": [
             {
-              "id": "cmx9qung2000vvppwdjwfdnhn",
-              "modelId": "cmx986ebq007jvp7s2aykcvhq",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2008,
-              "endYear": 2014,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:42.867Z",
-              "updatedAt": "2026-12-05T01:38:42.867Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx986ebs007nvp7s6vv3uu2w",
               "modelId": "cmx986ebq007jvp7s2aykcvhq",
-              "name": "Production (2008–2014)",
-              "code": null,
+              "name": "MARUTI A-STAR",
+              "code": "K10B",
               "startYear": 2008,
-              "endYear": 2014,
-              "launchDate": null,
+              "endYear": 2013,
+              "launchDate": "2008-11-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": "Global compact hatchback with K10B engine.",
+              "description": "11.2008 - 11.2013 • 1.0L Petrol Hatchback (BS3, 66 h.p., K10B).",
               "createdAt": "2026-12-04T16:55:58.217Z",
-              "updatedAt": "2026-12-04T16:55:58.217Z",
-              "images": [],
-              "variants": []
+              "updatedAt": "2026-12-21T16:58:18.853Z",
+              "images": [
+                {
+                  "id": "astar-k10b-crossway",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-a-star-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-a-star-crossway.jpg",
+                  "altText": "Maruti Suzuki A-Star MARUTI A-STAR - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:58:18.853Z"
+                },
+                {
+                  "id": "astar-k10b-front",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-a-star-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-a-star-front.jpg",
+                  "altText": "Maruti Suzuki A-Star MARUTI A-STAR - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:58:18.853Z"
+                },
+                {
+                  "id": "astar-k10b-left-side",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-a-star-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-a-star-left-side.jpg",
+                  "altText": "Maruti Suzuki A-Star MARUTI A-STAR - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:58:18.853Z"
+                },
+                {
+                  "id": "astar-k10b-right-side",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-a-star-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-a-star-right-side.jpg",
+                  "altText": "Maruti Suzuki A-Star MARUTI A-STAR - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:58:18.853Z"
+                },
+                {
+                  "id": "astar-k10b-rear",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-a-star-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-a-star-rear.jpg",
+                  "altText": "Maruti Suzuki A-Star MARUTI A-STAR - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:58:18.853Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "astar-k10b-01",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L AT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-02",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2008,
+                  "trim": "1.0L LXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-03",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L LXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-04",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L LXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-05",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2008,
+                  "trim": "1.0L VXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-06",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L VXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-07",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L VXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-08",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2008,
+                  "trim": "1.0L VXI MT ABS (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2009 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-09",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L VXI MT ABS (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-10",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L VXI MT ABS (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-11",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2008,
+                  "trim": "1.0L ZXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-12",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L ZXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                },
+                {
+                  "id": "astar-k10b-13",
+                  "modelId": "cmx986ebq007jvp7s2aykcvhq",
+                  "year": 2010,
+                  "trim": "1.0L ZXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+                  "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "astar-k10b-01",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L AT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-02",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2008,
+              "trim": "1.0L LXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-03",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L LXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-04",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L LXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-05",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2008,
+              "trim": "1.0L VXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-06",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L VXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-07",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L VXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-08",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2008,
+              "trim": "1.0L VXI MT ABS (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2009 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-09",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L VXI MT ABS (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-10",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L VXI MT ABS (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-11",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2008,
+              "trim": "1.0L ZXI MT (TYPE 1) | Petrol | BS3 | 11.2008 - 04.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-12",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L ZXI MT (TYPE 2) | Petrol | BS3 | 04.2010 - 08.2010 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            },
+            {
+              "id": "astar-k10b-13",
+              "modelId": "cmx986ebq007jvp7s2aykcvhq",
+              "year": 2010,
+              "trim": "1.0L ZXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
+              "generationId": "cmx986ebs007nvp7s6vv3uu2w"
+            }
+          ]
         },
         {
           "id": "cmx9qunk80011vppw0q3ehvc0",
@@ -28612,69 +28932,643 @@
           "slug": "esteem",
           "bodyType": "SEDAN",
           "segment": "Discontinued",
-          "description": "Status: Discontinued • Fuel: PETROL",
+          "description": "Status: Discontinued • Fuel: PETROL, DIESEL",
           "firstReleaseYear": 1994,
-          "lastReleaseYear": 2007,
-          "heroImageUrl": "/cars/maruti-suzuki-esteem.webp",
+          "lastReleaseYear": 2008,
+          "heroImageUrl": "/cars/maruti-suzuki-esteem-type3-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx986dyk006dvp7s1c2s6an6",
+              "id": "esteem-model-crossway",
               "modelId": "cmx986dyi006bvp7s4e9dwy2u",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-esteem.webp",
-              "thumbUrl": "/cars/maruti-suzuki-esteem-thumb.webp",
-              "altText": "Maruti Suzuki Esteem",
+              "url": "/cars/maruti-suzuki-esteem-type3-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-esteem-type3-crossway.jpg",
+              "altText": "Maruti Suzuki Esteem Type-3 - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:55:57.740Z"
+              "createdAt": "2026-12-21T17:24:16.113Z"
+            },
+            {
+              "id": "esteem-model-front",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-esteem-type3-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-esteem-type3-front.jpg",
+              "altText": "Maruti Suzuki Esteem Type-3 - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:24:16.113Z"
+            },
+            {
+              "id": "esteem-model-left-side",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-esteem-type3-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-esteem-type3-left-side.jpg",
+              "altText": "Maruti Suzuki Esteem Type-3 - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:24:16.113Z"
+            },
+            {
+              "id": "esteem-model-right-side",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-esteem-type3-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-esteem-type3-right-side.jpg",
+              "altText": "Maruti Suzuki Esteem Type-3 - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:24:16.113Z"
+            },
+            {
+              "id": "esteem-model-rear",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-esteem-type3-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-esteem-type3-rear.jpg",
+              "altText": "Maruti Suzuki Esteem Type-3 - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:24:16.113Z"
             }
           ],
           "generations": [
             {
-              "id": "cmx986dyl006fvp7sxab1yqsp",
-              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
-              "name": "Production (1994–2007)",
-              "code": null,
-              "startYear": 1994,
-              "endYear": 2007,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "1.3L lightweight sedan dominant in Indian motorsport.",
-              "createdAt": "2026-12-04T16:55:57.742Z",
-              "updatedAt": "2026-12-04T16:55:57.742Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qunbm000nvppw86suopu4",
               "modelId": "cmx986dyi006bvp7s4e9dwy2u",
-              "name": "All generations",
-              "code": null,
+              "name": "MARUTI ESTEEM TYPE-1",
+              "code": "G13BA",
               "startYear": 1994,
-              "endYear": 2007,
-              "launchDate": null,
+              "endYear": 1997,
+              "launchDate": "1994-11-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": null,
+              "description": "11.1994 - 12.1997 • 1.3L Petrol Saloon / Sedan (85 h.p., G13BA).",
               "createdAt": "2026-12-05T01:38:42.707Z",
-              "updatedAt": "2026-12-05T01:38:42.707Z",
-              "images": [],
-              "variants": []
+              "updatedAt": "2026-12-21T17:14:33.504Z",
+              "images": [
+                {
+                  "id": "esteem-type1-crossway",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx9qunbm000nvppw86suopu4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type1-crossway.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-1 - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:14:33.504Z"
+                },
+                {
+                  "id": "esteem-type1-front",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx9qunbm000nvppw86suopu4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type1-front.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-1 - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:14:33.504Z"
+                },
+                {
+                  "id": "esteem-type1-left-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx9qunbm000nvppw86suopu4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type1-left-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-1 - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:14:33.504Z"
+                },
+                {
+                  "id": "esteem-type1-right-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx9qunbm000nvppw86suopu4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type1-right-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-1 - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:14:33.504Z"
+                },
+                {
+                  "id": "esteem-type1-rear",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx9qunbm000nvppw86suopu4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type1-rear.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-1 - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:14:33.504Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "esteem-type1-01",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 1996,
+                  "trim": "1.3L AX (CARB) | Petrol |  | 05.1996 - 12.1997 | 85 h.p. | G13BA",
+                  "generationId": "cmx9qunbm000nvppw86suopu4"
+                },
+                {
+                  "id": "esteem-type1-02",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 1994,
+                  "trim": "1.3L LX (CARB) | Petrol |  | 11.1994 - 12.1997 | 85 h.p. | G13BA",
+                  "generationId": "cmx9qunbm000nvppw86suopu4"
+                },
+                {
+                  "id": "esteem-type1-03",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 1994,
+                  "trim": "1.3L VX (CARB) | Petrol |  | 11.1994 - 12.1997 | 85 h.p. | G13BA",
+                  "generationId": "cmx9qunbm000nvppw86suopu4"
+                }
+              ]
+            },
+            {
+              "id": "esteem-type2-gen",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "name": "MARUTI ESTEEM TYPE-2",
+              "code": "G13BA / G13BB / TUD5",
+              "startYear": 1997,
+              "endYear": 2004,
+              "launchDate": "1997-12-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "12.1997 - 07.2004 • 1.3L - 1.5L Petrol & Diesel Saloon / Sedan (BS1 / BS2, G13BA / G13BB / TUD5).",
+              "createdAt": "2026-12-21T16:41:59.900Z",
+              "updatedAt": "2026-12-21T17:19:27.249Z",
+              "images": [
+                {
+                  "id": "esteem-type2-crossway",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "esteem-type2-gen",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type2-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type2-crossway.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-2 - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:19:27.249Z"
+                },
+                {
+                  "id": "esteem-type2-front",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "esteem-type2-gen",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type2-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type2-front.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-2 - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:19:27.249Z"
+                },
+                {
+                  "id": "esteem-type2-left-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "esteem-type2-gen",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type2-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type2-left-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-2 - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:19:27.249Z"
+                },
+                {
+                  "id": "esteem-type2-right-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "esteem-type2-gen",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type2-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type2-right-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-2 - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:19:27.249Z"
+                },
+                {
+                  "id": "esteem-type2-rear",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "esteem-type2-gen",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type2-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type2-rear.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-2 - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:19:27.249Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "esteem-type2-01",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 1997,
+                  "trim": "1.3L AX (CARB) | Petrol |  | 12.1997 - 03.2000 | 85 h.p. | G13BA",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-02",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2000,
+                  "trim": "1.3L AX (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-03",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 1997,
+                  "trim": "1.3L LX (CARB) | Petrol |  | 12.1997 - 03.2000 | 85 h.p. | G13BA",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-04",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2000,
+                  "trim": "1.3L LX (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-05",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2000,
+                  "trim": "1.3L LXI (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-06",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2000,
+                  "trim": "1.3L VXI (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-07",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2002,
+                  "trim": "1.5L D | Diesel | BS2 | 09.2002 - 07.2004 | 57 h.p. | TUD5",
+                  "generationId": "esteem-type2-gen"
+                },
+                {
+                  "id": "esteem-type2-08",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2002,
+                  "trim": "1.5L DI | Diesel | BS2 | 09.2002 - 07.2004 | 57 h.p. | TUD5",
+                  "generationId": "esteem-type2-gen"
+                }
+              ]
+            },
+            {
+              "id": "cmx986dyl006fvp7sxab1yqsp",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "name": "MARUTI ESTEEM TYPE-3",
+              "code": "G13BB / TUD5",
+              "startYear": 2004,
+              "endYear": 2008,
+              "launchDate": "2004-07-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "07.2004 - 03.2008 • 1.3L - 1.5L Petrol & Diesel Saloon / Sedan (BS2, G13BB / TUD5).",
+              "createdAt": "2026-12-04T16:55:57.742Z",
+              "updatedAt": "2026-12-21T17:24:16.113Z",
+              "images": [
+                {
+                  "id": "esteem-type3-crossway",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type3-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type3-crossway.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-3 - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:24:16.113Z"
+                },
+                {
+                  "id": "esteem-type3-front",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type3-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type3-front.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-3 - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:24:16.113Z"
+                },
+                {
+                  "id": "esteem-type3-left-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type3-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type3-left-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-3 - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:24:16.113Z"
+                },
+                {
+                  "id": "esteem-type3-right-side",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type3-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type3-right-side.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-3 - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:24:16.113Z"
+                },
+                {
+                  "id": "esteem-type3-rear",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-esteem-type3-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-esteem-type3-rear.jpg",
+                  "altText": "Maruti Suzuki Esteem Type-3 - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:24:16.113Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "esteem-type3-01",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2004,
+                  "trim": "1.3L LX (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp"
+                },
+                {
+                  "id": "esteem-type3-02",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2004,
+                  "trim": "1.3L LXI (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp"
+                },
+                {
+                  "id": "esteem-type3-03",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2004,
+                  "trim": "1.3L VXI (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp"
+                },
+                {
+                  "id": "esteem-type3-04",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2004,
+                  "trim": "1.5L D | Diesel | BS2 | 07.2004 - 03.2005 | 57 h.p. | TUD5",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp"
+                },
+                {
+                  "id": "esteem-type3-05",
+                  "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+                  "year": 2004,
+                  "trim": "1.5L DI | Diesel | BS2 | 07.2004 - 03.2005 | 57 h.p. | TUD5",
+                  "generationId": "cmx986dyl006fvp7sxab1yqsp"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "esteem-type1-01",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 1996,
+              "trim": "1.3L AX (CARB) | Petrol |  | 05.1996 - 12.1997 | 85 h.p. | G13BA",
+              "generationId": "cmx9qunbm000nvppw86suopu4"
+            },
+            {
+              "id": "esteem-type1-02",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 1994,
+              "trim": "1.3L LX (CARB) | Petrol |  | 11.1994 - 12.1997 | 85 h.p. | G13BA",
+              "generationId": "cmx9qunbm000nvppw86suopu4"
+            },
+            {
+              "id": "esteem-type1-03",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 1994,
+              "trim": "1.3L VX (CARB) | Petrol |  | 11.1994 - 12.1997 | 85 h.p. | G13BA",
+              "generationId": "cmx9qunbm000nvppw86suopu4"
+            },
+            {
+              "id": "esteem-type2-01",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 1997,
+              "trim": "1.3L AX (CARB) | Petrol |  | 12.1997 - 03.2000 | 85 h.p. | G13BA",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-02",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2000,
+              "trim": "1.3L AX (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-03",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 1997,
+              "trim": "1.3L LX (CARB) | Petrol |  | 12.1997 - 03.2000 | 85 h.p. | G13BA",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-04",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2000,
+              "trim": "1.3L LX (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-05",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2000,
+              "trim": "1.3L LXI (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-06",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2000,
+              "trim": "1.3L VXI (MPFI) | Petrol | BS1 | 03.2000 - 07.2004 | 85 h.p. | G13BB",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-07",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2002,
+              "trim": "1.5L D | Diesel | BS2 | 09.2002 - 07.2004 | 57 h.p. | TUD5",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type2-08",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2002,
+              "trim": "1.5L DI | Diesel | BS2 | 09.2002 - 07.2004 | 57 h.p. | TUD5",
+              "generationId": "esteem-type2-gen"
+            },
+            {
+              "id": "esteem-type3-01",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2004,
+              "trim": "1.3L LX (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+              "generationId": "cmx986dyl006fvp7sxab1yqsp"
+            },
+            {
+              "id": "esteem-type3-02",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2004,
+              "trim": "1.3L LXI (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+              "generationId": "cmx986dyl006fvp7sxab1yqsp"
+            },
+            {
+              "id": "esteem-type3-03",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2004,
+              "trim": "1.3L VXI (MPFI) | Petrol | BS2 | 07.2004 - 03.2008 | 85 h.p. | G13BB",
+              "generationId": "cmx986dyl006fvp7sxab1yqsp"
+            },
+            {
+              "id": "esteem-type3-04",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2004,
+              "trim": "1.5L D | Diesel | BS2 | 07.2004 - 03.2005 | 57 h.p. | TUD5",
+              "generationId": "cmx986dyl006fvp7sxab1yqsp"
+            },
+            {
+              "id": "esteem-type3-05",
+              "modelId": "cmx986dyi006bvp7s4e9dwy2u",
+              "year": 2004,
+              "trim": "1.5L DI | Diesel | BS2 | 07.2004 - 03.2005 | 57 h.p. | TUD5",
+              "generationId": "cmx986dyl006fvp7sxab1yqsp"
+            }
+          ]
         },
         {
           "id": "cmx97w8y20043vpvsajq04i70",
@@ -28686,110 +29580,371 @@
           "description": "Status: On sale • Fuel: PETROL, CNG",
           "firstReleaseYear": 2023,
           "lastReleaseYear": null,
-          "heroImageUrl": "/cars/maruti-suzuki-fronx.webp",
+          "heroImageUrl": "/cars/maruti-suzuki-fronx-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx97w8y40045vpvswc4c5eij",
+              "id": "fronx-model-crossway",
               "modelId": "cmx97w8y20043vpvsajq04i70",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-fronx.webp",
-              "thumbUrl": "/cars/maruti-suzuki-fronx-thumb.webp",
-              "altText": "Maruti Suzuki Fronx",
+              "url": "/cars/maruti-suzuki-fronx-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-fronx-crossway.jpg",
+              "altText": "Maruti Suzuki Fronx - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:48:04.684Z"
+              "createdAt": "2026-12-21T17:29:39.853Z"
+            },
+            {
+              "id": "fronx-model-front",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-fronx-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-fronx-front.jpg",
+              "altText": "Maruti Suzuki Fronx - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:29:39.853Z"
+            },
+            {
+              "id": "fronx-model-left-side",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-fronx-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-fronx-left-side.jpg",
+              "altText": "Maruti Suzuki Fronx - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:29:39.853Z"
+            },
+            {
+              "id": "fronx-model-right-side",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-fronx-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-fronx-right-side.jpg",
+              "altText": "Maruti Suzuki Fronx - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:29:39.853Z"
+            },
+            {
+              "id": "fronx-model-rear",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-fronx-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-fronx-rear.jpg",
+              "altText": "Maruti Suzuki Fronx - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T17:29:39.853Z"
             }
           ],
           "generations": [
             {
               "id": "cmx97w8y50047vpvsgxzsmle4",
               "modelId": "cmx97w8y20043vpvsajq04i70",
-              "name": "Current Generation",
-              "code": null,
+              "name": "MARUTI FRONX",
+              "code": "K10C / K12N",
               "startYear": 2023,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2023-04-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "CNG"
               ],
-              "description": "Sporty crossover with 1.0L Boosterjet turbo option.",
+              "description": "04.2023 - now • 1.0L - 1.2L Petrol & Petrol/CNG Crossover / MPV (BS6.2, K10C / K12N).",
               "createdAt": "2026-12-04T16:48:04.686Z",
-              "updatedAt": "2026-12-04T16:55:56.863Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx9quodu0075vppwt0clmgag",
-              "modelId": "cmx97w8y20043vpvsajq04i70",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
+              "updatedAt": "2026-12-21T17:29:39.853Z",
+              "images": [
+                {
+                  "id": "fronx-gen1-crossway",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-fronx-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-fronx-crossway.jpg",
+                  "altText": "Maruti Suzuki Fronx MARUTI FRONX - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:29:39.853Z"
+                },
+                {
+                  "id": "fronx-gen1-front",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-fronx-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-fronx-front.jpg",
+                  "altText": "Maruti Suzuki Fronx MARUTI FRONX - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:29:39.853Z"
+                },
+                {
+                  "id": "fronx-gen1-left-side",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-fronx-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-fronx-left-side.jpg",
+                  "altText": "Maruti Suzuki Fronx MARUTI FRONX - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:29:39.853Z"
+                },
+                {
+                  "id": "fronx-gen1-right-side",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-fronx-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-fronx-right-side.jpg",
+                  "altText": "Maruti Suzuki Fronx MARUTI FRONX - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:29:39.853Z"
+                },
+                {
+                  "id": "fronx-gen1-rear",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-fronx-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-fronx-rear.jpg",
+                  "altText": "Maruti Suzuki Fronx MARUTI FRONX - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T17:29:39.853Z"
+                }
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:44.082Z",
-              "updatedAt": "2026-12-05T01:38:44.082Z",
-              "images": [],
               "variants": [
                 {
-                  "id": "cmx97w8y8004dvpvslpvcq5o8",
-                  "modelId": "cmx97w8y20043vpvsajq04i70",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9quodu0075vppwt0clmgag"
-                },
-                {
-                  "id": "cmx97w8y7004bvpvsz242xgz0",
-                  "modelId": "cmx97w8y20043vpvsajq04i70",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9quodu0075vppwt0clmgag"
-                },
-                {
-                  "id": "cmx97w8y60049vpvso5gqd6tw",
+                  "id": "fronx-gen1-01",
                   "modelId": "cmx97w8y20043vpvsajq04i70",
                   "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx9quodu0075vppwt0clmgag"
+                  "trim": "1.0L ALPHA AT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-02",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.0L ALPHA MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-03",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.0L DELTA+ MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-04",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.0L ZETA AT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-05",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.0L ZETA MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-06",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L DELTA AGS | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-07",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L DELTA MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-08",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L DELTA MT | Petrol/CNG | BS6.2 | 07.2023 - now | 89 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-09",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L DELTA+ AGS | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-10",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L DELTA+ MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-11",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L SIGMA MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
+                },
+                {
+                  "id": "fronx-gen1-12",
+                  "modelId": "cmx97w8y20043vpvsajq04i70",
+                  "year": 2023,
+                  "trim": "1.2L SIGMA MT | Petrol/CNG | BS6.2 | 07.2023 - now | 89 h.p. | K12N",
+                  "generationId": "cmx97w8y50047vpvsgxzsmle4"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx97w8y8004dvpvslpvcq5o8",
-              "modelId": "cmx97w8y20043vpvsajq04i70",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9quodu0075vppwt0clmgag"
-            },
-            {
-              "id": "cmx97w8y7004bvpvsz242xgz0",
-              "modelId": "cmx97w8y20043vpvsajq04i70",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9quodu0075vppwt0clmgag"
-            },
-            {
-              "id": "cmx97w8y60049vpvso5gqd6tw",
+              "id": "fronx-gen1-01",
               "modelId": "cmx97w8y20043vpvsajq04i70",
               "year": 2023,
-              "trim": "Standard",
-              "generationId": "cmx9quodu0075vppwt0clmgag"
+              "trim": "1.0L ALPHA AT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-02",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.0L ALPHA MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-03",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.0L DELTA+ MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-04",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.0L ZETA AT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-05",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.0L ZETA MT | Petrol | BS6.2 | 04.2023 - now | 98 h.p. | K10C",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-06",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L DELTA AGS | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-07",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L DELTA MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-08",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L DELTA MT | Petrol/CNG | BS6.2 | 07.2023 - now | 89 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-09",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L DELTA+ AGS | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-10",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L DELTA+ MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-11",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L SIGMA MT | Petrol | BS6.2 | 04.2023 - now | 88 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
+            },
+            {
+              "id": "fronx-gen1-12",
+              "modelId": "cmx97w8y20043vpvsajq04i70",
+              "year": 2023,
+              "trim": "1.2L SIGMA MT | Petrol/CNG | BS6.2 | 07.2023 - now | 89 h.p. | K12N",
+              "generationId": "cmx97w8y50047vpvsgxzsmle4"
             }
           ]
         },
@@ -30544,80 +31699,299 @@
           "slug": "s-presso",
           "bodyType": "HATCHBACK",
           "segment": "On sale",
-          "description": "Status: On sale • Fuel: PETROL, CNG",
+          "description": "Status: On sale • Fuel: PETROL, CNG • Body: MPV, Hatchback",
           "firstReleaseYear": 2019,
           "lastReleaseYear": null,
-          "heroImageUrl": "/cars/maruti-suzuki-s-presso.webp",
+          "heroImageUrl": "/cars/maruti-suzuki-s-presso-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx986emg008xvp7sbsn23dks",
+              "id": "spresso-model-crossway",
               "modelId": "cmx986emf008vvp7set138wg0",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-s-presso.webp",
-              "thumbUrl": "/cars/maruti-suzuki-s-presso-thumb.webp",
-              "altText": "Maruti Suzuki S-Presso",
+              "url": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+              "altText": "Maruti Suzuki S-Presso - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:55:58.601Z"
+              "createdAt": "2026-12-21T16:35:54.089Z"
+            },
+            {
+              "id": "spresso-model-front",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-s-presso-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-s-presso-front.jpg",
+              "altText": "Maruti Suzuki S-Presso - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:35:54.089Z"
+            },
+            {
+              "id": "spresso-model-left-side",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+              "altText": "Maruti Suzuki S-Presso - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:35:54.089Z"
+            },
+            {
+              "id": "spresso-model-right-side",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+              "altText": "Maruti Suzuki S-Presso - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:35:54.089Z"
+            },
+            {
+              "id": "spresso-model-rear",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-s-presso-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-s-presso-rear.jpg",
+              "altText": "Maruti Suzuki S-Presso - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-21T16:35:54.089Z"
             }
           ],
           "generations": [
             {
-              "id": "cmx986emi008zvp7ss5qtwnrk",
-              "modelId": "cmx986emf008vvp7set138wg0",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2019,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "High-seating urban mini-SUV.",
-              "createdAt": "2026-12-04T16:55:58.602Z",
-              "updatedAt": "2026-12-04T16:55:58.602Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9qunr7001zvppwmjugdbqh",
               "modelId": "cmx986emf008vvp7set138wg0",
-              "name": "1st Gen",
-              "code": null,
+              "name": "MARUTI S-PRESSO (BS6)",
+              "code": "K10B",
               "startYear": 2019,
-              "endYear": 2021,
-              "launchDate": null,
+              "endYear": 2022,
+              "launchDate": "2019-09-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "CNG"
               ],
-              "description": null,
+              "description": "09.2019 - 06.2022 • 1.0L Petrol & Petrol/CNG MPV, Hatchback (BS6, 67 h.p., K10B).",
               "createdAt": "2026-12-05T01:38:43.267Z",
-              "updatedAt": "2026-12-05T01:38:43.267Z",
-              "images": [],
+              "updatedAt": "2026-12-21T16:35:54.089Z",
+              "images": [
+                {
+                  "id": "spresso-k10b-crossway",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6) - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10b-front",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-front.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6) - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10b-left-side",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6) - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10b-right-side",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6) - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10b-rear",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-rear.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6) - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx986emj0093vp7s9k5zgqs2",
+                  "id": "spresso-bs6-01",
                   "modelId": "cmx986emf008vvp7set138wg0",
-                  "year": 2021,
-                  "trim": "Standard",
+                  "year": 2019,
+                  "trim": "1.0L LXI MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
                   "generationId": "cmx9qunr7001zvppwmjugdbqh"
                 },
                 {
-                  "id": "cmx986emi0091vp7s97b2kwv3",
+                  "id": "spresso-bs6-02",
                   "modelId": "cmx986emf008vvp7set138wg0",
-                  "year": 2020,
-                  "trim": "Standard",
+                  "year": 2019,
+                  "trim": "1.0L LXI MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-03",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L LXI(O) MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-04",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L LXI(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-05",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L STD MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-06",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L STD(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-07",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-08",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-09",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-10",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI(O) AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-11",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-12",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI(O) MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-13",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI+ AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+                  "generationId": "cmx9qunr7001zvppwmjugdbqh"
+                },
+                {
+                  "id": "spresso-bs6-14",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2019,
+                  "trim": "1.0L VXI+ MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
                   "generationId": "cmx9qunr7001zvppwmjugdbqh"
                 }
               ]
@@ -30625,47 +31999,161 @@
             {
               "id": "cmx9qunr90025vppwitstn9nw",
               "modelId": "cmx986emf008vvp7set138wg0",
-              "name": "2022 Facelift",
-              "code": null,
+              "name": "MARUTI S-PRESSO (BS6.2)",
+              "code": "K10C",
               "startYear": 2022,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2022-07-01T00:00:00.000Z",
               "isFacelift": true,
               "fuelTypes": [
                 "PETROL",
                 "CNG"
               ],
-              "description": null,
+              "description": "07.2022 - now • 1.0L Petrol & Petrol/CNG MPV, Hatchback (BS6.2, 67 h.p., K10C).",
               "createdAt": "2026-12-05T01:38:43.270Z",
-              "updatedAt": "2026-12-05T01:38:43.270Z",
-              "images": [],
+              "updatedAt": "2026-12-21T16:35:54.089Z",
+              "images": [
+                {
+                  "id": "spresso-k10c-crossway",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr90025vppwitstn9nw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-crossway.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6.2) - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10c-front",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr90025vppwitstn9nw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-front.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6.2) - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10c-left-side",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr90025vppwitstn9nw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-left-side.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6.2) - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10c-right-side",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr90025vppwitstn9nw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-right-side.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6.2) - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                },
+                {
+                  "id": "spresso-k10c-rear",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "generationId": "cmx9qunr90025vppwitstn9nw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-presso-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-presso-rear.jpg",
+                  "altText": "Maruti Suzuki S-Presso MARUTI S-PRESSO (BS6.2) - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-21T16:35:54.089Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx986emm009bvp7s9o64ykya",
-                  "modelId": "cmx986emf008vvp7set138wg0",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9qunr90025vppwitstn9nw"
-                },
-                {
-                  "id": "cmx986emm0099vp7srkam83b1",
-                  "modelId": "cmx986emf008vvp7set138wg0",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9qunr90025vppwitstn9nw"
-                },
-                {
-                  "id": "cmx986eml0097vp7stofamada",
-                  "modelId": "cmx986emf008vvp7set138wg0",
-                  "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx9qunr90025vppwitstn9nw"
-                },
-                {
-                  "id": "cmx986emk0095vp7s8n2nzshj",
+                  "id": "spresso-bs62-01",
                   "modelId": "cmx986emf008vvp7set138wg0",
                   "year": 2022,
-                  "trim": "Standard",
+                  "trim": "1.0L LXI MT | Petrol/CNG | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-02",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L LXI MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-03",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L STD MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-04",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L VXI MT | Petrol/CNG | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-05",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L VXI MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-06",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L VXI(O) AGS | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-07",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L VXI+ MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+                  "generationId": "cmx9qunr90025vppwitstn9nw"
+                },
+                {
+                  "id": "spresso-bs62-08",
+                  "modelId": "cmx986emf008vvp7set138wg0",
+                  "year": 2022,
+                  "trim": "1.0L VXI+(O) AGS | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
                   "generationId": "cmx9qunr90025vppwitstn9nw"
                 }
               ]
@@ -30673,45 +32161,157 @@
           ],
           "years": [
             {
-              "id": "cmx986emm009bvp7s9o64ykya",
-              "modelId": "cmx986emf008vvp7set138wg0",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9qunr90025vppwitstn9nw"
-            },
-            {
-              "id": "cmx986emm0099vp7srkam83b1",
-              "modelId": "cmx986emf008vvp7set138wg0",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9qunr90025vppwitstn9nw"
-            },
-            {
-              "id": "cmx986eml0097vp7stofamada",
-              "modelId": "cmx986emf008vvp7set138wg0",
-              "year": 2023,
-              "trim": "Standard",
-              "generationId": "cmx9qunr90025vppwitstn9nw"
-            },
-            {
-              "id": "cmx986emk0095vp7s8n2nzshj",
+              "id": "spresso-bs62-01",
               "modelId": "cmx986emf008vvp7set138wg0",
               "year": 2022,
-              "trim": "Standard",
+              "trim": "1.0L LXI MT | Petrol/CNG | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
               "generationId": "cmx9qunr90025vppwitstn9nw"
             },
             {
-              "id": "cmx986emj0093vp7s9k5zgqs2",
+              "id": "spresso-bs62-02",
               "modelId": "cmx986emf008vvp7set138wg0",
-              "year": 2021,
-              "trim": "Standard",
+              "year": 2022,
+              "trim": "1.0L LXI MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-03",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L STD MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-04",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L VXI MT | Petrol/CNG | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-05",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L VXI MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-06",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L VXI(O) AGS | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-07",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L VXI+ MT | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs62-08",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2022,
+              "trim": "1.0L VXI+(O) AGS | Petrol | BS6.2 | 07.2022 - now | 67 h.p. | K10C",
+              "generationId": "cmx9qunr90025vppwitstn9nw"
+            },
+            {
+              "id": "spresso-bs6-01",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L LXI MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
               "generationId": "cmx9qunr7001zvppwmjugdbqh"
             },
             {
-              "id": "cmx986emi0091vp7s97b2kwv3",
+              "id": "spresso-bs6-02",
               "modelId": "cmx986emf008vvp7set138wg0",
-              "year": 2020,
-              "trim": "Standard",
+              "year": 2019,
+              "trim": "1.0L LXI MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-03",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L LXI(O) MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-04",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L LXI(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-05",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L STD MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-06",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L STD(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-07",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-08",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-09",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-10",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI(O) AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-11",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI(O) MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-12",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI(O) MT | Petrol/CNG | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-13",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI+ AGS | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
+              "generationId": "cmx9qunr7001zvppwmjugdbqh"
+            },
+            {
+              "id": "spresso-bs6-14",
+              "modelId": "cmx986emf008vvp7set138wg0",
+              "year": 2019,
+              "trim": "1.0L VXI+ MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
               "generationId": "cmx9qunr7001zvppwmjugdbqh"
             }
           ]
