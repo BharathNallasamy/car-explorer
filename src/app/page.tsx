@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { Car } from 'lucide-react';
 import {
+  FUEL_FILTER_OPTIONS,
   getCarMakes,
   getDistinctCountries,
   searchCarModels,
@@ -26,17 +27,19 @@ const BODY_TYPES = [
 
 /**
  * Cars & Models directory page displaying all car makes with keyboard-navigable
- * model search, country filtering, and body-type filtering from static JSON data.
+ * model search, country filtering, body-type filtering, and fuel-type filtering
+ * from static JSON data.
  */
 export default function CarsDirectoryPage() {
   const [search, setSearch] = useState('');
   const [country, setCountry] = useState('');
   const [bodyType, setBodyType] = useState('');
+  const [fuelType, setFuelType] = useState('');
 
   const distinctCountries = useMemo(() => getDistinctCountries(), []);
   const makes = useMemo(
-    () => getCarMakes({ search, country, bodyType }),
-    [search, country, bodyType]
+    () => getCarMakes({ search, country, bodyType, fuelType }),
+    [search, country, bodyType, fuelType]
   );
   const suggestions = useMemo(() => searchCarModels(search), [search]);
 
@@ -93,6 +96,21 @@ export default function CarsDirectoryPage() {
             {BODY_TYPES.map((bt) => (
               <option key={bt} value={bt}>
                 {bt}
+              </option>
+            ))}
+          </SelectField>
+        </div>
+
+        <div className="min-w-[170px]">
+          <SelectField
+            value={fuelType}
+            onChange={(e) => setFuelType(e.target.value)}
+            aria-label="Filter by fuel type"
+          >
+            <option value="">All Fuel Types</option>
+            {FUEL_FILTER_OPTIONS.map((option) => (
+              <option key={option.value} value={option.value}>
+                {option.label}
               </option>
             ))}
           </SelectField>

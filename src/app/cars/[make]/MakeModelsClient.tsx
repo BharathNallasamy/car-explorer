@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import { ArrowLeft, Calendar, Car } from 'lucide-react';
-import { getMakeBySlug, withBasePath } from '@/lib/cars-data';
+import { FUEL_FILTER_OPTIONS, getMakeBySlug, withBasePath } from '@/lib/cars-data';
 import { SelectField } from '@/components/ui/SelectField';
 import { VehicleSearchBox } from '@/components/cars/VehicleSearchBox';
 
@@ -25,15 +25,16 @@ interface MakeModelsClientProps {
 
 /**
  * Interactive client view for a car make listing all its models with body-type
- * filtering and keyboard-navigable model search.
+ * filtering, fuel-type filtering, and keyboard-navigable model search.
  */
 export function MakeModelsClient({ makeSlug }: MakeModelsClientProps) {
   const [bodyType, setBodyType] = useState('');
+  const [fuelType, setFuelType] = useState('');
   const [search, setSearch] = useState('');
 
   const data = useMemo(
-    () => (makeSlug ? getMakeBySlug(makeSlug, bodyType) : null),
-    [makeSlug, bodyType]
+    () => (makeSlug ? getMakeBySlug(makeSlug, bodyType, fuelType) : null),
+    [makeSlug, bodyType, fuelType]
   );
 
   const filteredModels = useMemo(() => {
@@ -96,6 +97,21 @@ export function MakeModelsClient({ makeSlug }: MakeModelsClientProps) {
               {BODY_TYPES.map((bt) => (
                 <option key={bt} value={bt}>
                   {bt}
+                </option>
+              ))}
+            </SelectField>
+          </div>
+
+          <div className="min-w-[180px]">
+            <SelectField
+              value={fuelType}
+              onChange={(e) => setFuelType(e.target.value)}
+              aria-label="Filter by fuel type"
+            >
+              <option value="">All Fuel Types</option>
+              {FUEL_FILTER_OPTIONS.map((option) => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
                 </option>
               ))}
             </SelectField>

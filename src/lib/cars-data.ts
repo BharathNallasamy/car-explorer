@@ -7,6 +7,8 @@ import {
   CarModelDetail,
   CarModelSummary,
   CarYearVariant,
+  FuelFilterValue,
+  FuelType,
 } from '@/types/cars';
 
 interface RawModel extends CarModelSummary {
@@ -58,21 +60,72 @@ export function getDistinctCountries(): string[] {
 }
 
 /**
- * Queries car makes with optional search, country, and body-type filters.
+ * Fuel filter options displayed in dropdown menus, mapping each selectable value
+ * to the fuel types a model must offer across its generations to match.
+ */
+export const FUEL_FILTER_OPTIONS: Array<{
+  value: FuelFilterValue;
+  label: string;
+  requiredFuels: FuelType[];
+}> = [
+  { value: 'PETROL', label: 'Petrol', requiredFuels: ['PETROL'] },
+  { value: 'DIESEL', label: 'Diesel', requiredFuels: ['DIESEL'] },
+  { value: 'CNG', label: 'CNG', requiredFuels: ['CNG'] },
+  { value: 'PETROL_CNG', label: 'Petrol/CNG', requiredFuels: ['PETROL', 'CNG'] },
+  { value: 'PETROL_DIESEL', label: 'Petrol/Diesel', requiredFuels: ['PETROL', 'DIESEL'] },
+  { value: 'HYBRID', label: 'Hybrid', requiredFuels: ['HYBRID'] },
+  { value: 'PLUGIN_HYBRID', label: 'Plug-in Hybrid', requiredFuels: ['PLUGIN_HYBRID'] },
+  { value: 'ELECTRIC', label: 'Electric', requiredFuels: ['ELECTRIC'] },
+];
+
+/**
+ * Checks whether a car model satisfies the selected fuel filter by inspecting
+ * the union of fuel types offered across all of its generations.
+ */
+function matchesFuelFilter(model: RawModel, fuelType?: string): boolean {
+  const normalized = fuelType?.trim() as FuelFilterValue | '' | undefined;
+  if (!normalized) return true;
+
+  const option = FUEL_FILTER_OPTIONS.find((opt) => opt.value === normalized);
+  if (!option) return true;
+
+  const availableFuels = new Set<FuelType>();
+  for (const gen of model.generations || []) {
+    for (const fuel of gen.fuelTypes || []) {
+      availableFuels.add(fuel);
+    }
+  }
+
+  return option.requiredFuels.every((required) => availableFuels.has(required));
+}
+
+/**
+ * Queries car makes with optional search, country, body-type, and fuel-type filters.
+ * When bodyType or fuelType are provided, a make matches only if at least one of its
+ * models satisfies all active model-level filters simultaneously.
  */
 export function getCarMakes(filters?: {
   search?: string;
   country?: string;
   bodyType?: string;
+  fuelType?: string;
 }): CarMake[] {
   const q = filters?.search?.trim().toLowerCase() || '';
   const country = filters?.country?.trim() || '';
   const bodyType = (filters?.bodyType?.trim() || '') as BodyType | '';
+  const fuelType = filters?.fuelType?.trim() || '';
 
   return catalog.makes
     .filter((make) => {
       if (country && make.country !== country) return false;
-      if (bodyType && !make.models.some((m) => m.bodyType === bodyType)) return false;
+      if (
+        (bodyType || fuelType) &&
+        !make.models.some(
+          (m) => (!bodyType || m.bodyType === bodyType) && matchesFuelFilter(m, fuelType)
+        )
+      ) {
+        return false;
+      }
       if (q) {
         const matchesMake = make.name.toLowerCase().includes(q);
         const matchesModel = make.models.some((m) => m.name.toLowerCase().includes(q));
@@ -132,18 +185,21 @@ export function searchCarModels(
 }
 
 /**
- * Retrieves a single car make and its models, optionally filtered by body type.
+ * Retrieves a single car make and its models, optionally filtered by body type
+ * and fuel type.
  */
 export function getMakeBySlug(
   makeSlug: string,
-  bodyType?: string
+  bodyType?: string,
+  fuelType?: string
 ): (CarMake & { models: CarModelSummary[] }) | null {
   const make = catalog.makes.find((m) => m.slug === makeSlug);
   if (!make) return null;
 
   const bt = (bodyType?.trim() || '') as BodyType | '';
+  const ft = fuelType?.trim() || '';
   const models: CarModelSummary[] = make.models
-    .filter((m) => !bt || m.bodyType === bt)
+    .filter((m) => (!bt || m.bodyType === bt) && matchesFuelFilter(m, ft))
     .map((m) => ({
       id: m.id,
       makeId: m.makeId,

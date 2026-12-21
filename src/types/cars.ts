@@ -18,6 +18,12 @@ export type FuelType =
   | 'PLUGIN_HYBRID'
   | 'ELECTRIC';
 
+/**
+ * Fuel filter values supported by the directory and make filter bars,
+ * covering both single fuel types and dual-fuel model combinations.
+ */
+export type FuelFilterValue = FuelType | 'PETROL_CNG' | 'PETROL_DIESEL';
+
 export interface CarMake {
   id: string;
   name: string;
