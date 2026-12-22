@@ -20,15 +20,15 @@ export const metadata: Metadata = {
 };
 
 /**
- * Root layout for the standalone Car Explorer application with dark carbon styling
- * and a sticky top navigation bar.
+ * Root layout for the standalone Car Explorer application with dark carbon styling,
+ * a sticky top navigation bar, and consistent responsive side padding.
  */
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body className={`${inter.className} flex min-h-dvh flex-col bg-carbon-950 text-slate-100 antialiased`}>
         <header className="sticky top-0 z-40 border-b border-carbon-700/80 bg-carbon-950/90 backdrop-blur">
-          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-12">
             <div className="flex items-center gap-6">
               <Link
                 href="/"

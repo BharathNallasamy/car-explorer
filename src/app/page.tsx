@@ -44,7 +44,7 @@ export default function CarsDirectoryPage() {
   const suggestions = useMemo(() => searchCarModels(search), [search]);
 
   return (
-    <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6">
+    <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6 lg:px-12">
       <div>
         <span className="inline-block rounded-full bg-brand-500/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand-500">
           Vehicle Explorer

@@ -50,7 +50,7 @@ export function MakeModelsClient({ makeSlug }: MakeModelsClientProps) {
   }, [data, search]);
 
   return (
-    <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6">
+    <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6 lg:px-12">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <Link

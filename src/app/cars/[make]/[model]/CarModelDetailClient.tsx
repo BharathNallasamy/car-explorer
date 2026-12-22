@@ -170,7 +170,7 @@ export function CarModelDetailClient({
   };
 
   return (
-    <div className="mx-auto max-w-7xl space-y-10 px-4 py-10 sm:px-6">
+    <div className="mx-auto max-w-7xl space-y-10 px-4 py-10 sm:px-6 lg:px-12">
       {/* Header */}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-carbon-800/80 pb-6">
         <div>
