@@ -138,7 +138,7 @@ export function CarModelDetailClient({
 
   if (!model) {
     return (
-      <div className="mx-auto max-w-4xl px-4 py-16 text-center">
+      <div className="page-container py-16 text-center">
         <p className="text-rose-400">Car model not found</p>
         <Link
           href="/"
@@ -170,7 +170,7 @@ export function CarModelDetailClient({
   };
 
   return (
-    <div className="mx-auto max-w-7xl space-y-10 px-4 py-10 sm:px-6 lg:px-12">
+    <div className="page-container space-y-10 py-10">
       {/* Header */}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-carbon-800/80 pb-6">
         <div>

@@ -24,3 +24,27 @@ body {
   block-size: 100%;
   object-fit: cover;
 }
+
+/**
+ * Shared centered page container used across the header and every Explorer route
+ * so side margins and horizontal padding stay identical everywhere, including
+ * on 1280px laptop viewports at 100% zoom.
+ */
+.page-container {
+  margin-inline: auto;
+  inline-size: 100%;
+  max-inline-size: 72rem;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .page-container {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-container {
+    padding-inline: 3rem;
+  }
+}
