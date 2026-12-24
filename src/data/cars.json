@@ -29801,50 +29801,248 @@
           "bodyType": "SUV",
           "segment": "On sale",
           "description": "Status: On sale • Fuel: ELECTRIC",
-          "firstReleaseYear": 2026,
+          "firstReleaseYear": 2025,
           "lastReleaseYear": null,
-          "heroImageUrl": "/cars/maruti-suzuki-e-vitara.webp",
+          "heroImageUrl": "/cars/maruti-suzuki-e-vitara-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx9quooc008jvppwdfp3z13s",
+              "id": "evitara-model-crossway",
               "modelId": "cmx9quoob008hvppwxwfnmi0y",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-e-vitara.webp",
-              "thumbUrl": "/cars/maruti-suzuki-e-vitara-thumb.webp",
-              "altText": "Maruti Suzuki e Vitara",
+              "url": "/cars/maruti-suzuki-e-vitara-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-e-vitara-crossway.jpg",
+              "altText": "Maruti Suzuki e Vitara - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-05T01:38:44.461Z"
+              "createdAt": "2026-12-24T16:13:43.222Z"
+            },
+            {
+              "id": "evitara-model-front",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-e-vitara-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-e-vitara-front.jpg",
+              "altText": "Maruti Suzuki e Vitara - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:13:43.222Z"
+            },
+            {
+              "id": "evitara-model-left-side",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-e-vitara-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-e-vitara-left-side.jpg",
+              "altText": "Maruti Suzuki e Vitara - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:13:43.222Z"
+            },
+            {
+              "id": "evitara-model-right-side",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-e-vitara-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-e-vitara-right-side.jpg",
+              "altText": "Maruti Suzuki e Vitara - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:13:43.222Z"
+            },
+            {
+              "id": "evitara-model-rear",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-e-vitara-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-e-vitara-rear.jpg",
+              "altText": "Maruti Suzuki e Vitara - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:13:43.222Z"
             }
           ],
           "generations": [
             {
               "id": "cmx9quood008lvppwo2kmjgyt",
               "modelId": "cmx9quoob008hvppwxwfnmi0y",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2026,
+              "name": "MARUTI e-VITARA",
+              "code": "PMSM",
+              "startYear": 2025,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2025-12-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "ELECTRIC"
               ],
-              "description": null,
+              "description": "12.2025 - now • 49 kWh / 61 kWh Electric SUV (142–171 h.p., Permanent Magnet Synchronous Motor).",
               "createdAt": "2026-12-05T01:38:44.462Z",
-              "updatedAt": "2026-12-05T01:38:44.462Z",
-              "images": [],
-              "variants": []
+              "updatedAt": "2026-12-24T16:13:43.222Z",
+              "images": [
+                {
+                  "id": "evitara-gen1-crossway",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-e-vitara-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-e-vitara-crossway.jpg",
+                  "altText": "Maruti Suzuki e Vitara - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:13:43.222Z"
+                },
+                {
+                  "id": "evitara-gen1-front",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-e-vitara-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-e-vitara-front.jpg",
+                  "altText": "Maruti Suzuki e Vitara - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:13:43.222Z"
+                },
+                {
+                  "id": "evitara-gen1-left-side",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-e-vitara-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-e-vitara-left-side.jpg",
+                  "altText": "Maruti Suzuki e Vitara - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:13:43.222Z"
+                },
+                {
+                  "id": "evitara-gen1-right-side",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-e-vitara-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-e-vitara-right-side.jpg",
+                  "altText": "Maruti Suzuki e Vitara - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:13:43.222Z"
+                },
+                {
+                  "id": "evitara-gen1-rear",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-e-vitara-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-e-vitara-rear.jpg",
+                  "altText": "Maruti Suzuki e Vitara - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:13:43.222Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-evitara-01",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "year": 2025,
+                  "trim": "49 KWh DELTA | Electric |  | 12.2025 - now | 142 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt"
+                },
+                {
+                  "id": "maruti-evitara-02",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "year": 2025,
+                  "trim": "61 KWh ALPHA | Electric |  | 12.2025 - now | 171 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt"
+                },
+                {
+                  "id": "maruti-evitara-03",
+                  "modelId": "cmx9quoob008hvppwxwfnmi0y",
+                  "year": 2025,
+                  "trim": "61 KWh ZETA | Electric |  | 12.2025 - now | 171 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+                  "generationId": "cmx9quood008lvppwo2kmjgyt"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "maruti-evitara-01",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "year": 2025,
+              "trim": "49 KWh DELTA | Electric |  | 12.2025 - now | 142 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+              "generationId": "cmx9quood008lvppwo2kmjgyt"
+            },
+            {
+              "id": "maruti-evitara-02",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "year": 2025,
+              "trim": "61 KWh ALPHA | Electric |  | 12.2025 - now | 171 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+              "generationId": "cmx9quood008lvppwo2kmjgyt"
+            },
+            {
+              "id": "maruti-evitara-03",
+              "modelId": "cmx9quoob008hvppwxwfnmi0y",
+              "year": 2025,
+              "trim": "61 KWh ZETA | Electric |  | 12.2025 - now | 171 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
+              "generationId": "cmx9quood008lvppwo2kmjgyt"
+            }
+          ]
         },
         {
           "id": "cmx986efw007vvp7sbkdp9rpc",
@@ -32944,124 +33142,467 @@
           "slug": "ignis",
           "bodyType": "HATCHBACK",
           "segment": "On sale",
-          "description": "Status: On sale • Fuel: PETROL",
+          "description": "Status: On sale • Fuel: PETROL, DIESEL",
           "firstReleaseYear": 2017,
-          "lastReleaseYear": null,
-          "heroImageUrl": "/cars/maruti-suzuki-ignis.webp",
+          "lastReleaseYear": 2026,
+          "heroImageUrl": "/cars/maruti-suzuki-ignis-fl-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx97w92u004tvpvskjldohcr",
+              "id": "ignis-model-crossway",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-ignis.webp",
-              "thumbUrl": "/cars/maruti-suzuki-ignis-thumb.webp",
-              "altText": "Maruti Suzuki Ignis",
+              "url": "/cars/maruti-suzuki-ignis-fl-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-ignis-fl-crossway.jpg",
+              "altText": "Maruti Suzuki Ignis 1st Gen F/L - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:48:04.855Z"
+              "createdAt": "2026-12-24T16:53:02.268Z"
+            },
+            {
+              "id": "ignis-model-front",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-ignis-fl-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-ignis-fl-front.jpg",
+              "altText": "Maruti Suzuki Ignis 1st Gen F/L - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:53:02.268Z"
+            },
+            {
+              "id": "ignis-model-left-side",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-ignis-fl-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-ignis-fl-left-side.jpg",
+              "altText": "Maruti Suzuki Ignis 1st Gen F/L - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:53:02.268Z"
+            },
+            {
+              "id": "ignis-model-right-side",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-ignis-fl-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-ignis-fl-right-side.jpg",
+              "altText": "Maruti Suzuki Ignis 1st Gen F/L - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:53:02.268Z"
+            },
+            {
+              "id": "ignis-model-rear",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-ignis-fl-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-ignis-fl-rear.jpg",
+              "altText": "Maruti Suzuki Ignis 1st Gen F/L - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:53:02.268Z"
             }
           ],
           "generations": [
             {
-              "id": "cmx97w92w004vvpvszwpbzud3",
-              "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2017,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "Funky tall urban hatch sold through NEXA.",
-              "createdAt": "2026-12-04T16:48:04.856Z",
-              "updatedAt": "2026-12-04T16:55:57.026Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quo560055vppwe4npyq0e",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "name": "1st Gen",
-              "code": null,
+              "name": "MARUTI IGNIS 1ST GEN",
+              "code": "K12M / D13A",
               "startYear": 2017,
-              "endYear": 2019,
-              "launchDate": null,
+              "endYear": 2018,
+              "launchDate": "2017-01-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
-                "PETROL"
+                "PETROL",
+                "DIESEL"
               ],
-              "description": null,
+              "description": "01.2017 - 12.2018 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS4, K12M / D13A).",
               "createdAt": "2026-12-05T01:38:43.771Z",
-              "updatedAt": "2026-12-05T01:38:43.771Z",
-              "images": [],
-              "variants": []
+              "updatedAt": "2026-12-24T16:30:40.347Z",
+              "images": [
+                {
+                  "id": "ignis-gen1-crossway",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo560055vppwe4npyq0e",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:30:40.347Z"
+                },
+                {
+                  "id": "ignis-gen1-front",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo560055vppwe4npyq0e",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-gen1-front.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:30:40.347Z"
+                },
+                {
+                  "id": "ignis-gen1-left-side",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo560055vppwe4npyq0e",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:30:40.347Z"
+                },
+                {
+                  "id": "ignis-gen1-right-side",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo560055vppwe4npyq0e",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:30:40.347Z"
+                },
+                {
+                  "id": "ignis-gen1-rear",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo560055vppwe4npyq0e",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:30:40.347Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-ignis-gen1-01",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L ALPHA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-02",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L ALPHA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-03",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L ALPHA SLDA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-04",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L DELTA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-05",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L DELTA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-06",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L SIGMA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-07",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L ZETA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-08",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.2L ZETA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-09",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L ALPHA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-10",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L ALPHA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-11",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L ALPHA SLDA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-12",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L DELTA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-13",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L DELTA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-14",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L SIGMA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-15",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L ZETA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                },
+                {
+                  "id": "maruti-ignis-gen1-16",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2017,
+                  "trim": "1.3L ZETA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+                  "generationId": "cmx9quo560055vppwe4npyq0e"
+                }
+              ]
             },
             {
               "id": "cmx9quo570057vppwewpggmb3",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "name": "2020 Facelift",
-              "code": null,
+              "name": "MARUTI IGNIS 1ST GEN F/L",
+              "code": "K12M",
               "startYear": 2020,
-              "endYear": null,
-              "launchDate": null,
+              "endYear": 2026,
+              "launchDate": "2020-01-01T00:00:00.000Z",
               "isFacelift": true,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": null,
+              "description": "01.2020 - 04.2026 • 1.2L Petrol Hatchback Facelift (BS6, 81 h.p., K12M).",
               "createdAt": "2026-12-05T01:38:43.772Z",
-              "updatedAt": "2026-12-05T01:38:43.772Z",
-              "images": [],
+              "updatedAt": "2026-12-24T16:53:02.268Z",
+              "images": [
+                {
+                  "id": "ignis-fl-crossway",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo570057vppwewpggmb3",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:53:02.268Z"
+                },
+                {
+                  "id": "ignis-fl-front",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo570057vppwewpggmb3",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-fl-front.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:53:02.268Z"
+                },
+                {
+                  "id": "ignis-fl-left-side",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo570057vppwewpggmb3",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:53:02.268Z"
+                },
+                {
+                  "id": "ignis-fl-right-side",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo570057vppwewpggmb3",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:53:02.268Z"
+                },
+                {
+                  "id": "ignis-fl-rear",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "generationId": "cmx9quo570057vppwewpggmb3",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ignis-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ignis-fl-rear.jpg",
+                  "altText": "Maruti Suzuki Ignis 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:53:02.268Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx97w9310057vpvsjvwu7sm6",
-                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo570057vppwewpggmb3"
-                },
-                {
-                  "id": "cmx97w9300055vpvsum3gbfuv",
-                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo570057vppwewpggmb3"
-                },
-                {
-                  "id": "cmx97w92z0053vpvs946yeqs7",
-                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
-                  "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo570057vppwewpggmb3"
-                },
-                {
-                  "id": "cmx97w92z0051vpvsmqdn70pm",
-                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
-                  "year": 2022,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo570057vppwewpggmb3"
-                },
-                {
-                  "id": "cmx97w92y004zvpvss84yb1bx",
-                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo570057vppwewpggmb3"
-                },
-                {
-                  "id": "cmx97w92x004xvpvs7i2z4gr9",
+                  "id": "maruti-ignis-fl-01",
                   "modelId": "cmx97w92t004rvpvsfdiy78qt",
                   "year": 2020,
-                  "trim": "Standard",
+                  "trim": "1.2L ALPHA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-02",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L ALPHA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-03",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L DELTA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-04",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L DELTA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-05",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L SIGMA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-06",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L ZETA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+                  "generationId": "cmx9quo570057vppwewpggmb3"
+                },
+                {
+                  "id": "maruti-ignis-fl-07",
+                  "modelId": "cmx97w92t004rvpvsfdiy78qt",
+                  "year": 2020,
+                  "trim": "1.2L ZETA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
                   "generationId": "cmx9quo570057vppwewpggmb3"
                 }
               ]
@@ -33069,45 +33610,164 @@
           ],
           "years": [
             {
-              "id": "cmx97w9310057vpvsjvwu7sm6",
+              "id": "maruti-ignis-gen1-01",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9quo570057vppwewpggmb3"
+              "year": 2017,
+              "trim": "1.2L ALPHA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
             },
             {
-              "id": "cmx97w9300055vpvsum3gbfuv",
+              "id": "maruti-ignis-gen1-02",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9quo570057vppwewpggmb3"
+              "year": 2017,
+              "trim": "1.2L ALPHA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
             },
             {
-              "id": "cmx97w92z0053vpvs946yeqs7",
+              "id": "maruti-ignis-gen1-03",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "year": 2023,
-              "trim": "Standard",
-              "generationId": "cmx9quo570057vppwewpggmb3"
+              "year": 2017,
+              "trim": "1.2L ALPHA SLDA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
             },
             {
-              "id": "cmx97w92z0051vpvsmqdn70pm",
+              "id": "maruti-ignis-gen1-04",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "year": 2022,
-              "trim": "Standard",
-              "generationId": "cmx9quo570057vppwewpggmb3"
+              "year": 2017,
+              "trim": "1.2L DELTA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
             },
             {
-              "id": "cmx97w92y004zvpvss84yb1bx",
+              "id": "maruti-ignis-gen1-05",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quo570057vppwewpggmb3"
+              "year": 2017,
+              "trim": "1.2L DELTA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
             },
             {
-              "id": "cmx97w92x004xvpvs7i2z4gr9",
+              "id": "maruti-ignis-gen1-06",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.2L SIGMA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-07",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.2L ZETA AGS | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-08",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.2L ZETA MT | Petrol | BS4 | 01.2017 - 12.2018 | 82 h.p. | K12M",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-09",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L ALPHA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-10",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L ALPHA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-11",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L ALPHA SLDA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-12",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L DELTA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-13",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L DELTA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-14",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L SIGMA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-15",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L ZETA AGS | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-gen1-16",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2017,
+              "trim": "1.3L ZETA MT | Diesel | BS4 | 01.2017 - 12.2018 | 74 h.p. | D13A",
+              "generationId": "cmx9quo560055vppwe4npyq0e"
+            },
+            {
+              "id": "maruti-ignis-fl-01",
               "modelId": "cmx97w92t004rvpvsfdiy78qt",
               "year": 2020,
-              "trim": "Standard",
+              "trim": "1.2L ALPHA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-02",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L ALPHA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-03",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L DELTA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-04",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L DELTA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-05",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L SIGMA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-06",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L ZETA AGS | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
+              "generationId": "cmx9quo570057vppwewpggmb3"
+            },
+            {
+              "id": "maruti-ignis-fl-07",
+              "modelId": "cmx97w92t004rvpvsfdiy78qt",
+              "year": 2020,
+              "trim": "1.2L ZETA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
               "generationId": "cmx9quo570057vppwewpggmb3"
             }
           ]
@@ -35305,53 +35965,448 @@
           "name": "SX4",
           "slug": "sx4",
           "bodyType": "SEDAN",
-          "segment": "Mid-size Sedan",
-          "description": "High-ground-clearance executive sedan.",
+          "segment": "Discontinued",
+          "description": "Status: Discontinued • Fuel: DIESEL, PETROL, CNG",
           "firstReleaseYear": 2007,
           "lastReleaseYear": 2014,
-          "heroImageUrl": "/cars/maruti-suzuki-sx4.webp",
+          "heroImageUrl": "/cars/maruti-suzuki-sx4-gen1-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx986e9o007fvp7shwfh2ibu",
+              "id": "sx4-model-crossway",
               "modelId": "cmx986e9n007dvp7samw2u9b7",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-sx4.webp",
-              "thumbUrl": "/cars/maruti-suzuki-sx4-thumb.webp",
-              "altText": "Maruti Suzuki SX4",
+              "url": "/cars/maruti-suzuki-sx4-gen1-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-crossway.jpg",
+              "altText": "Maruti Suzuki SX4 1st Gen - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:55:58.141Z"
+              "createdAt": "2026-12-24T16:42:05.401Z"
+            },
+            {
+              "id": "sx4-model-front",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-sx4-gen1-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-front.jpg",
+              "altText": "Maruti Suzuki SX4 1st Gen - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:42:05.401Z"
+            },
+            {
+              "id": "sx4-model-left-side",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-sx4-gen1-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-left-side.jpg",
+              "altText": "Maruti Suzuki SX4 1st Gen - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:42:05.401Z"
+            },
+            {
+              "id": "sx4-model-right-side",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-sx4-gen1-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-right-side.jpg",
+              "altText": "Maruti Suzuki SX4 1st Gen - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:42:05.401Z"
+            },
+            {
+              "id": "sx4-model-rear",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-sx4-gen1-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-rear.jpg",
+              "altText": "Maruti Suzuki SX4 1st Gen - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T16:42:05.401Z"
             }
           ],
           "generations": [
             {
-              "id": "cmx986e9q007hvp7s25amwokg",
+              "id": "maruti-sx4-gen1",
               "modelId": "cmx986e9n007dvp7samw2u9b7",
-              "name": "Production (2007–2014)",
-              "code": null,
+              "name": "MARUTI SX4 1ST GEN",
+              "code": "D13A / M16A",
               "startYear": 2007,
-              "endYear": 2014,
-              "launchDate": null,
+              "endYear": 2013,
+              "launchDate": "2007-03-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
+                "DIESEL",
                 "PETROL",
-                "DIESEL"
+                "CNG"
               ],
-              "description": "High-ground-clearance executive sedan.",
-              "createdAt": "2026-12-04T16:55:58.142Z",
-              "updatedAt": "2026-12-04T16:55:58.142Z",
-              "images": [],
-              "variants": []
+              "description": "03.2007 - 02.2013 • 1.3L - 1.6L Diesel, Petrol & Petrol/CNG Saloon / Sedan (BS3 / BS4, D13A / M16A).",
+              "createdAt": "2026-12-24T16:38:20.644Z",
+              "updatedAt": "2026-12-24T16:42:05.401Z",
+              "images": [
+                {
+                  "id": "sx4-gen1-crossway",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:42:05.401Z"
+                },
+                {
+                  "id": "sx4-gen1-front",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-front.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:42:05.401Z"
+                },
+                {
+                  "id": "sx4-gen1-left-side",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:42:05.401Z"
+                },
+                {
+                  "id": "sx4-gen1-right-side",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:42:05.401Z"
+                },
+                {
+                  "id": "sx4-gen1-rear",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:42:05.401Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-sx4-gen1-01",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-02",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.3L ZDI LEATHER MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-03",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.3L ZDI MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-04",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L VXI GREEN MT (TYPE 3) | Petrol/CNG | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-05",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2007,
+                  "trim": "1.6L VXI MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-06",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2008,
+                  "trim": "1.6L VXI MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-07",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L VXI MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-08",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L ZXI AT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-09",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L ZXI LEATHER AT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-10",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2007,
+                  "trim": "1.6L ZXI LEATHER MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-11",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2008,
+                  "trim": "1.6L ZXI LEATHER MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-12",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L ZXI LEATHER MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-13",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2010,
+                  "trim": "1.6L ZXI LEATHER MT (TYPE 3) | Petrol/CNG | BS4 | 08.2010 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-14",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2007,
+                  "trim": "1.6L ZXI MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-15",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2008,
+                  "trim": "1.6L ZXI MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-16",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L ZXI MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                },
+                {
+                  "id": "maruti-sx4-gen1-17",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2009,
+                  "trim": "1.6L ZXI MT (TYPE 3) | Petrol/CNG | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "maruti-sx4-gen1-01",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-02",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.3L ZDI LEATHER MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-03",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.3L ZDI MT (TYPE 3) | Diesel | BS4 | 09.2009 - 02.2013 | 89 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-04",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L VXI GREEN MT (TYPE 3) | Petrol/CNG | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-05",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2007,
+              "trim": "1.6L VXI MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-06",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2008,
+              "trim": "1.6L VXI MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-07",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L VXI MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-08",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L ZXI AT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-09",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L ZXI LEATHER AT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-10",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2007,
+              "trim": "1.6L ZXI LEATHER MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-11",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2008,
+              "trim": "1.6L ZXI LEATHER MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-12",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L ZXI LEATHER MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-13",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2010,
+              "trim": "1.6L ZXI LEATHER MT (TYPE 3) | Petrol/CNG | BS4 | 08.2010 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-14",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2007,
+              "trim": "1.6L ZXI MT (TYPE 1) | Petrol | BS3 | 03.2007 - 08.2008 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-15",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2008,
+              "trim": "1.6L ZXI MT (TYPE 2) | Petrol | BS3 | 09.2008 - 08.2009 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-16",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L ZXI MT (TYPE 3) | Petrol | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-17",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2009,
+              "trim": "1.6L ZXI MT (TYPE 3) | Petrol/CNG | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1"
+            }
+          ]
         },
         {
           "id": "cmx986e5c0071vp7sv1hpalw3",
@@ -36726,125 +37781,429 @@
           "description": "Status: On sale • Fuel: PETROL, CNG",
           "firstReleaseYear": 2019,
           "lastReleaseYear": null,
-          "heroImageUrl": "/cars/maruti-suzuki-xl6.webp",
+          "heroImageUrl": "/cars/maruti-suzuki-xl6-fl-crossway.jpg",
           "isActive": true,
           "images": [
             {
-              "id": "cmx97w951005bvpvsf8bi1eme",
+              "id": "xl6-model-crossway",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
               "generationId": null,
               "vehicleYearId": null,
-              "url": "/cars/maruti-suzuki-xl6.webp",
-              "thumbUrl": "/cars/maruti-suzuki-xl6-thumb.webp",
-              "altText": "Maruti Suzuki XL6",
+              "url": "/cars/maruti-suzuki-xl6-fl-crossway.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-xl6-fl-crossway.jpg",
+              "altText": "Maruti Suzuki XL6 1st Gen F/L - Front 3/4 View",
               "type": "HERO",
               "sortOrder": 0,
               "width": 1200,
-              "height": 750,
+              "height": 900,
               "credit": "ApexGear Studio",
               "licence": "CC0-1.0 / Own Asset",
               "sourceUrl": null,
-              "createdAt": "2026-12-04T16:48:04.933Z"
+              "createdAt": "2026-12-24T17:05:51.133Z"
+            },
+            {
+              "id": "xl6-model-front",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-xl6-fl-front.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-xl6-fl-front.jpg",
+              "altText": "Maruti Suzuki XL6 1st Gen F/L - Front View",
+              "type": "FRONT",
+              "sortOrder": 1,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T17:05:51.133Z"
+            },
+            {
+              "id": "xl6-model-left-side",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-xl6-fl-left-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-xl6-fl-left-side.jpg",
+              "altText": "Maruti Suzuki XL6 1st Gen F/L - Left Side Profile",
+              "type": "SIDE",
+              "sortOrder": 2,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T17:05:51.133Z"
+            },
+            {
+              "id": "xl6-model-right-side",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-xl6-fl-right-side.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-xl6-fl-right-side.jpg",
+              "altText": "Maruti Suzuki XL6 1st Gen F/L - Right Side Profile",
+              "type": "SIDE",
+              "sortOrder": 3,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T17:05:51.133Z"
+            },
+            {
+              "id": "xl6-model-rear",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "generationId": null,
+              "vehicleYearId": null,
+              "url": "/cars/maruti-suzuki-xl6-fl-rear.jpg",
+              "thumbUrl": "/cars/maruti-suzuki-xl6-fl-rear.jpg",
+              "altText": "Maruti Suzuki XL6 1st Gen F/L - Rear View",
+              "type": "REAR",
+              "sortOrder": 4,
+              "width": 1200,
+              "height": 900,
+              "credit": "ApexGear Studio",
+              "licence": "CC0-1.0 / Own Asset",
+              "sourceUrl": null,
+              "createdAt": "2026-12-24T17:05:51.133Z"
             }
           ],
           "generations": [
             {
               "id": "cmx9quo9h0063vppwstqu4ipc",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "name": "1st Gen",
-              "code": null,
+              "name": "MARUTI XL6 1ST GEN",
+              "code": "K15B",
               "startYear": 2019,
-              "endYear": 2021,
-              "launchDate": null,
+              "endYear": 2022,
+              "launchDate": "2019-08-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
-                "PETROL",
-                "CNG"
+                "PETROL"
               ],
-              "description": null,
+              "description": "08.2019 - 03.2022 • 1.5L Petrol 6-seater crossover MPV (BS6, 103.2 h.p., K15B).",
               "createdAt": "2026-12-05T01:38:43.926Z",
-              "updatedAt": "2026-12-05T01:38:43.926Z",
-              "images": [],
+              "updatedAt": "2026-12-24T16:18:00.445Z",
+              "images": [
+                {
+                  "id": "xl6-gen1-crossway",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:18:00.445Z"
+                },
+                {
+                  "id": "xl6-gen1-front",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-gen1-front.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:18:00.445Z"
+                },
+                {
+                  "id": "xl6-gen1-left-side",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:18:00.445Z"
+                },
+                {
+                  "id": "xl6-gen1-right-side",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:18:00.445Z"
+                },
+                {
+                  "id": "xl6-gen1-rear",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T16:18:00.445Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx97w954005hvpvs4qr0ya0e",
+                  "id": "maruti-xl6-gen1-01",
                   "modelId": "cmx97w94z0059vpvss5kox4hc",
-                  "year": 2021,
-                  "trim": "Standard",
+                  "year": 2019,
+                  "trim": "1.5L ALPHA AT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
                   "generationId": "cmx9quo9h0063vppwstqu4ipc"
                 },
                 {
-                  "id": "cmx97w953005fvpvs44hx02a0",
+                  "id": "maruti-xl6-gen1-02",
                   "modelId": "cmx97w94z0059vpvss5kox4hc",
-                  "year": 2020,
-                  "trim": "Standard",
+                  "year": 2019,
+                  "trim": "1.5L ALPHA MT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc"
+                },
+                {
+                  "id": "maruti-xl6-gen1-03",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2019,
+                  "trim": "1.5L ZETA AT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+                  "generationId": "cmx9quo9h0063vppwstqu4ipc"
+                },
+                {
+                  "id": "maruti-xl6-gen1-04",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2019,
+                  "trim": "1.5L ZETA MT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
                   "generationId": "cmx9quo9h0063vppwstqu4ipc"
                 }
               ]
             },
             {
-              "id": "cmx97w952005dvpvs53odc92j",
-              "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2019,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": "6-seater captain-chair MPV with ventilated seats.",
-              "createdAt": "2026-12-04T16:48:04.935Z",
-              "updatedAt": "2026-12-04T16:55:57.106Z",
-              "images": [],
-              "variants": []
-            },
-            {
               "id": "cmx9quo9k0069vppwzo9b0uw7",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "name": "2022 Facelift",
-              "code": null,
+              "name": "MARUTI XL6 1ST GEN F/L",
+              "code": "K15C",
               "startYear": 2022,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2022-04-01T00:00:00.000Z",
               "isFacelift": true,
               "fuelTypes": [
                 "PETROL",
                 "CNG"
               ],
-              "description": null,
+              "description": "04.2022 - now • 1.5L Petrol & Petrol/CNG 6-seater crossover MPV Facelift (BS6.2, K15C).",
               "createdAt": "2026-12-05T01:38:43.928Z",
-              "updatedAt": "2026-12-05T01:38:43.928Z",
-              "images": [],
+              "updatedAt": "2026-12-24T17:05:51.133Z",
+              "images": [
+                {
+                  "id": "xl6-fl-crossway",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T17:05:51.133Z"
+                },
+                {
+                  "id": "xl6-fl-front",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-fl-front.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T17:05:51.133Z"
+                },
+                {
+                  "id": "xl6-fl-left-side",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T17:05:51.133Z"
+                },
+                {
+                  "id": "xl6-fl-right-side",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T17:05:51.133Z"
+                },
+                {
+                  "id": "xl6-fl-rear",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-xl6-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-xl6-fl-rear.jpg",
+                  "altText": "Maruti Suzuki XL6 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-24T17:05:51.133Z"
+                }
+              ],
               "variants": [
                 {
-                  "id": "cmx97w956005pvpvs2tertvs6",
-                  "modelId": "cmx97w94z0059vpvss5kox4hc",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
-                },
-                {
-                  "id": "cmx97w956005nvpvs63qzmi6q",
-                  "modelId": "cmx97w94z0059vpvss5kox4hc",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
-                },
-                {
-                  "id": "cmx97w955005lvpvsir10onhg",
-                  "modelId": "cmx97w94z0059vpvss5kox4hc",
-                  "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
-                },
-                {
-                  "id": "cmx97w954005jvpvsb3hj6lts",
+                  "id": "maruti-xl6-fl-01",
                   "modelId": "cmx97w94z0059vpvss5kox4hc",
                   "year": 2022,
-                  "trim": "Standard",
+                  "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-02",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-03",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-04",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-05",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ALPHA+ AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-06",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ALPHA+ AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-07",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ALPHA+ MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-08",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ALPHA+ MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-09",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ZETA AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-10",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ZETA AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-11",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ZETA MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-12",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2022,
+                  "trim": "1.5L ZETA MT | Petrol/CNG | BS6.2 | 10.2022 - 06.2025 | 99 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-13",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ZETA MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+                  "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+                },
+                {
+                  "id": "maruti-xl6-fl-14",
+                  "modelId": "cmx97w94z0059vpvss5kox4hc",
+                  "year": 2025,
+                  "trim": "1.5L ZETA MT | Petrol/CNG | BS6.2 | 07.2025 - now | 99 h.p. | K15C",
                   "generationId": "cmx9quo9k0069vppwzo9b0uw7"
                 }
               ]
@@ -36852,46 +38211,130 @@
           ],
           "years": [
             {
-              "id": "cmx97w956005pvpvs2tertvs6",
+              "id": "maruti-xl6-gen1-01",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+              "year": 2019,
+              "trim": "1.5L ALPHA AT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+              "generationId": "cmx9quo9h0063vppwstqu4ipc"
             },
             {
-              "id": "cmx97w956005nvpvs63qzmi6q",
+              "id": "maruti-xl6-gen1-02",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+              "year": 2019,
+              "trim": "1.5L ALPHA MT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+              "generationId": "cmx9quo9h0063vppwstqu4ipc"
             },
             {
-              "id": "cmx97w955005lvpvsir10onhg",
+              "id": "maruti-xl6-gen1-03",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "year": 2023,
-              "trim": "Standard",
-              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+              "year": 2019,
+              "trim": "1.5L ZETA AT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+              "generationId": "cmx9quo9h0063vppwstqu4ipc"
             },
             {
-              "id": "cmx97w954005jvpvsb3hj6lts",
+              "id": "maruti-xl6-gen1-04",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2019,
+              "trim": "1.5L ZETA MT | Petrol | BS6 | 08.2019 - 03.2022 | 103.2 h.p. | K15B",
+              "generationId": "cmx9quo9h0063vppwstqu4ipc"
+            },
+            {
+              "id": "maruti-xl6-fl-01",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
               "year": 2022,
-              "trim": "Standard",
+              "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
               "generationId": "cmx9quo9k0069vppwzo9b0uw7"
             },
             {
-              "id": "cmx97w954005hvpvs4qr0ya0e",
+              "id": "maruti-xl6-fl-02",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quo9h0063vppwstqu4ipc"
+              "year": 2025,
+              "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
             },
             {
-              "id": "cmx97w953005fvpvs44hx02a0",
+              "id": "maruti-xl6-fl-03",
               "modelId": "cmx97w94z0059vpvss5kox4hc",
-              "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quo9h0063vppwstqu4ipc"
+              "year": 2022,
+              "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-04",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-05",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2022,
+              "trim": "1.5L ALPHA+ AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-06",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ALPHA+ AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-07",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2022,
+              "trim": "1.5L ALPHA+ MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-08",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ALPHA+ MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-09",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2022,
+              "trim": "1.5L ZETA AT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-10",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ZETA AT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-11",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2022,
+              "trim": "1.5L ZETA MT | Petrol | BS6.2 | 04.2022 - 06.2025 | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-12",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2022,
+              "trim": "1.5L ZETA MT | Petrol/CNG | BS6.2 | 10.2022 - 06.2025 | 99 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-13",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ZETA MT | Petrol | BS6.2 | 07.2025 - now | 103 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
+            },
+            {
+              "id": "maruti-xl6-fl-14",
+              "modelId": "cmx97w94z0059vpvss5kox4hc",
+              "year": 2025,
+              "trim": "1.5L ZETA MT | Petrol/CNG | BS6.2 | 07.2025 - now | 99 h.p. | K15C",
+              "generationId": "cmx9quo9k0069vppwzo9b0uw7"
             }
           ]
         },
