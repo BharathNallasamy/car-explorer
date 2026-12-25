@@ -10,9 +10,13 @@ import {
   ChevronLeft,
   ChevronRight,
   ChevronUp,
+  ClipboardList,
   ExternalLink,
   Fuel,
   Maximize2,
+  Package,
+  ShoppingBag,
+  Wrench,
   X,
 } from 'lucide-react';
 import { getModelDetail, withBasePath } from '@/lib/cars-data';
@@ -20,6 +24,57 @@ import { CarGeneration, CarImage, CarYearVariant } from '@/types/cars';
 import { SelectField } from '@/components/ui/SelectField';
 
 const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/shop';
+
+type ModelDetailTab = 'models' | 'specifications' | 'parts' | 'accessories';
+
+const MODEL_DETAIL_TABS: Array<{
+  id: ModelDetailTab;
+  label: string;
+  icon: typeof Car;
+}> = [
+  { id: 'models', label: 'Car Models', icon: Car },
+  { id: 'specifications', label: 'Specifications', icon: ClipboardList },
+  { id: 'parts', label: 'Parts', icon: Wrench },
+  { id: 'accessories', label: 'Accessories', icon: ShoppingBag },
+];
+
+const PART_CATEGORIES = [
+  {
+    title: 'Engine & Service Kits',
+    description: 'Oil filters, air filters, spark plugs, belts, and periodic maintenance kits.',
+  },
+  {
+    title: 'Brakes & Suspension',
+    description: 'Brake pads, rotors, shock absorbers, control arms, and wheel bearings.',
+  },
+  {
+    title: 'Electrical & Lighting',
+    description: 'Headlamps, tail lamps, alternators, batteries, sensors, and relays.',
+  },
+  {
+    title: 'Body & Mirrors',
+    description: 'Bumpers, grilles, side mirrors, wiper blades, and exterior trim panels.',
+  },
+];
+
+const ACCESSORY_CATEGORIES = [
+  {
+    title: 'Floor Mats & Liners',
+    description: 'Custom-fit 3D, 5D, and 7D cabin mats plus waterproof boot liners.',
+  },
+  {
+    title: 'Seat Covers & Comfort',
+    description: 'Model-specific leatherette seat covers, neck pillows, and armrests.',
+  },
+  {
+    title: 'Exterior Styling',
+    description: 'Door visors, chrome garnish, mud flaps, roof rails, and body covers.',
+  },
+  {
+    title: 'Tech & Car Care',
+    description: 'Dash cams, mobile holders, tyre inflators, chargers, and cleaning kits.',
+  },
+];
 
 interface ParsedTrim {
   modification: string;
@@ -78,9 +133,11 @@ interface CarModelDetailClientProps {
 }
 
 /**
- * Interactive client view for a car model showing one primary crossway thumbnail
- * per generation in the top gallery bar, click-to-enlarge multi-angle Generation Image
- * Modal, release timeline with structured modification tables, and year/trim selector.
+ * Interactive client view for a car model featuring a global tab view
+ * (Car Models, Specifications, Parts, Accessories), with Car Models active by
+ * default showing the generation gallery, multi-angle modal, and release timeline.
+ * Grid and flex children use `min-w-0` so long trim labels or wide tables never
+ * overflow the mobile viewport.
  */
 export function CarModelDetailClient({
   makeSlug,
@@ -91,6 +148,7 @@ export function CarModelDetailClient({
     [makeSlug, modelSlug]
   );
 
+  const [activeTab, setActiveTab] = useState<ModelDetailTab>('models');
   const [selectedYearId, setSelectedYearId] = useState(
     () => model?.years[0]?.id || ''
   );
@@ -100,6 +158,7 @@ export function CarModelDetailClient({
   const [expandedGens, setExpandedGens] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
+    setActiveTab('models');
     setSelectedYearId(model?.years[0]?.id || '');
     setActiveImageIdx(0);
     setModalGen(null);
@@ -157,6 +216,41 @@ export function CarModelDetailClient({
   const activeGeneration =
     generationsWithHero[activeImageIdx] || model.generations[0] || null;
   const selectedYear = model.years.find((y) => y.id === selectedYearId) || model.years[0];
+  const storeHref = selectedYear
+    ? `${STORE_URL}?vehicleYearId=${selectedYear.id}`
+    : STORE_URL;
+
+  const specSummary = (() => {
+    const fuels = new Set<string>();
+    const emissions = new Set<string>();
+    const engineCodes = new Set<string>();
+    const powers = new Set<string>();
+
+    for (const gen of model.generations) {
+      for (const ft of gen.fuelTypes || []) fuels.add(ft);
+      if (gen.code) {
+        gen.code
+          .split('/')
+          .map((c) => c.trim())
+          .filter(Boolean)
+          .forEach((c) => engineCodes.add(c));
+      }
+      for (const v of gen.variants || []) {
+        const parsed = parseTrimLabel(v);
+        if (parsed.fuel) fuels.add(parsed.fuel.toUpperCase());
+        if (parsed.emission) emissions.add(parsed.emission);
+        if (parsed.power) powers.add(parsed.power);
+        if (parsed.engineCode) engineCodes.add(parsed.engineCode);
+      }
+    }
+
+    return {
+      fuels: Array.from(fuels),
+      emissions: Array.from(emissions),
+      engineCodes: Array.from(engineCodes),
+      powers: Array.from(powers),
+    };
+  })();
 
   const openGenerationModal = (gen: CarGeneration) => {
     setModalGen(gen);
@@ -210,15 +304,46 @@ export function CarModelDetailClient({
         </div>
       </div>
 
+      {/* Global Model Detail Tabs */}
+      <div
+        role="tablist"
+        aria-label="Vehicle sections"
+        className="flex gap-2 overflow-x-auto rounded-2xl border border-carbon-800 bg-carbon-900 p-1.5"
+      >
+        {MODEL_DETAIL_TABS.map((tab) => {
+          const Icon = tab.icon;
+          const isActive = activeTab === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={isActive}
+              onClick={() => setActiveTab(tab.id)}
+              className={`inline-flex shrink-0 items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all ${
+                isActive
+                  ? 'bg-brand-600 text-white shadow-md shadow-brand-600/20'
+                  : 'text-slate-300 hover:bg-carbon-800 hover:text-white'
+              }`}
+            >
+              <Icon className="h-4 w-4" />
+              {tab.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {activeTab === 'models' && (
+        <div role="tabpanel" aria-label="Car Models" className="min-w-0 space-y-10">
       {/* Gallery + Trim Summary Card */}
       <div className="grid gap-8 lg:grid-cols-3">
-        <div className="space-y-3 lg:col-span-2">
+        <div className="min-w-0 space-y-3 lg:col-span-2">
           <button
             type="button"
             onClick={openActiveHeroModal}
             disabled={!activeGeneration}
             aria-label="Open full-size image gallery"
-            className="media-frame group relative flex cursor-pointer items-center justify-center rounded-2xl border border-carbon-800 bg-carbon-900 shadow-xl transition-all hover:border-brand-500/60 disabled:cursor-default"
+            className="media-frame group relative flex w-full cursor-pointer items-center justify-center rounded-2xl border border-carbon-800 bg-carbon-900 shadow-xl transition-all hover:border-brand-500/60 disabled:cursor-default"
           >
             {activeImg ? (
               <img
@@ -280,7 +405,7 @@ export function CarModelDetailClient({
         </div>
 
         {/* Vehicle Summary & Accessories Store Link */}
-        <div className="h-fit space-y-5 rounded-2xl border border-carbon-800 bg-gradient-to-b from-carbon-900 to-carbon-950 p-6 shadow-xl">
+        <div className="h-fit min-w-0 space-y-5 rounded-2xl border border-carbon-800 bg-gradient-to-b from-carbon-900 to-carbon-950 p-5 shadow-xl sm:p-6">
           <div>
             <h2 className="text-lg font-bold text-white">Vehicle Specifications</h2>
             <p className="mt-1 text-xs text-slate-400">
@@ -325,7 +450,7 @@ export function CarModelDetailClient({
           )}
 
           <a
-            href={selectedYear ? `${STORE_URL}?vehicleYearId=${selectedYear.id}` : STORE_URL}
+            href={storeHref}
             target="_blank"
             rel="noreferrer"
             className="flex w-full items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-brand-600/20 transition-colors hover:bg-brand-500"
@@ -376,7 +501,7 @@ export function CarModelDetailClient({
                   className="overflow-hidden rounded-2xl border border-carbon-800 bg-gradient-to-br from-carbon-900 via-carbon-900 to-carbon-950 shadow-lg transition-colors hover:border-carbon-700"
                 >
                   <div className="flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:justify-between">
-                    <div className="flex-1 space-y-2.5">
+                    <div className="min-w-0 flex-1 space-y-2.5">
                       <div className="flex flex-wrap items-center gap-2.5">
                         <span className="text-xl font-bold tracking-tight text-white">
                           {gen.name}
@@ -540,6 +665,273 @@ export function CarModelDetailClient({
           </div>
         )}
       </section>
+        </div>
+      )}
+
+      {activeTab === 'specifications' && (
+        <section
+          role="tabpanel"
+          aria-label="Specifications"
+          className="min-w-0 space-y-6"
+        >
+          <div className="rounded-2xl border border-carbon-800 bg-carbon-900 p-6">
+            <h2 className="text-xl font-bold text-white">
+              {model.make.name} {model.name} Specifications
+            </h2>
+            <p className="mt-1 text-sm text-slate-400">
+              Overview compiled across all recorded generations and engine variants.
+            </p>
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Make &amp; Model</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.make.name} {model.name}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Body Type</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.bodyType || '—'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Production Span</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.firstReleaseYear || '—'} &ndash; {model.lastReleaseYear || 'Present'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Generations</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.generations.length}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Total Modifications</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.years.length}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Status / Segment</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {model.segment || '—'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Fuel Types</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {specSummary.fuels.length > 0 ? specSummary.fuels.join(', ') : '—'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Emission Norms</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {specSummary.emissions.length > 0 ? specSummary.emissions.join(', ') : '—'}
+                </p>
+              </div>
+              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Power Outputs</p>
+                <p className="mt-1 text-sm font-semibold text-white">
+                  {specSummary.powers.length > 0 ? specSummary.powers.join(', ') : '—'}
+                </p>
+              </div>
+            </div>
+
+            {specSummary.engineCodes.length > 0 && (
+              <div className="mt-5 rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
+                <p className="text-xs font-medium text-slate-400">Engine Codes</p>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {specSummary.engineCodes.map((code) => (
+                    <span
+                      key={code}
+                      className="rounded-md border border-carbon-700 bg-carbon-800 px-2.5 py-1 font-mono text-xs text-slate-100"
+                    >
+                      {code}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+
+          {model.generations.length > 0 && (
+            <div className="overflow-hidden rounded-2xl border border-carbon-800 bg-carbon-900">
+              <div className="border-b border-carbon-800 px-6 py-4">
+                <h3 className="text-lg font-bold text-white">Generation Breakdown</h3>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full min-w-[640px] text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-carbon-800 bg-carbon-950/50 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                      <th className="px-6 py-3">Generation</th>
+                      <th className="px-4 py-3">Period</th>
+                      <th className="px-4 py-3">Engine Code</th>
+                      <th className="px-4 py-3">Fuel Types</th>
+                      <th className="px-6 py-3 text-right">Modifications</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-carbon-800/70">
+                    {model.generations.map((gen) => (
+                      <tr key={gen.id} className="hover:bg-carbon-800/40">
+                        <td className="px-6 py-3.5 font-semibold text-white">
+                          {gen.name}
+                          {gen.isFacelift && (
+                            <span className="ml-2 rounded-full border border-amber-500/30 bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-300">
+                              Facelift
+                            </span>
+                          )}
+                        </td>
+                        <td className="px-4 py-3.5 text-slate-300">
+                          {gen.startYear} &ndash; {gen.endYear || 'Present'}
+                        </td>
+                        <td className="px-4 py-3.5 font-mono text-slate-200">
+                          {gen.code || '—'}
+                        </td>
+                        <td className="px-4 py-3.5 text-slate-300">
+                          {gen.fuelTypes.length > 0 ? gen.fuelTypes.join(', ') : '—'}
+                        </td>
+                        <td className="px-6 py-3.5 text-right font-semibold text-white">
+                          {(gen.variants || []).length}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
+        </section>
+      )}
+
+      {activeTab === 'parts' && (
+        <section role="tabpanel" aria-label="Parts" className="min-w-0 space-y-6">
+          <div className="rounded-2xl border border-carbon-800 bg-carbon-900 p-6">
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <h2 className="text-xl font-bold text-white">
+                  Spare Parts for {model.make.name} {model.name}
+                </h2>
+                <p className="mt-1 text-sm text-slate-400">
+                  Select a trim below to check fitment and browse compatible spare parts in the store.
+                </p>
+              </div>
+              <a
+                href={storeHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-500"
+              >
+                Browse Parts in Store
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            </div>
+
+            {model.years.length > 0 && (
+              <div className="mt-5 max-w-md">
+                <label className="mb-1.5 block text-xs font-medium text-slate-300">
+                  Selected Year &amp; Trim
+                </label>
+                <SelectField
+                  value={selectedYearId}
+                  onChange={(e) => setSelectedYearId(e.target.value)}
+                  aria-label="Select year and trim for parts"
+                >
+                  {model.years.map((y) => (
+                    <option key={y.id} value={y.id}>
+                      {y.year} &mdash; {y.trim}
+                    </option>
+                  ))}
+                </SelectField>
+              </div>
+            )}
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {PART_CATEGORIES.map((category) => (
+                <div
+                  key={category.title}
+                  className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-5"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500/15 text-brand-500">
+                      <Package className="h-4 w-4" />
+                    </span>
+                    <h3 className="text-sm font-bold text-white">{category.title}</h3>
+                  </div>
+                  <p className="mt-2.5 text-xs leading-relaxed text-slate-400">
+                    {category.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {activeTab === 'accessories' && (
+        <section role="tabpanel" aria-label="Accessories" className="min-w-0 space-y-6">
+          <div className="rounded-2xl border border-carbon-800 bg-carbon-900 p-6">
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <h2 className="text-xl font-bold text-white">
+                  Accessories for {model.make.name} {model.name}
+                </h2>
+                <p className="mt-1 text-sm text-slate-400">
+                  Explore exact-fit interior, exterior, and electronics accessories tailored to your selected variant.
+                </p>
+              </div>
+              <a
+                href={storeHref}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-500"
+              >
+                Shop Accessories in Store
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            </div>
+
+            {model.years.length > 0 && (
+              <div className="mt-5 max-w-md">
+                <label className="mb-1.5 block text-xs font-medium text-slate-300">
+                  Selected Year &amp; Trim
+                </label>
+                <SelectField
+                  value={selectedYearId}
+                  onChange={(e) => setSelectedYearId(e.target.value)}
+                  aria-label="Select year and trim for accessories"
+                >
+                  {model.years.map((y) => (
+                    <option key={y.id} value={y.id}>
+                      {y.year} &mdash; {y.trim}
+                    </option>
+                  ))}
+                </SelectField>
+              </div>
+            )}
+
+            <div className="mt-6 grid gap-4 sm:grid-cols-2">
+              {ACCESSORY_CATEGORIES.map((category) => (
+                <div
+                  key={category.title}
+                  className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-5"
+                >
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500/15 text-brand-500">
+                      <ShoppingBag className="h-4 w-4" />
+                    </span>
+                    <h3 className="text-sm font-bold text-white">{category.title}</h3>
+                  </div>
+                  <p className="mt-2.5 text-xs leading-relaxed text-slate-400">
+                    {category.description}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Generation Image Modal */}
       {modalGen && (() => {

@@ -24,6 +24,8 @@ interface SelectFieldProps {
 /**
  * Custom downward-opening dropdown replacing native OS `<select>` popups
  * with optional built-in search filtering and consistent dark styling.
+ * Constrains trigger and popover widths so long option labels truncate cleanly
+ * on narrow mobile screens instead of causing horizontal overflow.
  */
 export function SelectField({
   value = '',
@@ -164,7 +166,7 @@ export function SelectField({
   };
 
   return (
-    <div ref={containerRef} className={`relative ${className}`}>
+    <div ref={containerRef} className={`relative w-full min-w-0 ${className}`}>
       <button
         ref={buttonRef}
         type="button"
@@ -174,9 +176,9 @@ export function SelectField({
         aria-haspopup="listbox"
         onClick={() => !disabled && setOpen((v) => !v)}
         onKeyDown={handleKeyDown}
-        className="flex w-full items-center justify-between gap-2 rounded-xl border border-carbon-700/90 bg-carbon-800/90 py-2.5 pl-3.5 pr-3 text-left text-sm font-medium text-slate-100 shadow-sm transition-all hover:border-slate-500/70 hover:bg-carbon-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/25 disabled:cursor-not-allowed disabled:opacity-45"
+        className="flex w-full min-w-0 items-center justify-between gap-2 rounded-xl border border-carbon-700/90 bg-carbon-800/90 py-2.5 pl-3.5 pr-3 text-left text-sm font-medium text-slate-100 shadow-sm transition-all hover:border-slate-500/70 hover:bg-carbon-800 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/25 disabled:cursor-not-allowed disabled:opacity-45"
       >
-        <span className="truncate">{selected?.label || 'Select...'}</span>
+        <span className="min-w-0 truncate">{selected?.label || 'Select...'}</span>
         <ChevronDown
           className={`h-4 w-4 shrink-0 text-slate-400 transition-transform duration-200 ${
             open ? 'rotate-180 text-brand-500' : ''
@@ -185,7 +187,7 @@ export function SelectField({
       </button>
 
       {open && (
-        <div className="absolute left-0 top-full z-50 mt-2 w-max min-w-full max-w-[300px] overflow-hidden rounded-xl border border-carbon-700 bg-carbon-900/95 shadow-2xl backdrop-blur-md">
+        <div className="absolute left-0 top-full z-50 mt-2 w-max min-w-full max-w-[calc(100vw-2rem)] overflow-hidden rounded-xl border border-carbon-700 bg-carbon-900/95 shadow-2xl backdrop-blur-md sm:max-w-[300px]">
           {showSearch && (
             <div className="border-b border-carbon-800 p-1.5">
               <div className="relative">

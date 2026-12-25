@@ -33807,82 +33807,64 @@
             {
               "id": "cmx9quok20081vppwqt8wpt29",
               "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-              "name": "All generations",
-              "code": null,
+              "name": "MARUTI INVICTO",
+              "code": "M20A-FXS",
               "startYear": 2023,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2023-07-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "HYBRID"
               ],
-              "description": null,
+              "description": "07.2023 - now • 2.0L Strong Hybrid MPV (BS6.2, 150 h.p., M20A-FXS).",
               "createdAt": "2026-12-05T01:38:44.306Z",
-              "updatedAt": "2026-12-05T01:38:44.306Z",
+              "updatedAt": "2026-12-25T16:55:44.742Z",
               "images": [],
               "variants": [
                 {
-                  "id": "cmx97w99q006jvpvss3iqjufw",
-                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9quok20081vppwqt8wpt29"
-                },
-                {
-                  "id": "cmx97w99p006hvpvsropv85wo",
-                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9quok20081vppwqt8wpt29"
-                },
-                {
-                  "id": "cmx97w99o006fvpvs4sietuwp",
+                  "id": "maruti-invicto-01",
                   "modelId": "cmx97w99k0069vpvsi9l0k6n3",
                   "year": 2023,
-                  "trim": "Standard",
+                  "trim": "2.0L ALPHA+ 7S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
+                  "generationId": "cmx9quok20081vppwqt8wpt29"
+                },
+                {
+                  "id": "maruti-invicto-02",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "year": 2023,
+                  "trim": "2.0L ZETA+ 7S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
+                  "generationId": "cmx9quok20081vppwqt8wpt29"
+                },
+                {
+                  "id": "maruti-invicto-03",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "year": 2023,
+                  "trim": "2.0L ZETA+ 8S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
                   "generationId": "cmx9quok20081vppwqt8wpt29"
                 }
               ]
-            },
-            {
-              "id": "cmx97w99o006dvpvsr8zoey7l",
-              "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "HYBRID"
-              ],
-              "description": "Strong-hybrid 7/8-seater flagship MPV.",
-              "createdAt": "2026-12-04T16:48:05.100Z",
-              "updatedAt": "2026-12-04T16:55:57.260Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
             {
-              "id": "cmx97w99q006jvpvss3iqjufw",
-              "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9quok20081vppwqt8wpt29"
-            },
-            {
-              "id": "cmx97w99p006hvpvsropv85wo",
-              "modelId": "cmx97w99k0069vpvsi9l0k6n3",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9quok20081vppwqt8wpt29"
-            },
-            {
-              "id": "cmx97w99o006fvpvs4sietuwp",
+              "id": "maruti-invicto-01",
               "modelId": "cmx97w99k0069vpvsi9l0k6n3",
               "year": 2023,
-              "trim": "Standard",
+              "trim": "2.0L ALPHA+ 7S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
+              "generationId": "cmx9quok20081vppwqt8wpt29"
+            },
+            {
+              "id": "maruti-invicto-02",
+              "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+              "year": 2023,
+              "trim": "2.0L ZETA+ 7S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
+              "generationId": "cmx9quok20081vppwqt8wpt29"
+            },
+            {
+              "id": "maruti-invicto-03",
+              "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+              "year": 2023,
+              "trim": "2.0L ZETA+ 8S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
               "generationId": "cmx9quok20081vppwqt8wpt29"
             }
           ]
@@ -33922,82 +33904,78 @@
             {
               "id": "cmx9quoi0007rvppworq7m2ug",
               "modelId": "cmx97w90d004fvpvs9vpx7850",
-              "name": "All generations",
-              "code": null,
+              "name": "MARUTI JIMNY",
+              "code": "K15B",
               "startYear": 2023,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2023-06-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": null,
+              "description": "06.2023 - now • 1.5L Petrol 5-door ladder-frame 4x4 SUV / Off-road vehicle (BS6.2, 105 h.p., K15B).",
               "createdAt": "2026-12-05T01:38:44.232Z",
-              "updatedAt": "2026-12-05T01:38:44.232Z",
+              "updatedAt": "2026-12-25T16:57:30.991Z",
               "images": [],
               "variants": [
                 {
-                  "id": "cmx97w90i004pvpvsspc129i6",
-                  "modelId": "cmx97w90d004fvpvs9vpx7850",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx9quoi0007rvppworq7m2ug"
-                },
-                {
-                  "id": "cmx97w90i004nvpvsyd0km3mo",
-                  "modelId": "cmx97w90d004fvpvs9vpx7850",
-                  "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx9quoi0007rvppworq7m2ug"
-                },
-                {
-                  "id": "cmx97w90h004lvpvs4inqjrb9",
+                  "id": "maruti-jimny-01",
                   "modelId": "cmx97w90d004fvpvs9vpx7850",
                   "year": 2023,
-                  "trim": "Standard",
+                  "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug"
+                },
+                {
+                  "id": "maruti-jimny-02",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "year": 2023,
+                  "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug"
+                },
+                {
+                  "id": "maruti-jimny-03",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "year": 2023,
+                  "trim": "1.5L ZETA AT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug"
+                },
+                {
+                  "id": "maruti-jimny-04",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "year": 2023,
+                  "trim": "1.5L ZETA MT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
                   "generationId": "cmx9quoi0007rvppworq7m2ug"
                 }
               ]
-            },
-            {
-              "id": "cmx97w90g004jvpvsjcaihplg",
-              "modelId": "cmx97w90d004fvpvs9vpx7850",
-              "name": "Current Generation",
-              "code": null,
-              "startYear": 2023,
-              "endYear": null,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL"
-              ],
-              "description": "5-door ladder-frame 4x4 off-roader with AllGrip Pro.",
-              "createdAt": "2026-12-04T16:48:04.769Z",
-              "updatedAt": "2026-12-04T16:55:56.941Z",
-              "images": [],
-              "variants": []
             }
           ],
           "years": [
             {
-              "id": "cmx97w90i004pvpvsspc129i6",
-              "modelId": "cmx97w90d004fvpvs9vpx7850",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx9quoi0007rvppworq7m2ug"
-            },
-            {
-              "id": "cmx97w90i004nvpvsyd0km3mo",
-              "modelId": "cmx97w90d004fvpvs9vpx7850",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx9quoi0007rvppworq7m2ug"
-            },
-            {
-              "id": "cmx97w90h004lvpvs4inqjrb9",
+              "id": "maruti-jimny-01",
               "modelId": "cmx97w90d004fvpvs9vpx7850",
               "year": 2023,
-              "trim": "Standard",
+              "trim": "1.5L ALPHA AT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+              "generationId": "cmx9quoi0007rvppworq7m2ug"
+            },
+            {
+              "id": "maruti-jimny-02",
+              "modelId": "cmx97w90d004fvpvs9vpx7850",
+              "year": 2023,
+              "trim": "1.5L ALPHA MT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+              "generationId": "cmx9quoi0007rvppworq7m2ug"
+            },
+            {
+              "id": "maruti-jimny-03",
+              "modelId": "cmx97w90d004fvpvs9vpx7850",
+              "year": 2023,
+              "trim": "1.5L ZETA AT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
+              "generationId": "cmx9quoi0007rvppworq7m2ug"
+            },
+            {
+              "id": "maruti-jimny-04",
+              "modelId": "cmx97w90d004fvpvs9vpx7850",
+              "year": 2023,
+              "trim": "1.5L ZETA MT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
               "generationId": "cmx9quoi0007rvppworq7m2ug"
             }
           ]
@@ -34008,8 +33986,8 @@
           "name": "Kizashi",
           "slug": "kizashi",
           "bodyType": "SEDAN",
-          "segment": "D-Segment Sedan",
-          "description": "2.4L CBU flagship sport sedan.",
+          "segment": "Discontinued",
+          "description": "Status: Discontinued • Fuel: PETROL",
           "firstReleaseYear": 2011,
           "lastReleaseYear": 2014,
           "heroImageUrl": "/cars/maruti-suzuki-kizashi.webp",
@@ -34037,23 +34015,53 @@
             {
               "id": "cmx986ei9008hvp7sgtwjtitw",
               "modelId": "cmx986ei6008dvp7s6y3se80c",
-              "name": "Production (2011–2014)",
-              "code": null,
+              "name": "MARUTI KIZASHI",
+              "code": "J24B",
               "startYear": 2011,
               "endYear": 2014,
-              "launchDate": null,
+              "launchDate": "2011-02-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL"
               ],
-              "description": "2.4L CBU flagship sport sedan.",
+              "description": "02.2011 - 12.2014 • 2.4L Petrol Saloon / Sedan (176 h.p., J24B).",
               "createdAt": "2026-12-04T16:55:58.450Z",
-              "updatedAt": "2026-12-04T16:55:58.450Z",
+              "updatedAt": "2026-12-25T16:58:59.763Z",
               "images": [],
-              "variants": []
+              "variants": [
+                {
+                  "id": "maruti-kizashi-01",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "year": 2011,
+                  "trim": "2.4L CVT | Petrol |  | 02.2011 - 12.2014 | 176 h.p. | J24B",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw"
+                },
+                {
+                  "id": "maruti-kizashi-02",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "year": 2011,
+                  "trim": "2.4L MT | Petrol |  | 02.2011 - 12.2014 | 176 h.p. | J24B",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "maruti-kizashi-01",
+              "modelId": "cmx986ei6008dvp7s6y3se80c",
+              "year": 2011,
+              "trim": "2.4L CVT | Petrol |  | 02.2011 - 12.2014 | 176 h.p. | J24B",
+              "generationId": "cmx986ei9008hvp7sgtwjtitw"
+            },
+            {
+              "id": "maruti-kizashi-02",
+              "modelId": "cmx986ei6008dvp7s6y3se80c",
+              "year": 2011,
+              "trim": "2.4L MT | Petrol |  | 02.2011 - 12.2014 | 176 h.p. | J24B",
+              "generationId": "cmx986ei9008hvp7sgtwjtitw"
+            }
+          ]
         },
         {
           "id": "cmx986du5005zvp7srbui5he8",
@@ -34980,45 +34988,300 @@
           ],
           "generations": [
             {
-              "id": "cmx986edw007tvp7s32yw8q0k",
+              "id": "maruti-ritz-gen1",
               "modelId": "cmx986eds007pvp7ss4kjs9y8",
-              "name": "Production (2009–2017)",
-              "code": null,
+              "name": "MARUTI RITZ 1ST GEN",
+              "code": "K12M / D13A",
               "startYear": 2009,
-              "endYear": 2017,
-              "launchDate": null,
+              "endYear": 2012,
+              "launchDate": "2009-04-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "DIESEL"
               ],
-              "description": "Spacious tall hatchback with boomerang tail lamps.",
-              "createdAt": "2026-12-04T16:55:58.292Z",
-              "updatedAt": "2026-12-04T16:55:58.292Z",
+              "description": "04.2009 - 07.2012 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS4, K12M / D13A).",
+              "createdAt": "2026-12-25T16:52:21.387Z",
+              "updatedAt": "2026-12-25T16:52:21.387Z",
               "images": [],
-              "variants": []
+              "variants": [
+                {
+                  "id": "maruti-ritz-gen1-01",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2010,
+                  "trim": "1.2L GENUS VXI MT (TYPE 1) | Petrol | BS4 | 08.2010 - 07.2012 | 85 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-02",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.2L LXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-03",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.2L VXI ABS MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-04",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.2L VXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-05",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.2L ZXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-06",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2010,
+                  "trim": "1.3L GENUS VDI MT (TYPE 1) | Diesel | BS4 | 08.2010 - 07.2012 | 73 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-07",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.3L LDI MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-08",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.3L VDI ABS MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1"
+                },
+                {
+                  "id": "maruti-ritz-gen1-09",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2009,
+                  "trim": "1.3L VDI MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1"
+                }
+              ]
             },
             {
-              "id": "cmx9quni7000zvppwr7w6e8mk",
+              "id": "maruti-ritz-gen1-fl",
               "modelId": "cmx986eds007pvp7ss4kjs9y8",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2009,
+              "name": "MARUTI RITZ 1ST GEN F/L",
+              "code": "K12M / D13A",
+              "startYear": 2012,
               "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
+              "launchDate": "2012-08-01T00:00:00.000Z",
+              "isFacelift": true,
               "fuelTypes": [
                 "PETROL",
                 "DIESEL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:42.943Z",
-              "updatedAt": "2026-12-05T01:38:42.943Z",
+              "description": "08.2012 - 02.2017 • 1.2L - 1.3L Petrol & Diesel Hatchback Facelift (BS4, K12M / D13A).",
+              "createdAt": "2026-12-25T16:54:27.477Z",
+              "updatedAt": "2026-12-25T16:54:27.477Z",
               "images": [],
-              "variants": []
+              "variants": [
+                {
+                  "id": "maruti-ritz-fl-01",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.2L AT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-02",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.2L LXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-03",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.2L VXI ABS MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-04",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.2L VXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-05",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.2L ZXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-06",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-07",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.3L VDI ABS MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-08",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1-fl"
+                },
+                {
+                  "id": "maruti-ritz-fl-09",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "year": 2012,
+                  "trim": "1.3L ZDI MT (TYPE 2) | Diesel | BS4 | 09.2012 - 02.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-ritz-gen1-fl"
+                }
+              ]
             }
           ],
-          "years": []
+          "years": [
+            {
+              "id": "maruti-ritz-gen1-01",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2010,
+              "trim": "1.2L GENUS VXI MT (TYPE 1) | Petrol | BS4 | 08.2010 - 07.2012 | 85 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-02",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.2L LXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-03",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.2L VXI ABS MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-04",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.2L VXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-05",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.2L ZXI MT (TYPE 1) | Petrol | BS4 | 04.2009 - 07.2012 | 85 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-06",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2010,
+              "trim": "1.3L GENUS VDI MT (TYPE 1) | Diesel | BS4 | 08.2010 - 07.2012 | 73 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-07",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.3L LDI MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-08",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.3L VDI ABS MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-gen1-09",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2009,
+              "trim": "1.3L VDI MT (TYPE 1) | Diesel | BS4 | 04.2009 - 07.2012 | 73 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1"
+            },
+            {
+              "id": "maruti-ritz-fl-01",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.2L AT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-02",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.2L LXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-03",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.2L VXI ABS MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-04",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.2L VXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-05",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.2L ZXI MT (TYPE 2) | Petrol | BS4 | 08.2012 - 02.2017 | 84 h.p. | K12M",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-06",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-07",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.3L VDI ABS MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-08",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS4 | 08.2012 - 02.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1-fl"
+            },
+            {
+              "id": "maruti-ritz-fl-09",
+              "modelId": "cmx986eds007pvp7ss4kjs9y8",
+              "year": 2012,
+              "trim": "1.3L ZDI MT (TYPE 2) | Diesel | BS4 | 09.2012 - 02.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-ritz-gen1-fl"
+            }
+          ]
         },
         {
           "id": "cmx986eka008jvp7s8f1fo6tc",
@@ -35027,7 +35290,7 @@
           "slug": "s-cross",
           "bodyType": "SUV",
           "segment": "Discontinued",
-          "description": "Status: Discontinued • Fuel: PETROL, DIESEL",
+          "description": "Status: Discontinued • Fuel: DIESEL, PETROL",
           "firstReleaseYear": 2015,
           "lastReleaseYear": 2022,
           "heroImageUrl": "/cars/maruti-suzuki-s-cross.webp",
@@ -35053,87 +35316,297 @@
           ],
           "generations": [
             {
-              "id": "cmx986ekd008nvp7sf8a4sh59",
+              "id": "maruti-scross-gen1",
               "modelId": "cmx986eka008jvp7s8f1fo6tc",
-              "name": "Production (2015–2022)",
-              "code": null,
+              "name": "MARUTI S-CROSS 1ST GEN",
+              "code": "D13A / D16A",
               "startYear": 2015,
-              "endYear": 2022,
-              "launchDate": null,
+              "endYear": 2017,
+              "launchDate": "2015-08-01T00:00:00.000Z",
               "isFacelift": false,
+              "fuelTypes": [
+                "DIESEL"
+              ],
+              "description": "08.2015 - 08.2017 • 1.3L - 1.6L Diesel Crossover / Hatchback (BS4, D13A / D16A).",
+              "createdAt": "2026-12-25T17:00:19.914Z",
+              "updatedAt": "2026-12-25T17:00:19.914Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "maruti-scross-gen1-01",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.3L ALPHA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-02",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.3L DELTA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-03",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.3L SIGMA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-04",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.3L ZETA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-05",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.6L ALPHA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-06",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.6L DELTA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+                  "generationId": "maruti-scross-gen1"
+                },
+                {
+                  "id": "maruti-scross-gen1-07",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2015,
+                  "trim": "1.6L ZETA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+                  "generationId": "maruti-scross-gen1"
+                }
+              ]
+            },
+            {
+              "id": "maruti-scross-gen1-fl",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "name": "MARUTI S-CROSS 1ST GEN F/L",
+              "code": "D13A / K15B",
+              "startYear": 2017,
+              "endYear": 2022,
+              "launchDate": "2017-08-01T00:00:00.000Z",
+              "isFacelift": true,
               "fuelTypes": [
                 "DIESEL",
                 "PETROL"
               ],
-              "description": "NEXA’s first flagship crossover.",
-              "createdAt": "2026-12-04T16:55:58.526Z",
-              "updatedAt": "2026-12-04T16:55:58.526Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx9quosf0097vppwd6tnwgze",
-              "modelId": "cmx986eka008jvp7s8f1fo6tc",
-              "name": "All generations",
-              "code": null,
-              "startYear": 2015,
-              "endYear": 2022,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "DIESEL"
-              ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:44.607Z",
-              "updatedAt": "2026-12-05T01:38:44.607Z",
+              "description": "08.2017 - 10.2022 • 1.3L - 1.5L Diesel & Petrol Crossover / Hatchback Facelift (BS4 / BS6, D13A / K15B).",
+              "createdAt": "2026-12-25T17:02:30.997Z",
+              "updatedAt": "2026-12-25T17:02:30.997Z",
               "images": [],
               "variants": [
                 {
-                  "id": "cmx986ekf008tvp7skswxaiqa",
+                  "id": "maruti-scross-gen1-fl-01",
                   "modelId": "cmx986eka008jvp7s8f1fo6tc",
-                  "year": 2022,
-                  "trim": "Standard",
-                  "generationId": "cmx9quosf0097vppwd6tnwgze"
+                  "year": 2017,
+                  "trim": "1.3L ALPHA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1-fl"
                 },
                 {
-                  "id": "cmx986ekf008rvp7sm4xu5ie8",
+                  "id": "maruti-scross-gen1-fl-02",
                   "modelId": "cmx986eka008jvp7s8f1fo6tc",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quosf0097vppwd6tnwgze"
+                  "year": 2017,
+                  "trim": "1.3L DELTA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1-fl"
                 },
                 {
-                  "id": "cmx986eke008pvp7sn8w9we34",
+                  "id": "maruti-scross-gen1-fl-03",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2017,
+                  "trim": "1.3L SIGMA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-04",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2017,
+                  "trim": "1.3L ZETA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-05",
                   "modelId": "cmx986eka008jvp7s8f1fo6tc",
                   "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quosf0097vppwd6tnwgze"
+                  "trim": "1.5L ALPHA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-06",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L ALPHA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-07",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L DELTA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-08",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L DELTA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-09",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L SIGMA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-10",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L ZETA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
+                },
+                {
+                  "id": "maruti-scross-gen1-fl-11",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "year": 2020,
+                  "trim": "1.5L ZETA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+                  "generationId": "maruti-scross-gen1-fl"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx986ekf008tvp7skswxaiqa",
+              "id": "maruti-scross-gen1-01",
               "modelId": "cmx986eka008jvp7s8f1fo6tc",
-              "year": 2022,
-              "trim": "Standard",
-              "generationId": "cmx9quosf0097vppwd6tnwgze"
+              "year": 2015,
+              "trim": "1.3L ALPHA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1"
             },
             {
-              "id": "cmx986ekf008rvp7sm4xu5ie8",
+              "id": "maruti-scross-gen1-02",
               "modelId": "cmx986eka008jvp7s8f1fo6tc",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quosf0097vppwd6tnwgze"
+              "year": 2015,
+              "trim": "1.3L DELTA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1"
             },
             {
-              "id": "cmx986eke008pvp7sn8w9we34",
+              "id": "maruti-scross-gen1-03",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2015,
+              "trim": "1.3L SIGMA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1"
+            },
+            {
+              "id": "maruti-scross-gen1-04",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2015,
+              "trim": "1.3L ZETA MT | Diesel | BS4 | 08.2015 - 08.2017 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1"
+            },
+            {
+              "id": "maruti-scross-gen1-05",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2015,
+              "trim": "1.6L ALPHA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+              "generationId": "maruti-scross-gen1"
+            },
+            {
+              "id": "maruti-scross-gen1-06",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2015,
+              "trim": "1.6L DELTA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+              "generationId": "maruti-scross-gen1"
+            },
+            {
+              "id": "maruti-scross-gen1-07",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2015,
+              "trim": "1.6L ZETA MT | Diesel | BS4 | 08.2015 - 08.2017 | 118 h.p. | D16A",
+              "generationId": "maruti-scross-gen1"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-01",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2017,
+              "trim": "1.3L ALPHA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-02",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2017,
+              "trim": "1.3L DELTA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-03",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2017,
+              "trim": "1.3L SIGMA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-04",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2017,
+              "trim": "1.3L ZETA MT | Diesel | BS4 | 08.2017 - 04.2020 | 89 h.p. | D13A",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-05",
               "modelId": "cmx986eka008jvp7s8f1fo6tc",
               "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quosf0097vppwd6tnwgze"
+              "trim": "1.5L ALPHA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-06",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L ALPHA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-07",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L DELTA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-08",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L DELTA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-09",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L SIGMA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-10",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L ZETA AT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
+            },
+            {
+              "id": "maruti-scross-gen1-fl-11",
+              "modelId": "cmx986eka008jvp7s8f1fo6tc",
+              "year": 2020,
+              "trim": "1.5L ZETA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
+              "generationId": "maruti-scross-gen1-fl"
             }
           ]
         },
