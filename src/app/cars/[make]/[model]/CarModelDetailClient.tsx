@@ -15,7 +15,6 @@ import {
   Fuel,
   Maximize2,
   Package,
-  ShoppingBag,
   Users,
   Wrench,
   X,
@@ -26,7 +25,7 @@ import { SelectField } from '@/components/ui/SelectField';
 
 const STORE_URL = process.env.NEXT_PUBLIC_STORE_URL || 'http://localhost:3000/shop';
 
-type ModelDetailTab = 'models' | 'specifications' | 'parts' | 'accessories';
+type ModelDetailTab = 'models' | 'specifications' | 'parts';
 
 const MODEL_DETAIL_TABS: Array<{
   id: ModelDetailTab;
@@ -36,7 +35,6 @@ const MODEL_DETAIL_TABS: Array<{
   { id: 'models', label: 'Car Models', icon: Car },
   { id: 'specifications', label: 'Specifications', icon: ClipboardList },
   { id: 'parts', label: 'Parts', icon: Wrench },
-  { id: 'accessories', label: 'Accessories', icon: ShoppingBag },
 ];
 
 const PART_CATEGORIES = [
@@ -55,25 +53,6 @@ const PART_CATEGORIES = [
   {
     title: 'Body & Mirrors',
     description: 'Bumpers, grilles, side mirrors, wiper blades, and exterior trim panels.',
-  },
-];
-
-const ACCESSORY_CATEGORIES = [
-  {
-    title: 'Floor Mats & Liners',
-    description: 'Custom-fit 3D, 5D, and 7D cabin mats plus waterproof boot liners.',
-  },
-  {
-    title: 'Seat Covers & Comfort',
-    description: 'Model-specific leatherette seat covers, neck pillows, and armrests.',
-  },
-  {
-    title: 'Exterior Styling',
-    description: 'Door visors, chrome garnish, mud flaps, roof rails, and body covers.',
-  },
-  {
-    title: 'Tech & Car Care',
-    description: 'Dash cams, mobile holders, tyre inflators, chargers, and cleaning kits.',
   },
 ];
 
@@ -135,7 +114,7 @@ interface CarModelDetailClientProps {
 
 /**
  * Interactive client view for a car model featuring a global tab view
- * (Car Models, Specifications, Parts, Accessories), with Car Models active by
+ * (Car Models, Specifications, Parts), with Car Models active by
  * default showing a laptop-friendly generation gallery, multi-angle modal, and
  * release timeline. Vertical spacing and the hero image height are kept compact
  * so the car image and summary card fit comfortably above the fold on laptops.
@@ -688,131 +667,98 @@ export function CarModelDetailClient({
         <section
           role="tabpanel"
           aria-label="Specifications"
-          className="min-w-0 space-y-6"
+          className="min-w-0 space-y-5"
         >
-          <div className="rounded-2xl border border-carbon-800 bg-carbon-900 p-6">
-            <h2 className="text-xl font-bold text-white">
-              {model.make.name} {model.name} Specifications
-            </h2>
-            <p className="mt-1 text-sm text-slate-400">
-              Overview compiled across all recorded generations and engine variants.
-            </p>
-
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Make &amp; Model</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.make.name} {model.name}
-                </p>
+          <div className="grid gap-5 md:grid-cols-2">
+            {/* Overview card using the same grouped row style as detailed specs */}
+            <div className="overflow-hidden rounded-2xl border border-carbon-800 bg-carbon-900">
+              <div className="border-b border-carbon-800 bg-carbon-950/50 px-5 py-3.5">
+                <h2 className="text-base font-bold text-white">Overview</h2>
               </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Body Type</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.bodyType || '—'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Seating Capacity</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.seatingCapacity || '—'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Production Span</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.firstReleaseYear || '—'} &ndash; {model.lastReleaseYear || 'Present'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Generations</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.generations.length}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Total Modifications</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.years.length}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Status / Segment</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {model.segment || '—'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Fuel Types</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {specSummary.fuels.length > 0 ? specSummary.fuels.join(', ') : '—'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Emission Norms</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {specSummary.emissions.length > 0 ? specSummary.emissions.join(', ') : '—'}
-                </p>
-              </div>
-              <div className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Power Outputs</p>
-                <p className="mt-1 text-sm font-semibold text-white">
-                  {specSummary.powers.length > 0 ? specSummary.powers.join(', ') : '—'}
-                </p>
-              </div>
-            </div>
-
-            {specSummary.engineCodes.length > 0 && (
-              <div className="mt-5 rounded-xl border border-carbon-800 bg-carbon-950/60 p-4">
-                <p className="text-xs font-medium text-slate-400">Engine Codes</p>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {specSummary.engineCodes.map((code) => (
-                    <span
-                      key={code}
-                      className="rounded-md border border-carbon-700 bg-carbon-800 px-2.5 py-1 font-mono text-xs text-slate-100"
-                    >
-                      {code}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Optional Detailed Specifications (e.g., Wiper Blades, Wheels & Tyres, Lighting) */}
-          {model.detailedSpecs && model.detailedSpecs.length > 0 && (
-            <div className="grid gap-5 md:grid-cols-2">
-              {model.detailedSpecs.map((section) => (
-                <div
-                  key={section.title}
-                  className="overflow-hidden rounded-2xl border border-carbon-800 bg-carbon-900"
-                >
-                  <div className="border-b border-carbon-800 bg-carbon-950/50 px-5 py-3.5">
-                    <h3 className="text-base font-bold text-white">{section.title}</h3>
+              <dl className="divide-y divide-carbon-800/70">
+                {[
+                  { label: 'Make & Model', value: `${model.make.name} ${model.name}` },
+                  { label: 'Body Type', value: model.bodyType || '—' },
+                  { label: 'Seating Capacity', value: model.seatingCapacity || '—' },
+                  {
+                    label: 'Production Span',
+                    value: `${model.firstReleaseYear || '—'} – ${model.lastReleaseYear || 'Present'}`,
+                  },
+                  {
+                    label: 'Generations / Trims',
+                    value: `${model.generations.length} / ${model.years.length}`,
+                  },
+                  { label: 'Status / Segment', value: model.segment || '—' },
+                  {
+                    label: 'Fuel Types',
+                    value: specSummary.fuels.length > 0 ? specSummary.fuels.join(', ') : '—',
+                  },
+                  {
+                    label: 'Emission Norms',
+                    value:
+                      specSummary.emissions.length > 0
+                        ? specSummary.emissions.join(', ')
+                        : '—',
+                  },
+                  {
+                    label: 'Power Outputs',
+                    value: specSummary.powers.length > 0 ? specSummary.powers.join(', ') : '—',
+                  },
+                  {
+                    label: 'Engine Codes',
+                    value:
+                      specSummary.engineCodes.length > 0
+                        ? specSummary.engineCodes.join(', ')
+                        : '—',
+                  },
+                ].map((item) => (
+                  <div
+                    key={item.label}
+                    className="flex flex-col gap-0.5 px-5 py-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4"
+                  >
+                    <dt className="text-xs font-medium text-slate-400 sm:max-w-[45%]">
+                      {item.label}
+                    </dt>
+                    <dd className="text-xs font-semibold text-slate-100 sm:text-right">
+                      {item.value}
+                    </dd>
                   </div>
-                  <dl className="divide-y divide-carbon-800/70">
-                    {section.items.map((item) => (
-                      <div
-                        key={`${section.title}-${item.label}`}
-                        className="flex flex-col gap-0.5 px-5 py-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4"
-                      >
-                        <dt className="text-xs font-medium text-slate-400 sm:max-w-[45%]">
-                          {item.label}
-                        </dt>
-                        <dd className="text-xs sm:text-right">
-                          <span className="font-semibold text-slate-100">{item.value}</span>
-                          {item.note && (
-                            <span className="mt-0.5 block text-[11px] text-slate-400">
-                              {item.note}
-                            </span>
-                          )}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                </div>
-              ))}
+                ))}
+              </dl>
             </div>
-          )}
+
+            {/* Optional Detailed Specifications (e.g., Wiper Blades, Wheels & Tyres, Lighting) */}
+            {model.detailedSpecs?.map((section) => (
+              <div
+                key={section.title}
+                className="overflow-hidden rounded-2xl border border-carbon-800 bg-carbon-900"
+              >
+                <div className="border-b border-carbon-800 bg-carbon-950/50 px-5 py-3.5">
+                  <h3 className="text-base font-bold text-white">{section.title}</h3>
+                </div>
+                <dl className="divide-y divide-carbon-800/70">
+                  {section.items.map((item) => (
+                    <div
+                      key={`${section.title}-${item.label}`}
+                      className="flex flex-col gap-0.5 px-5 py-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4"
+                    >
+                      <dt className="text-xs font-medium text-slate-400 sm:max-w-[45%]">
+                        {item.label}
+                      </dt>
+                      <dd className="text-xs sm:text-right">
+                        <span className="font-semibold text-slate-100">{item.value}</span>
+                        {item.note && (
+                          <span className="mt-0.5 block text-[11px] text-slate-400">
+                            {item.note}
+                          </span>
+                        )}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            ))}
+          </div>
 
           {model.generations.length > 0 && (
             <div className="overflow-hidden rounded-2xl border border-carbon-800 bg-carbon-900">
@@ -914,70 +860,6 @@ export function CarModelDetailClient({
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500/15 text-brand-500">
                       <Package className="h-4 w-4" />
-                    </span>
-                    <h3 className="text-sm font-bold text-white">{category.title}</h3>
-                  </div>
-                  <p className="mt-2.5 text-xs leading-relaxed text-slate-400">
-                    {category.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {activeTab === 'accessories' && (
-        <section role="tabpanel" aria-label="Accessories" className="min-w-0 space-y-6">
-          <div className="rounded-2xl border border-carbon-800 bg-carbon-900 p-6">
-            <div className="flex flex-wrap items-start justify-between gap-4">
-              <div>
-                <h2 className="text-xl font-bold text-white">
-                  Accessories for {model.make.name} {model.name}
-                </h2>
-                <p className="mt-1 text-sm text-slate-400">
-                  Explore exact-fit interior, exterior, and electronics accessories tailored to your selected variant.
-                </p>
-              </div>
-              <a
-                href={storeHref}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-brand-500"
-              >
-                Shop Accessories in Store
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
-            </div>
-
-            {model.years.length > 0 && (
-              <div className="mt-5 max-w-md">
-                <label className="mb-1.5 block text-xs font-medium text-slate-300">
-                  Selected Year &amp; Trim
-                </label>
-                <SelectField
-                  value={selectedYearId}
-                  onChange={(e) => setSelectedYearId(e.target.value)}
-                  aria-label="Select year and trim for accessories"
-                >
-                  {model.years.map((y) => (
-                    <option key={y.id} value={y.id}>
-                      {y.year} &mdash; {y.trim}
-                    </option>
-                  ))}
-                </SelectField>
-              </div>
-            )}
-
-            <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              {ACCESSORY_CATEGORIES.map((category) => (
-                <div
-                  key={category.title}
-                  className="rounded-xl border border-carbon-800 bg-carbon-950/60 p-5"
-                >
-                  <div className="flex items-center gap-2.5">
-                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-500/15 text-brand-500">
-                      <ShoppingBag className="h-4 w-4" />
                     </span>
                     <h3 className="text-sm font-bold text-white">{category.title}</h3>
                   </div>

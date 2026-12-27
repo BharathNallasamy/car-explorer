@@ -27098,6 +27098,11 @@
                   "label": "Spare Wheel",
                   "value": "Full-size steel",
                   "note": "155/80 R13"
+                },
+                {
+                  "label": "Wheel Cup Size",
+                  "value": "13 inch",
+                  "note": "Fits 13\" steel wheels (LXi / VXi / AT)"
                 }
               ]
             },
@@ -27226,24 +27231,34 @@
               "items": [
                 {
                   "label": "Front Brakes",
-                  "value": "Ventilated Disc"
+                  "value": "Ventilated Disc (Brake Pads)"
                 },
                 {
                   "label": "Rear Brakes",
-                  "value": "Drum"
+                  "value": "Drum (Brake Shoes)"
                 },
                 {
                   "label": "Front Suspension",
-                  "value": "MacPherson Strut"
+                  "value": "MacPherson Strut (STR ASSY)"
                 },
                 {
                   "label": "Rear Suspension",
-                  "value": "Isolated Trailing Link",
+                  "value": "Isolated Trailing Link (SHOCK)",
                   "note": "With coil spring"
                 },
                 {
                   "label": "Steering",
                   "value": "Electric Power Steering (EPS)"
+                }
+              ]
+            },
+            {
+              "title": "Interior Fitment",
+              "items": [
+                {
+                  "label": "Steering Cover Size",
+                  "value": "Medium",
+                  "note": "Small / Medium / Large scale • Approx. 37–38 cm (14.5–15\") outer diameter"
                 }
               ]
             }
