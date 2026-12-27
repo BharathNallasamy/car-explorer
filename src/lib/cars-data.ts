@@ -188,7 +188,8 @@ export function searchCarModels(
 
 /**
  * Retrieves a single car make and its models, optionally filtered by body type
- * and fuel type.
+ * and fuel type. Uses the first uploaded generation image as the card thumbnail
+ * when available, falling back to `heroImageUrl`.
  */
 export function getMakeBySlug(
   makeSlug: string,
@@ -200,22 +201,27 @@ export function getMakeBySlug(
 
   const bt = (bodyType?.trim() || '') as BodyType | '';
   const ft = fuelType?.trim() || '';
+
   const models: CarModelSummary[] = make.models
     .filter((m) => (!bt || m.bodyType === bt) && matchesFuelFilter(m, ft))
-    .map((m) => ({
-      id: m.id,
-      makeId: m.makeId,
-      name: m.name,
-      slug: m.slug,
-      bodyType: m.bodyType,
-      seatingCapacity: m.seatingCapacity,
-      segment: m.segment,
-      description: m.description,
-      firstReleaseYear: m.firstReleaseYear,
-      lastReleaseYear: m.lastReleaseYear,
-      heroImageUrl: m.heroImageUrl,
-      _count: { generations: m.generations.length, years: m.years.length },
-    }));
+    .map((m) => {
+      const genHeroUrl = m.generations.find((g) => g.images && g.images.length > 0)
+        ?.images[0]?.url;
+      return {
+        id: m.id,
+        makeId: m.makeId,
+        name: m.name,
+        slug: m.slug,
+        bodyType: m.bodyType,
+        seatingCapacity: m.seatingCapacity,
+        segment: m.segment,
+        description: m.description,
+        firstReleaseYear: m.firstReleaseYear,
+        lastReleaseYear: m.lastReleaseYear,
+        heroImageUrl: genHeroUrl || m.heroImageUrl,
+        _count: { generations: m.generations.length, years: m.years.length },
+      };
+    });
 
   return {
     id: make.id,

@@ -11838,7 +11838,7 @@
           "slug": "aspire",
           "bodyType": "SEDAN",
           "segment": "Discontinued",
-          "description": "Status: Discontinued • Fuel: PETROL, DIESEL • Brand exited India; cars still on road",
+          "description": "Status: Discontinued • Fuel: PETROL, DIESEL",
           "firstReleaseYear": 2015,
           "lastReleaseYear": 2021,
           "heroImageUrl": "/cars/ford-aspire.webp",
@@ -11864,54 +11864,652 @@
           ],
           "generations": [
             {
-              "id": "cmx9quygp01pxvppw2pdvuor5",
+              "id": "ford-figo-aspire-gen1",
               "modelId": "cmx9quygl01ptvppwhqntesh7",
-              "name": "All generations",
-              "code": null,
+              "name": "FORD FIGO ASPIRE 1ST GEN",
+              "code": "SIGMA TI-VCT PFI NA / SOHC DI TC I4 / DURATEC TI-VCT",
               "startYear": 2015,
-              "endYear": 2021,
-              "launchDate": null,
+              "endYear": 2018,
+              "launchDate": "2015-08-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "DIESEL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:57.145Z",
-              "updatedAt": "2026-12-05T01:38:57.145Z",
-              "images": [],
-              "variants": [
+              "description": "08.2015 - 03.2018 • 1.2L - 1.5L Petrol & Diesel Saloon (BS4, SIGMA TI-VCT / DURATEC TI-VCT / SOHC DI TC I4).",
+              "createdAt": "2026-12-27T15:06:22.440Z",
+              "updatedAt": "2026-12-27T15:14:47.155Z",
+              "images": [
                 {
-                  "id": "cmx9quygq01q1vppwk3iworx1",
+                  "id": "figo-aspire-gen1-crossway",
                   "modelId": "cmx9quygl01ptvppwhqntesh7",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quygp01pxvppw2pdvuor5"
+                  "generationId": "ford-figo-aspire-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-crossway.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:14:47.155Z"
                 },
                 {
-                  "id": "cmx9quygq01pzvppw2ccrwji5",
+                  "id": "figo-aspire-gen1-front",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-front.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:14:47.155Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-left-side",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-left-side.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:14:47.155Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-right-side",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-right-side.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:14:47.155Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-rear",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-rear.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:14:47.155Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-aspire-gen1-01",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L AMBIENTE ABS MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-02",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-03",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L SPORTS EDITION MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-04",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-05",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-06",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.2L TREND MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-07",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L AMBIENTE ABS MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-08",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-09",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L SPORTS EDITION MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-10",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM AT | Petrol | BS4 | 08.2015 - 03.2018 | 110 h.p. | DURATEC TI-VCT",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-11",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-12",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-13",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2015,
+                  "trim": "1.5L TREND MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1"
+                }
+              ]
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "name": "FORD FIGO ASPIRE 1ST GEN F/L",
+              "code": "DRAGON / SOHC DI TC I4",
+              "startYear": 2018,
+              "endYear": 2021,
+              "launchDate": "2018-10-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "10.2018 - 09.2021 • 1.2L - 1.5L Petrol & Diesel Saloon Facelift (BS4 / BS6, DRAGON / DRAGON XZ / SOHC DI TC I4).",
+              "createdAt": "2026-12-27T15:12:41.428Z",
+              "updatedAt": "2026-12-27T15:16:22.496Z",
+              "images": [
+                {
+                  "id": "figo-aspire-gen1-fl-crossway",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-fl-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-fl-crossway.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:16:22.496Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-fl-front",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-fl-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-fl-front.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:16:22.496Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-fl-left-side",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-fl-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-fl-left-side.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:16:22.496Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-fl-right-side",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-fl-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-fl-right-side.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:16:22.496Z"
+                },
+                {
+                  "id": "figo-aspire-gen1-fl-rear",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "generationId": "ford-figo-aspire-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-aspire-gen1-fl-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-aspire-gen1-fl-rear.jpg",
+                  "altText": "Ford Figo Aspire 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:16:22.496Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-aspire-gen1-fl-01",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 10.2018 - 01.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-02",
                   "modelId": "cmx9quygl01ptvppwhqntesh7",
                   "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quygp01pxvppw2pdvuor5"
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-03",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-04",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-05",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-06",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM+ MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-07",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.2L TREND MT | Petrol | BS4 | 10.2018 - 01.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-08",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.2L TREND MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-09",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.2L TREND+ MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-10",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-11",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L TITANIUM AT | Petrol | BS4 | 10.2018 - 09.2021 | 110 h.p. | DRAGON XZ",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-12",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-13",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-14",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 10.2018 - 01.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-15",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.5L TITANIUM+ MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-16",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L TREND MT | Diesel | BS4 | 10.2018 - 01.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-17",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2020,
+                  "trim": "1.5L TREND MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-aspire-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-aspire-gen1-fl-18",
+                  "modelId": "cmx9quygl01ptvppwhqntesh7",
+                  "year": 2018,
+                  "trim": "1.5L TREND+ MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-aspire-gen1-fl"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx9quygq01q1vppwk3iworx1",
+              "id": "ford-figo-aspire-gen1-01",
               "modelId": "cmx9quygl01ptvppwhqntesh7",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quygp01pxvppw2pdvuor5"
+              "year": 2015,
+              "trim": "1.2L AMBIENTE ABS MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
             },
             {
-              "id": "cmx9quygq01pzvppw2ccrwji5",
+              "id": "ford-figo-aspire-gen1-02",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-03",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.2L SPORTS EDITION MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-04",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-05",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-06",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.2L TREND MT | Petrol | BS4 | 08.2015 - 03.2018 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-07",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L AMBIENTE ABS MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-08",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-09",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L SPORTS EDITION MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-10",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L TITANIUM AT | Petrol | BS4 | 08.2015 - 03.2018 | 110 h.p. | DURATEC TI-VCT",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-11",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L TITANIUM MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-12",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-13",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2015,
+              "trim": "1.5L TREND MT | Diesel | BS4 | 08.2015 - 03.2018 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-01",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 10.2018 - 01.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-02",
               "modelId": "cmx9quygl01ptvppwhqntesh7",
               "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quygp01pxvppw2pdvuor5"
+              "trim": "1.2L AMBIENTE MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-03",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-04",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.2L TITANIUM MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-05",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-06",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.2L TITANIUM+ MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-07",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.2L TREND MT | Petrol | BS4 | 10.2018 - 01.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-08",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.2L TREND MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-09",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.2L TREND+ MT | Petrol | BS4 | 10.2018 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-10",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-11",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L TITANIUM AT | Petrol | BS4 | 10.2018 - 09.2021 | 110 h.p. | DRAGON XZ",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-12",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L TITANIUM MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-13",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.5L TITANIUM MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-14",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 10.2018 - 01.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-15",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.5L TITANIUM+ MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-16",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L TREND MT | Diesel | BS4 | 10.2018 - 01.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-17",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2020,
+              "trim": "1.5L TREND MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-aspire-gen1-fl"
+            },
+            {
+              "id": "ford-figo-aspire-gen1-fl-18",
+              "modelId": "cmx9quygl01ptvppwhqntesh7",
+              "year": 2018,
+              "trim": "1.5L TREND+ MT | Diesel | BS4 | 10.2018 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-aspire-gen1-fl"
             }
           ],
           "seatingCapacity": "5 Seater"
@@ -12561,36 +13159,438 @@
               ]
             },
             {
-              "id": "cmx9quyen01pnvppwyzj0x5wx",
+              "id": "ford-figo-gen2",
               "modelId": "cmx9quyej01phvppw3oo356u8",
-              "name": "2nd Gen",
-              "code": null,
+              "name": "FORD FIGO 2ND GEN",
+              "code": "SIGMA TI-VCT PFI NA / SOHC DI TC I4 / DURATEC TI-VCT",
               "startYear": 2015,
-              "endYear": 2021,
-              "launchDate": null,
+              "endYear": 2019,
+              "launchDate": "2015-08-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "DIESEL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:57.072Z",
-              "updatedAt": "2026-12-05T01:38:57.072Z",
-              "images": [],
-              "variants": [
+              "description": "08.2015 - 03.2019 • 1.2L - 1.5L Petrol & Diesel Hatchback (BS4, SIGMA TI-VCT / DURATEC TI-VCT / SOHC DI TC I4).",
+              "createdAt": "2026-12-27T14:50:42.242Z",
+              "updatedAt": "2026-12-27T15:03:20.043Z",
+              "images": [
                 {
-                  "id": "cmx9quyeo01prvppwf5h6qt5o",
+                  "id": "figo-gen2-crossway",
                   "modelId": "cmx9quyej01phvppw3oo356u8",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx9quyen01pnvppwyzj0x5wx"
+                  "generationId": "ford-figo-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-crossway.jpg",
+                  "altText": "Ford Figo 2nd Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:03:20.043Z"
                 },
                 {
-                  "id": "cmx9quyeo01ppvppwrtgroysi",
+                  "id": "figo-gen2-front",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-front.jpg",
+                  "altText": "Ford Figo 2nd Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:03:20.043Z"
+                },
+                {
+                  "id": "figo-gen2-left-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-left-side.jpg",
+                  "altText": "Ford Figo 2nd Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:03:20.043Z"
+                },
+                {
+                  "id": "figo-gen2-right-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-right-side.jpg",
+                  "altText": "Ford Figo 2nd Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:03:20.043Z"
+                },
+                {
+                  "id": "figo-gen2-rear",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-rear.jpg",
+                  "altText": "Ford Figo 2nd Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:03:20.043Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-gen2-01",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L AMBIENTE ABS MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-02",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-03",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L BASE MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-04",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L SPORTS EDITION MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-05",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-06",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-07",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.2L TREND MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-08",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L AMBIENTE ABS MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-09",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-10",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L BASE MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-11",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L SPORTS EDITION MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-12",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM AT | Petrol | BS4 | 08.2015 - 03.2019 | 110 h.p. | DURATEC TI-VCT",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-13",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-14",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                },
+                {
+                  "id": "ford-figo-gen2-15",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2015,
+                  "trim": "1.5L TREND MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2"
+                }
+              ]
+            },
+            {
+              "id": "ford-figo-gen2-fl",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "name": "FORD FIGO 2ND GEN F/L",
+              "code": "DRAGON / SOHC DI TC I4",
+              "startYear": 2019,
+              "endYear": 2021,
+              "launchDate": "2019-03-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "03.2019 - 09.2021 • 1.2L - 1.5L Petrol & Diesel Hatchback Facelift (BS4 / BS6, DRAGON / SOHC DI TC I4).",
+              "createdAt": "2026-12-27T14:52:29.451Z",
+              "updatedAt": "2026-12-27T15:04:46.383Z",
+              "images": [
+                {
+                  "id": "figo-gen2-fl-crossway",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-fl-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-fl-crossway.jpg",
+                  "altText": "Ford Figo 2nd Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:04:46.383Z"
+                },
+                {
+                  "id": "figo-gen2-fl-front",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-fl-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-fl-front.jpg",
+                  "altText": "Ford Figo 2nd Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:04:46.383Z"
+                },
+                {
+                  "id": "figo-gen2-fl-left-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-fl-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-fl-left-side.jpg",
+                  "altText": "Ford Figo 2nd Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:04:46.383Z"
+                },
+                {
+                  "id": "figo-gen2-fl-right-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-fl-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-fl-right-side.jpg",
+                  "altText": "Ford Figo 2nd Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:04:46.383Z"
+                },
+                {
+                  "id": "figo-gen2-fl-rear",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen2-fl-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen2-fl-rear.jpg",
+                  "altText": "Ford Figo 2nd Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:04:46.383Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-gen2-fl-01",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-02",
                   "modelId": "cmx9quyej01phvppw3oo356u8",
                   "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx9quyen01pnvppwyzj0x5wx"
+                  "trim": "1.2L AMBIENTE MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-03",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM AT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-04",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.2L TITANIUM BLU MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-05",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM BLU MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-06",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-07",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-08",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.2L TITANIUM+ AT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-09",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.2L TREND MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-10",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-11",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.5L TITANIUM AT | Petrol | BS4 | 03.2019 - 02.2020 | 121 h.p. | DRAGON",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-12",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.5L TITANIUM BLU MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-13",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.5L TITANIUM BLU MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-14",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-15",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.5L TITANIUM MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-16",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2019,
+                  "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+                  "generationId": "ford-figo-gen2-fl"
+                },
+                {
+                  "id": "ford-figo-gen2-fl-17",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2020,
+                  "trim": "1.5L TREND MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+                  "generationId": "ford-figo-gen2-fl"
                 }
               ]
             }
@@ -12723,18 +13723,228 @@
               "generationId": "ford-figo-gen1-fl"
             },
             {
-              "id": "cmx9quyeo01prvppwf5h6qt5o",
+              "id": "ford-figo-gen2-01",
               "modelId": "cmx9quyej01phvppw3oo356u8",
-              "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx9quyen01pnvppwyzj0x5wx"
+              "year": 2015,
+              "trim": "1.2L AMBIENTE ABS MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
             },
             {
-              "id": "cmx9quyeo01ppvppwrtgroysi",
+              "id": "ford-figo-gen2-02",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-03",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L BASE MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-04",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L SPORTS EDITION MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-05",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-06",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L TITANIUM+ MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-07",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.2L TREND MT | Petrol | BS4 | 08.2015 - 03.2019 | 86 h.p. | SIGMA TI-VCT PFI NA",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-08",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L AMBIENTE ABS MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-09",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-10",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L BASE MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-11",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L SPORTS EDITION MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-12",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L TITANIUM AT | Petrol | BS4 | 08.2015 - 03.2019 | 110 h.p. | DURATEC TI-VCT",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-13",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L TITANIUM MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-14",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-15",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2015,
+              "trim": "1.5L TREND MT | Diesel | BS4 | 08.2015 - 03.2019 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2"
+            },
+            {
+              "id": "ford-figo-gen2-fl-01",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.2L AMBIENTE MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-02",
               "modelId": "cmx9quyej01phvppw3oo356u8",
               "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx9quyen01pnvppwyzj0x5wx"
+              "trim": "1.2L AMBIENTE MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-03",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.2L TITANIUM AT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-04",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.2L TITANIUM BLU MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-05",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.2L TITANIUM BLU MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-06",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 03.2019 - 02.2020 | 95 h.p. | DRAGON",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-07",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.2L TITANIUM MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-08",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.2L TITANIUM+ AT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-09",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.2L TREND MT | Petrol | BS6 | 02.2020 - 09.2021 | 95 h.p. | DRAGON BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-10",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.5L AMBIENTE MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-11",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.5L TITANIUM AT | Petrol | BS4 | 03.2019 - 02.2020 | 121 h.p. | DRAGON",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-12",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.5L TITANIUM BLU MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-13",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.5L TITANIUM BLU MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-14",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.5L TITANIUM MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-15",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.5L TITANIUM MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-16",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2019,
+              "trim": "1.5L TITANIUM+ MT | Diesel | BS4 | 03.2019 - 02.2020 | 99 h.p. | SOHC DI TC I4",
+              "generationId": "ford-figo-gen2-fl"
+            },
+            {
+              "id": "ford-figo-gen2-fl-17",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2020,
+              "trim": "1.5L TREND MT | Diesel | BS6 | 02.2020 - 09.2021 | 99 h.p. | SOHC DI TC I4 BSVI",
+              "generationId": "ford-figo-gen2-fl"
             }
           ],
           "seatingCapacity": "5 Seater"
@@ -37689,168 +38899,2008 @@
           ],
           "generations": [
             {
-              "id": "cmx97s25b0007vppkrnchkv2n",
+              "id": "maruti-swift-gen1",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "name": "1st Gen",
-              "code": null,
+              "name": "MARUTI SWIFT 1ST GEN",
+              "code": "K12M / G13BB / D13A",
               "startYear": 2005,
               "endYear": 2011,
-              "launchDate": null,
+              "launchDate": "2005-05-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
-                "CNG"
+                "DIESEL"
               ],
-              "description": null,
-              "createdAt": "2026-12-04T16:44:49.248Z",
-              "updatedAt": "2026-12-05T01:38:43.523Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx97s25f0009vppkgq8htkts",
-              "modelId": "cmx1z37oe001bvpn4g550li97",
-              "name": "2nd Gen",
-              "code": null,
-              "startYear": 2011,
-              "endYear": 2017,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
+              "description": "05.2005 - 05.2011 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS3 / BS4, K12M / G13BB / D13A).",
+              "createdAt": "2026-12-27T15:28:07.753Z",
+              "updatedAt": "2026-12-27T15:30:40.014Z",
+              "images": [
+                {
+                  "id": "swift-gen1-crossway",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki Swift 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:30:40.014Z"
+                },
+                {
+                  "id": "swift-gen1-front",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen1-front.jpg",
+                  "altText": "Maruti Suzuki Swift 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:30:40.014Z"
+                },
+                {
+                  "id": "swift-gen1-left-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki Swift 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:30:40.014Z"
+                },
+                {
+                  "id": "swift-gen1-right-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki Swift 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:30:40.014Z"
+                },
+                {
+                  "id": "swift-gen1-rear",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki Swift 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:30:40.014Z"
+                }
               ],
-              "description": null,
-              "createdAt": "2026-12-04T16:44:49.252Z",
-              "updatedAt": "2026-12-05T01:38:43.524Z",
-              "images": [],
-              "variants": []
-            },
-            {
-              "id": "cmx97s25h000bvppktfumm9xt",
-              "modelId": "cmx1z37oe001bvpn4g550li97",
-              "name": "3rd Gen",
-              "code": null,
-              "startYear": 2018,
-              "endYear": 2023,
-              "launchDate": null,
-              "isFacelift": false,
-              "fuelTypes": [
-                "PETROL",
-                "CNG"
-              ],
-              "description": null,
-              "createdAt": "2026-12-04T16:44:49.253Z",
-              "updatedAt": "2026-12-05T01:38:43.526Z",
-              "images": [],
               "variants": [
                 {
-                  "id": "cmx1z37op001hvpn4imnblq10",
+                  "id": "maruti-swift-gen1-01",
                   "modelId": "cmx1z37oe001bvpn4g550li97",
-                  "year": 2023,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25h000bvppktfumm9xt"
+                  "year": 2010,
+                  "trim": "1.2L LXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+                  "generationId": "maruti-swift-gen1"
                 },
                 {
-                  "id": "cmx1z37ol001fvpn4pjaswoy2",
+                  "id": "maruti-swift-gen1-02",
                   "modelId": "cmx1z37oe001bvpn4g550li97",
-                  "year": 2022,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25h000bvppktfumm9xt"
+                  "year": 2010,
+                  "trim": "1.2L VXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+                  "generationId": "maruti-swift-gen1"
                 },
                 {
-                  "id": "cmx1z37oi001dvpn4xakgedcd",
+                  "id": "maruti-swift-gen1-03",
                   "modelId": "cmx1z37oe001bvpn4g550li97",
-                  "year": 2021,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25h000bvppktfumm9xt"
+                  "year": 2010,
+                  "trim": "1.2L VXI(1 MILLION EDITION) MT | Petrol | BS4 | 10.2010 - 05.2011 | 85 h.p. | K12M",
+                  "generationId": "maruti-swift-gen1"
                 },
                 {
-                  "id": "cmx97s25i000dvppknzdkh1yj",
+                  "id": "maruti-swift-gen1-04",
                   "modelId": "cmx1z37oe001bvpn4g550li97",
-                  "year": 2020,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25h000bvppktfumm9xt"
+                  "year": 2010,
+                  "trim": "1.2L VXI(O) MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2010,
+                  "trim": "1.2L ZXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2009,
+                  "trim": "1.3L GLAM EDITION MT (TYPE 3) | Petrol | BS3 | 06.2009 - 03.2010 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L LDI MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2010,
+                  "trim": "1.3L LDI MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-10",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2005,
+                  "trim": "1.3L LXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-11",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L LXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-12",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L LXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-13",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-14",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-15",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2010,
+                  "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-16",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L VDI(O) MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-17",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L VDI(O) MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-18",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2010,
+                  "trim": "1.3L VDI(O) MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-19",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2005,
+                  "trim": "1.3L VXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-20",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L VXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-21",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L VXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-22",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2005,
+                  "trim": "1.3L VXI(O) MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-23",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L VXI(O) MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-24",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L VXI(O) MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-25",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2005,
+                  "trim": "1.3L ZXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-26",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2007,
+                  "trim": "1.3L ZXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
+                },
+                {
+                  "id": "maruti-swift-gen1-27",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2008,
+                  "trim": "1.3L ZXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+                  "generationId": "maruti-swift-gen1"
                 }
               ]
             },
             {
-              "id": "cmx97s25q000nvppkcaak7bin",
+              "id": "maruti-swift-gen2",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "name": "4th Gen",
-              "code": null,
+              "name": "MARUTI SWIFT 2ND GEN",
+              "code": "K12M / D13A",
+              "startYear": 2011,
+              "endYear": 2014,
+              "launchDate": "2011-06-01T00:00:00.000Z",
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "06.2011 - 09.2014 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS4, K12M / D13A).",
+              "createdAt": "2026-12-27T15:34:45.999Z",
+              "updatedAt": "2026-12-27T16:05:01.340Z",
+              "images": [
+                {
+                  "id": "swift-gen2-crossway",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-crossway.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T16:05:01.340Z"
+                },
+                {
+                  "id": "swift-gen2-front",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-front.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T16:05:01.340Z"
+                },
+                {
+                  "id": "swift-gen2-left-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-left-side.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T16:05:01.340Z"
+                },
+                {
+                  "id": "swift-gen2-right-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-right-side.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T16:05:01.340Z"
+                },
+                {
+                  "id": "swift-gen2-rear",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-rear.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T16:05:01.340Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-swift-gen2-01",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.2L LXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-02",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.2L LXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-03",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.2L VXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-04",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.2L VXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.2L ZXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.2L ZXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.3L LDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.3L VDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-10",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-11",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2011,
+                  "trim": "1.3L ZDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                },
+                {
+                  "id": "maruti-swift-gen2-12",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2013,
+                  "trim": "1.3L ZDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2"
+                }
+              ]
+            },
+            {
+              "id": "maruti-swift-gen2-fl",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "name": "MARUTI SWIFT 2ND GEN F/L",
+              "code": "K12M / D13A",
+              "startYear": 2014,
+              "endYear": 2017,
+              "launchDate": "2014-10-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "10.2014 - 12.2017 • 1.2L - 1.3L Petrol & Diesel Hatchback Facelift (BS4, K12M / D13A).",
+              "createdAt": "2026-12-27T15:45:19.449Z",
+              "updatedAt": "2026-12-27T15:59:29.577Z",
+              "images": [
+                {
+                  "id": "swift-gen2-fl-crossway",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:59:29.577Z"
+                },
+                {
+                  "id": "swift-gen2-fl-front",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-fl-front.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:59:29.577Z"
+                },
+                {
+                  "id": "swift-gen2-fl-left-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:59:29.577Z"
+                },
+                {
+                  "id": "swift-gen2-fl-right-side",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:59:29.577Z"
+                },
+                {
+                  "id": "swift-gen2-fl-rear",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "generationId": "maruti-swift-gen2-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-swift-gen2-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-swift-gen2-fl-rear.jpg",
+                  "altText": "Maruti Suzuki Swift 2nd Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T15:59:29.577Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-swift-gen2-fl-01",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L DLX MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-02",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.2L LXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-03",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L LXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-04",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L LXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.2L LXI(O) MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L LXI(O) MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L LXI(O) MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.2L VXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L VXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-10",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L VXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-11",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.2L VXI(O) MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-12",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L VXI(O) MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-13",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L VXI(O) MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-14",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.2L ZXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-15",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L ZXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-16",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.2L ZXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-17",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L DLX MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-18",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.3L LDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-19",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L LDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-20",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L LDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-21",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.3L LDI(O) MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-22",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L LDI(O) MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-23",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L LDI(O) MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-24",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-25",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-26",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L VDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-27",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.3L VDI(O) MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-28",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L VDI(O) MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-29",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L VDI(O) MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-30",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2014,
+                  "trim": "1.3L ZDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-31",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L ZDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                },
+                {
+                  "id": "maruti-swift-gen2-fl-32",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2016,
+                  "trim": "1.3L ZDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen2-fl"
+                }
+              ]
+            },
+            {
+              "id": "maruti-swift-gen3",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "name": "MARUTI SWIFT 3RD GEN",
+              "code": "K12M / D13A",
+              "startYear": 2018,
+              "endYear": 2021,
+              "launchDate": "2018-01-01T00:00:00.000Z",
+              "isFacelift": false,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "01.2018 - 02.2021 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS4 / BS6, K12M / D13A).",
+              "createdAt": "2026-12-27T15:48:38.225Z",
+              "updatedAt": "2026-12-27T15:48:38.225Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "maruti-swift-gen3-01",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L LXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-02",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L LXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-03",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L VXI AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-04",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L VXI AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L VXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L VXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L ZXI AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L ZXI AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L ZXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-10",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L ZXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-11",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L ZXI+ AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-12",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L ZXI+ AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-13",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.2L ZXI+ MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-14",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2019,
+                  "trim": "1.2L ZXI+ MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-15",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L LDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-16",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L VDI AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-17",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L VDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-18",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L ZDI AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-19",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L ZDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-20",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L ZDI+ AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                },
+                {
+                  "id": "maruti-swift-gen3-21",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2018,
+                  "trim": "1.3L ZDI+ MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+                  "generationId": "maruti-swift-gen3"
+                }
+              ]
+            },
+            {
+              "id": "maruti-swift-gen3-fl",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "name": "MARUTI SWIFT 3RD GEN F/L",
+              "code": "K12N",
+              "startYear": 2021,
+              "endYear": 2024,
+              "launchDate": "2021-03-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "CNG"
+              ],
+              "description": "03.2021 - 04.2024 • 1.2L Petrol & Petrol/CNG Hatchback Facelift (BS6, K12N).",
+              "createdAt": "2026-12-27T15:57:08.257Z",
+              "updatedAt": "2026-12-27T15:57:08.257Z",
+              "images": [],
+              "variants": [
+                {
+                  "id": "maruti-swift-gen3-fl-01",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L LXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-02",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L VXI AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-03",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L VXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-04",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2022,
+                  "trim": "1.2L VXI MT | Petrol/CNG | BS6 | 08.2022 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L ZXI AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L ZXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2022,
+                  "trim": "1.2L ZXI MT | Petrol/CNG | BS6 | 08.2022 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L ZXI+ AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                },
+                {
+                  "id": "maruti-swift-gen3-fl-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2021,
+                  "trim": "1.2L ZXI+ MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+                  "generationId": "maruti-swift-gen3-fl"
+                }
+              ]
+            },
+            {
+              "id": "maruti-swift-gen4",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "name": "MARUTI SWIFT 4TH GEN",
+              "code": "Z12E",
               "startYear": 2024,
               "endYear": null,
-              "launchDate": null,
+              "launchDate": "2024-05-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "CNG"
               ],
-              "description": null,
-              "createdAt": "2026-12-04T16:44:49.262Z",
-              "updatedAt": "2026-12-05T01:38:43.530Z",
+              "description": "05.2024 - now • 1.2L Petrol & Petrol/CNG Hatchback (BS6.2, Z12E).",
+              "createdAt": "2026-12-27T16:25:09.616Z",
+              "updatedAt": "2026-12-27T16:25:09.616Z",
               "images": [],
               "variants": [
                 {
-                  "id": "cmx97s25r000rvppkgrzqasw7",
-                  "modelId": "cmx1z37oe001bvpn4g550li97",
-                  "year": 2025,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25q000nvppkcaak7bin"
-                },
-                {
-                  "id": "cmx1z37os001jvpn4b59rkw3k",
+                  "id": "maruti-swift-gen4-01",
                   "modelId": "cmx1z37oe001bvpn4g550li97",
                   "year": 2024,
-                  "trim": "Standard",
-                  "generationId": "cmx97s25q000nvppkcaak7bin"
+                  "trim": "1.2L LXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-02",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-03",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2026,
+                  "trim": "1.2L VXI AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-04",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-05",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-06",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI(O) AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-07",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2026,
+                  "trim": "1.2L VXI(O) AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-08",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI(O) MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-09",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L VXI(O) MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-10",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L ZXI AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-11",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2026,
+                  "trim": "1.2L ZXI AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-12",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L ZXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-13",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L ZXI MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-14",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L ZXI+ AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
+                },
+                {
+                  "id": "maruti-swift-gen4-15",
+                  "modelId": "cmx1z37oe001bvpn4g550li97",
+                  "year": 2024,
+                  "trim": "1.2L ZXI+ MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+                  "generationId": "maruti-swift-gen4"
                 }
               ]
             }
           ],
           "years": [
             {
-              "id": "cmx97s25r000rvppkgrzqasw7",
+              "id": "maruti-swift-gen1-01",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "year": 2025,
-              "trim": "Standard",
-              "generationId": "cmx97s25q000nvppkcaak7bin"
+              "year": 2010,
+              "trim": "1.2L LXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+              "generationId": "maruti-swift-gen1"
             },
             {
-              "id": "cmx1z37os001jvpn4b59rkw3k",
+              "id": "maruti-swift-gen1-02",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "year": 2024,
-              "trim": "Standard",
-              "generationId": "cmx97s25q000nvppkcaak7bin"
+              "year": 2010,
+              "trim": "1.2L VXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+              "generationId": "maruti-swift-gen1"
             },
             {
-              "id": "cmx1z37op001hvpn4imnblq10",
+              "id": "maruti-swift-gen1-03",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "year": 2023,
-              "trim": "Standard",
-              "generationId": "cmx97s25h000bvppktfumm9xt"
+              "year": 2010,
+              "trim": "1.2L VXI(1 MILLION EDITION) MT | Petrol | BS4 | 10.2010 - 05.2011 | 85 h.p. | K12M",
+              "generationId": "maruti-swift-gen1"
             },
             {
-              "id": "cmx1z37ol001fvpn4pjaswoy2",
+              "id": "maruti-swift-gen1-04",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "year": 2022,
-              "trim": "Standard",
-              "generationId": "cmx97s25h000bvppktfumm9xt"
+              "year": 2010,
+              "trim": "1.2L VXI(O) MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+              "generationId": "maruti-swift-gen1"
             },
             {
-              "id": "cmx1z37oi001dvpn4xakgedcd",
+              "id": "maruti-swift-gen1-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2010,
+              "trim": "1.2L ZXI MT (TYPE 4) | Petrol | BS4 | 04.2010 - 05.2011 | 85 h.p. | K12M",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2009,
+              "trim": "1.3L GLAM EDITION MT (TYPE 3) | Petrol | BS3 | 06.2009 - 03.2010 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L LDI MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2010,
+              "trim": "1.3L LDI MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-10",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2005,
+              "trim": "1.3L LXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-11",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L LXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-12",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L LXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-13",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-14",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-15",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2010,
+              "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-16",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L VDI(O) MT (TYPE 2) | Diesel | BS3 | 04.2007 - 12.2007 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-17",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L VDI(O) MT (TYPE 3) | Diesel | BS3 | 01.2008 - 03.2010 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-18",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2010,
+              "trim": "1.3L VDI(O) MT (TYPE 4) | Diesel | BS4 | 04.2010 - 05.2011 | 75 h.p. | D13A",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-19",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2005,
+              "trim": "1.3L VXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-20",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L VXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-21",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L VXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-22",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2005,
+              "trim": "1.3L VXI(O) MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-23",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L VXI(O) MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-24",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L VXI(O) MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-25",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2005,
+              "trim": "1.3L ZXI MT (TYPE 1) | Petrol | BS3 | 05.2005 - 03.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-26",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2007,
+              "trim": "1.3L ZXI MT (TYPE 2) | Petrol | BS3 | 04.2007 - 12.2007 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen1-27",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2008,
+              "trim": "1.3L ZXI MT (TYPE 3) | Petrol | BS3 | 01.2008 - 03.2010 | 87 h.p. | G13BB",
+              "generationId": "maruti-swift-gen1"
+            },
+            {
+              "id": "maruti-swift-gen2-01",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.2L LXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-02",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.2L LXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-03",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.2L VXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-04",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.2L VXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.2L ZXI MT (TYPE 1) | Petrol | BS4 | 06.2011 - 07.2013 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.2L ZXI MT (TYPE 2) | Petrol | BS4 | 08.2013 - 09.2014 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.3L LDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.3L LDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.3L VDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-10",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.3L VDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-11",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2011,
+              "trim": "1.3L ZDI MT (TYPE 1) | Diesel | BS4 | 06.2011 - 07.2013 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-12",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2013,
+              "trim": "1.3L ZDI MT (TYPE 2) | Diesel | BS4 | 08.2013 - 09.2014 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-01",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L DLX MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-02",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.2L LXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-03",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L LXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-04",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L LXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.2L LXI(O) MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L LXI(O) MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L LXI(O) MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.2L VXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L VXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-10",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L VXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-11",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.2L VXI(O) MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-12",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L VXI(O) MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-13",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L VXI(O) MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-14",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.2L ZXI MT (TYPE 3) | Petrol | BS4 | 10.2014 - 05.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-15",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L ZXI MT (TYPE 4) | Petrol | BS4 | 06.2016 - 08.2016 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-16",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.2L ZXI MT (TYPE 5) | Petrol | BS4 | 09.2016 - 12.2017 | 86 h.p. | K12M",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-17",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L DLX MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-18",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.3L LDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-19",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L LDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-20",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L LDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-21",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.3L LDI(O) MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-22",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L LDI(O) MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-23",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L LDI(O) MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-24",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.3L VDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-25",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-26",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L VDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-27",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.3L VDI(O) MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-28",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L VDI(O) MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-29",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L VDI(O) MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-30",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2014,
+              "trim": "1.3L ZDI MT (TYPE 3) | Diesel | BS4 | 10.2014 - 05.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-31",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L ZDI MT (TYPE 4) | Diesel | BS4 | 06.2016 - 08.2016 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen2-fl-32",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2016,
+              "trim": "1.3L ZDI MT (TYPE 5) | Diesel | BS4 | 09.2016 - 12.2017 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen2-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-01",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L LXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-02",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L LXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-03",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L VXI AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-04",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L VXI AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L VXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L VXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L ZXI AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L ZXI AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L ZXI MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-10",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L ZXI MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-11",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L ZXI+ AGS | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-12",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L ZXI+ AGS | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-13",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.2L ZXI+ MT | Petrol | BS4 | 02.2018 - 06.2019 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-14",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2019,
+              "trim": "1.2L ZXI+ MT | Petrol | BS6 | 07.2019 - 02.2021 | 82 h.p. | K12M",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-15",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L LDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-16",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L VDI AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-17",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L VDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-18",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L ZDI AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-19",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L ZDI MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-20",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L ZDI+ AGS | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-21",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2018,
+              "trim": "1.3L ZDI+ MT | Diesel | BS4 | 01.2018 - 02.2020 | 74 h.p. | D13A",
+              "generationId": "maruti-swift-gen3"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-01",
               "modelId": "cmx1z37oe001bvpn4g550li97",
               "year": 2021,
-              "trim": "Standard",
-              "generationId": "cmx97s25h000bvppktfumm9xt"
+              "trim": "1.2L LXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
             },
             {
-              "id": "cmx97s25i000dvppknzdkh1yj",
+              "id": "maruti-swift-gen3-fl-02",
               "modelId": "cmx1z37oe001bvpn4g550li97",
-              "year": 2020,
-              "trim": "Standard",
-              "generationId": "cmx97s25h000bvppktfumm9xt"
+              "year": 2021,
+              "trim": "1.2L VXI AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-03",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2021,
+              "trim": "1.2L VXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-04",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2022,
+              "trim": "1.2L VXI MT | Petrol/CNG | BS6 | 08.2022 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2021,
+              "trim": "1.2L ZXI AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2021,
+              "trim": "1.2L ZXI MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2022,
+              "trim": "1.2L ZXI MT | Petrol/CNG | BS6 | 08.2022 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2021,
+              "trim": "1.2L ZXI+ AGS | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen3-fl-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2021,
+              "trim": "1.2L ZXI+ MT | Petrol | BS6 | 03.2021 - 04.2024 | 88 h.p. | K12N",
+              "generationId": "maruti-swift-gen3-fl"
+            },
+            {
+              "id": "maruti-swift-gen4-01",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L LXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-02",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-03",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2026,
+              "trim": "1.2L VXI AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-04",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-05",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-06",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI(O) AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-07",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2026,
+              "trim": "1.2L VXI(O) AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-08",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI(O) MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-09",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L VXI(O) MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-10",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L ZXI AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-11",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2026,
+              "trim": "1.2L ZXI AGS | Petrol/CNG | BS6.2 | 09.2026 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-12",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L ZXI MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-13",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L ZXI MT | Petrol/CNG | BS6.2 | 09.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-14",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L ZXI+ AGS | Petrol | BS6.2 | 05.2024 - now | 85 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
+            },
+            {
+              "id": "maruti-swift-gen4-15",
+              "modelId": "cmx1z37oe001bvpn4g550li97",
+              "year": 2024,
+              "trim": "1.2L ZXI+ MT | Petrol | BS6.2 | 05.2024 - now | 82 h.p. | Z12E",
+              "generationId": "maruti-swift-gen4"
             }
           ],
           "seatingCapacity": "5 Seater"
