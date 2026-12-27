@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
-import { ArrowLeft, Calendar, Car } from 'lucide-react';
+import { ArrowLeft, Calendar, Car, Users } from 'lucide-react';
 import { FUEL_FILTER_OPTIONS, getMakeBySlug, withBasePath } from '@/lib/cars-data';
 import { SelectField } from '@/components/ui/SelectField';
 import { VehicleSearchBox } from '@/components/cars/VehicleSearchBox';
@@ -25,7 +25,8 @@ interface MakeModelsClientProps {
 
 /**
  * Interactive client view for a car make listing all its models with body-type
- * filtering, fuel-type filtering, and keyboard-navigable model search.
+ * filtering, fuel-type filtering, seating capacity badges (e.g. 5 Seater / 7 Seater),
+ * and keyboard-navigable model search.
  */
 export function MakeModelsClient({ makeSlug }: MakeModelsClientProps) {
   const [bodyType, setBodyType] = useState('');
@@ -141,6 +142,12 @@ export function MakeModelsClient({ makeSlug }: MakeModelsClientProps) {
                   />
                 ) : (
                   <Car className="h-14 w-14 text-slate-600" />
+                )}
+                {m.seatingCapacity && (
+                  <span className="absolute left-3 top-3 inline-flex items-center gap-1 rounded-full bg-carbon-950/85 px-2.5 py-1 text-[11px] font-semibold text-emerald-300 backdrop-blur">
+                    <Users className="h-3 w-3" />
+                    {m.seatingCapacity}
+                  </span>
                 )}
                 {m.bodyType && (
                   <span className="absolute right-3 top-3 rounded-full bg-carbon-950/85 px-2.5 py-1 text-[11px] font-semibold text-slate-200 backdrop-blur">

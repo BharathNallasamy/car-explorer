@@ -41,6 +41,7 @@ export interface CarModelSummary {
   name: string;
   slug: string;
   bodyType?: BodyType | null;
+  seatingCapacity?: string | null;
   segment?: string | null;
   description?: string | null;
   firstReleaseYear?: number | null;
@@ -81,9 +82,29 @@ export interface CarYearVariant {
   generationId?: string | null;
 }
 
+/**
+ * Single label/value row inside a grouped vehicle specification section
+ * (e.g. wiper blade size, wheel type, bulb spec, fluid capacity).
+ */
+export interface CarSpecItem {
+  label: string;
+  value: string;
+  note?: string;
+}
+
+/**
+ * Grouped technical specification section rendered in the model detail
+ * Specifications tab for models that carry detailed reference data.
+ */
+export interface CarSpecSection {
+  title: string;
+  items: CarSpecItem[];
+}
+
 export interface CarModelDetail extends CarModelSummary {
   make: CarMake;
   generations: CarGeneration[];
   images: CarImage[];
   years: CarYearVariant[];
+  detailedSpecs?: CarSpecSection[];
 }

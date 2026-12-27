@@ -6,6 +6,7 @@ import {
   CarMake,
   CarModelDetail,
   CarModelSummary,
+  CarSpecSection,
   CarYearVariant,
   FuelFilterValue,
   FuelType,
@@ -15,6 +16,7 @@ interface RawModel extends CarModelSummary {
   images: CarImage[];
   generations: CarGeneration[];
   years: CarYearVariant[];
+  detailedSpecs?: CarSpecSection[];
 }
 
 interface RawMake extends CarMake {
@@ -206,6 +208,7 @@ export function getMakeBySlug(
       name: m.name,
       slug: m.slug,
       bodyType: m.bodyType,
+      seatingCapacity: m.seatingCapacity,
       segment: m.segment,
       description: m.description,
       firstReleaseYear: m.firstReleaseYear,
@@ -228,7 +231,8 @@ export function getMakeBySlug(
 }
 
 /**
- * Retrieves full detail for a specific make and model, including generations, images, and trims.
+ * Retrieves full detail for a specific make and model, including generations,
+ * images, trims, and optional grouped technical specifications.
  */
 export function getModelDetail(makeSlug: string, modelSlug: string): CarModelDetail | null {
   const make = catalog.makes.find((m) => m.slug === makeSlug);
@@ -243,6 +247,7 @@ export function getModelDetail(makeSlug: string, modelSlug: string): CarModelDet
     name: model.name,
     slug: model.slug,
     bodyType: model.bodyType,
+    seatingCapacity: model.seatingCapacity,
     segment: model.segment,
     description: model.description,
     firstReleaseYear: model.firstReleaseYear,
@@ -260,5 +265,6 @@ export function getModelDetail(makeSlug: string, modelSlug: string): CarModelDet
     generations: model.generations,
     images: model.images,
     years: model.years,
+    detailedSpecs: model.detailedSpecs,
   };
 }

@@ -105,7 +105,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv87q036cvppwufim5bkx"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv8ak036kvppwcsv5gtgv",
@@ -216,7 +217,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv8ao036ovppw6s1llwdc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv857035qvppwld4uqppf",
@@ -355,7 +357,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv859035uvppw60acepfo"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         }
       ]
     },
@@ -437,7 +440,8 @@
               "trim": "Standard",
               "generationId": "cmx986phs01p5vp7sw59bcpue"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wepn0141vpvsdb0dy9cr",
@@ -614,7 +618,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2mu029svppwhfvmsl75"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wes3014jvpvsplr94vh2",
@@ -791,7 +796,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2px02aavppwuk7pgtms"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986pjv01p9vp7s99zqad07",
@@ -948,7 +954,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2sx02aqvppwkt2mcxa0"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv3g402eavppwot4miixs",
@@ -1073,7 +1080,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3g702eevppwy3zb0fso"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97weuc0151vpvs2bu8xhnv",
@@ -1250,7 +1258,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2vu02b8vppwgbuuq14x"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv2yp02bmvppw3g6hepm4",
@@ -1375,7 +1384,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2yt02bqvppw9z2lv85s"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wewl015jvpvs3jbin31i",
@@ -1552,7 +1562,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv31r02c6vppwudpkq54e"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97weyt0161vpvssl2dmdq5",
@@ -1729,7 +1740,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv34l02covppw7fxpgkb6"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986pm601prvp7s8pjlpjql",
@@ -1886,7 +1898,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv37k02d4vppwltw5oj5q"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986poj01q9vp7sduozfxy5",
@@ -2001,7 +2014,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3dx02e2vppw7z1i5v13"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv3ax02divppwcvl4q1nl",
@@ -2140,7 +2154,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3b202dmvppwekgib7fu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -2291,7 +2306,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv82o035bvppwotn07o0p"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv7xz0347vppweomctcoq",
@@ -2430,7 +2446,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7y2034bvppwrda6vcxj"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv80a034pvppwylb7vlf2",
@@ -2569,7 +2586,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv80c034tvppw1vyxvidm"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -2741,7 +2759,8 @@
               "trim": "Standard",
               "generationId": "cmx97we0u00z5vpvskv4bbp4k"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986o1j01gjvp7sruf1qcrh",
@@ -2938,7 +2957,8 @@
               "trim": "Standard",
               "generationId": "cmx9quzr201ugvppwk1hq5d6f"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s4d800i9vppkzcaqdg3x",
@@ -3083,7 +3103,8 @@
               "trim": "Standard",
               "generationId": "cmx9quztv01uwvppwn2k9ygwy"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97we3400zjvpvslvi5dt2a",
@@ -3303,7 +3324,8 @@
               "trim": "Standard",
               "generationId": "cmx9quzwd01vevppwpcj7c5vq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986o3x01h1vp7src15bg4p",
@@ -3443,7 +3465,8 @@
               "trim": "Standard",
               "generationId": "cmx986o4001h5vp7s5iyfgidp"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986o6d01hjvp7sbth501ph",
@@ -3642,7 +3665,8 @@
               "trim": "Standard",
               "generationId": "cmx9quzyp01vyvppwdqhhtow6"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0oh020ivppw6kxqy6ne",
@@ -3753,7 +3777,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0ot020mvppwxqa4rjed"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0rm020wvppw2ho4s9ls",
@@ -3836,7 +3861,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0rr0210vppwt6wb8kfs"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0ua0216vppwqoykezbt",
@@ -3933,7 +3959,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0ud021avppwvqwmobgh"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0wo021ivppwppitltkc",
@@ -4058,7 +4085,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0wr021mvppweie8u14m"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ob501ijvp7s3qa45aa3",
@@ -4173,7 +4201,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1030220vppwc8w4l370"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0jd01zsvppwz537vbfi",
@@ -4270,7 +4299,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0jg01zwvppw2hk9mzow"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv0ln0204vppwguy8bx9h",
@@ -4381,7 +4411,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0lq0208vppwfvihfwkc"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx97s4fg00ipvppkamayfx47",
@@ -4580,7 +4611,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv01f01wivppwdyc9o5v6"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97we5r0101vpvsejyapeer",
@@ -4758,7 +4790,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv04r01x2vppwiqqf4sux"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv07i01xgvppw7du6gwk2",
@@ -4898,7 +4931,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv07l01xkvppw2vbox33p"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97we8n010jvpvst6cp5i4e",
@@ -5095,7 +5129,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0ad01y4vppwtcpm1yte"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986o8s01i1vp7sn2vbn30p",
@@ -5254,7 +5289,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0cm01ykvppwqmsgnjsx"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx9qv0eq01yyvppw6kcohh5a",
@@ -5351,7 +5387,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0et01z2vppwoub09ag4"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv0h201zavppwuhwmgomf",
@@ -5490,7 +5527,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv0h501zevppw3sleqj1h"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         }
       ]
     },
@@ -5613,7 +5651,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6ge02xjvppwdy0gcl89"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv6mg02y3vppw77gzcbec",
@@ -5696,7 +5735,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6mk02y7vppwwjizp92q"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx9qv6jd02xtvppw9zjwvsjm",
@@ -5779,7 +5819,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6ji02xxvppwfhamabvh"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv6p702ydvppw5yhrtof2",
@@ -5848,7 +5889,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6pb02yhvppwtci2h8j3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -6231,7 +6273,8 @@
               "trim": "1.6L MT | Petrol | BS3 | 09.2009 - 07.2012 | 102 h.p. | A16DMS",
               "generationId": "chevrolet-aveo-gen1"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyu001rgvppwluf4krtj",
@@ -6617,7 +6660,8 @@
               "trim": "1.2L MT | Petrol | BS4 | 02.2014 - 12.2017 | 77 h.p. | B12D1",
               "generationId": "chevrolet-beat-gen1-fl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "chevrolet-captiva-model",
@@ -6840,7 +6884,8 @@
               "trim": "2.0L MT | Diesel | BS3 | 01.2008 - 01.2011 | 148 h.p. | Z20S",
               "generationId": "chevrolet-captiva-gen1"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quz0n01rsvppw0dy0z3f3",
@@ -7091,7 +7136,8 @@
               "trim": "2.0L MT | Diesel | BS3 | 10.2009 - 10.2013 | 150 h.p. | Z20S",
               "generationId": "cmx9quz0t01rwvppwi9ly3t6o"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quz3t01ryvppwocmez732",
@@ -7329,7 +7375,8 @@
               "trim": "1.4L MT | Petrol | BS4 | 03.2012 - 12.2017 | 99 h.p. | SMARTECH",
               "generationId": "cmx9quz3w01s2vppwt6j3qypt"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "chevrolet-forester-model",
@@ -7552,7 +7599,8 @@
               "trim": "2.0L MT | Petrol |  | 01.2004 - 12.2007 | 120 h.p. | MPFI",
               "generationId": "chevrolet-forester-gen1"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quype01r4vppwfmfmgx3o",
@@ -7923,7 +7971,8 @@
               "trim": "2.0L MT | Diesel | BS3 | 01.2008 - 07.2012 | 124 h.p. | TCDI",
               "generationId": "chevrolet-optra-magnum"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyxs01rmvppwssirppj3",
@@ -8295,7 +8344,8 @@
               "trim": "1.3L MT | Diesel | BS4 | 12.2012 - 12.2017 | 74 h.p. | MULTIJET",
               "generationId": "chevrolet-sail-sedan-gen1"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyrp01ravppwdkasye6s",
@@ -8560,7 +8610,8 @@
               "trim": "1.0L TYPE B MT | Petrol/LPG | BS4 | 10.2012 - 12.2016 | 60 h.p. | LA2",
               "generationId": "cmx9quyru01revppwz8q1c7ok"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quz6c01s4vppw6mmu923d",
@@ -8797,7 +8848,8 @@
               "trim": "2.5L MT | Diesel | BS3 | 09.2008 - 12.2017 | 78.9 h.p. | 4JA1-T",
               "generationId": "cmx9quz6f01s8vppw59fbqbox"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8/9 Seater"
         },
         {
           "id": "chevrolet-trailblazer-model",
@@ -9020,7 +9072,8 @@
               "trim": "2.8L AT | Diesel | BS4 | 10.2016 - 12.2017 | 197.2 h.p. | DURAMAX",
               "generationId": "chevrolet-trailblazer-gen1"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     },
@@ -9133,7 +9186,8 @@
               "trim": "Standard",
               "generationId": "cmx9quy0401n0vppwduzdqb3t"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s4aw00huvppk6jicyp4r",
@@ -9263,7 +9317,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxu101m4vppwhc50dqwa"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wdo200xevpvs2bugg0jc",
@@ -9378,7 +9433,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxy301mqvppwlvi9y3jj"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx97wdt800y0vpvsjp2nw6mv",
@@ -9521,7 +9577,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxrz01lqvppwml6c26j9"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ni101e2vp7szsvwnu47",
@@ -9636,7 +9693,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxw201mgvppw89spi4xx"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -10016,7 +10074,8 @@
               "trim": "1.2L T MT | Petrol | BS4 | 03.2014 - 08.2018 | 68 h.p. | HR12DE",
               "generationId": "cmxqck3ie0005vpb8kq1rryy6"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmxqcr3qy0003vp2wtjywf823",
@@ -10384,7 +10443,8 @@
               "trim": "1.2L T | Petrol | BS4 | 01.2015 - 09.2018 | 68 h.p. | HR12DE",
               "generationId": "cmxqd4h1t0005vp40d0b13pgg"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quzb901snvppwwsz3h78n",
@@ -10822,7 +10882,8 @@
               "trim": "1.0L T(O) MT | Petrol | BS4 | 06.2016 - 04.2020 | 67 h.p. | B4D",
               "generationId": "cmxqdiwrl0005vp1gvi4mz2mg"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -10945,7 +11006,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7bb0317vppwo1pftqal"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv7ho031xvppwss3p4zta",
@@ -11042,7 +11104,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7hs0321vppwtx029dvy"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv78d030lvppwrvk5idmm",
@@ -11181,7 +11244,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv78h030pvppwxdf9j7fo"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv7ej031hvppwkrojkoky",
@@ -11306,7 +11370,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7ew031lvppwu4jdwtno"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         }
       ]
     },
@@ -11372,7 +11437,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quzdk01t0vppwom3l9ijv",
@@ -11426,7 +11492,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quzfn01t6vppw5v6etq07",
@@ -11480,7 +11547,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -11650,7 +11718,8 @@
               "trim": "Standard",
               "generationId": "cmx9quy6f01ocvppwajdcmeq8"
             }
-          ]
+          ],
+          "seatingCapacity": "4/7 Seater"
         },
         {
           "id": "cmx9quy8j01osvppwbygn0lcp",
@@ -11747,7 +11816,8 @@
               "trim": "Standard",
               "generationId": "cmx9quy8m01owvppwv89hedl7"
             }
-          ]
+          ],
+          "seatingCapacity": "10-17 Seater"
         }
       ]
     },
@@ -11843,7 +11913,8 @@
               "trim": "Standard",
               "generationId": "cmx9quygp01pxvppw2pdvuor5"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyip01q3vppwvp7iqgev",
@@ -11927,7 +11998,8 @@
               "trim": "Standard",
               "generationId": "cmx9quyiu01q7vppwfdypzkkd"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyn001qnvppw4uuo7mfz",
@@ -12060,7 +12132,8 @@
               "trim": "Standard",
               "generationId": "cmx9quyn701qvvppwl91ijiym"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quycj01pbvppwq15u593y",
@@ -12114,7 +12187,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyej01phvppw3oo356u8",
@@ -12123,7 +12197,7 @@
           "slug": "figo",
           "bodyType": "HATCHBACK",
           "segment": "Discontinued",
-          "description": "Status: Discontinued • Fuel: PETROL, DIESEL • Brand exited India; cars still on road",
+          "description": "Status: Discontinued • Fuel: PETROL, DIESEL",
           "firstReleaseYear": 2010,
           "lastReleaseYear": 2021,
           "heroImageUrl": "/cars/ford-figo.webp",
@@ -12149,23 +12223,342 @@
           ],
           "generations": [
             {
-              "id": "cmx9quyem01plvppw5nwvcjdb",
+              "id": "ford-figo-gen1",
               "modelId": "cmx9quyej01phvppw3oo356u8",
-              "name": "1st Gen",
-              "code": null,
+              "name": "FORD FIGO 1ST GEN",
+              "code": "SOHC PFI NA / DURATORQ-TDCI",
               "startYear": 2010,
-              "endYear": 2015,
-              "launchDate": null,
+              "endYear": 2012,
+              "launchDate": "2010-03-01T00:00:00.000Z",
               "isFacelift": false,
               "fuelTypes": [
                 "PETROL",
                 "DIESEL"
               ],
-              "description": null,
-              "createdAt": "2026-12-05T01:38:57.070Z",
-              "updatedAt": "2026-12-05T01:38:57.070Z",
-              "images": [],
-              "variants": []
+              "description": "03.2010 - 09.2012 • 1.2L - 1.4L Petrol & Diesel Hatchback (BS4, SOHC PFI NA / DURATORQ-TDCI).",
+              "createdAt": "2026-12-27T08:22:16.523Z",
+              "updatedAt": "2026-12-27T08:30:15.231Z",
+              "images": [
+                {
+                  "id": "figo-gen1-crossway",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-crossway.jpg",
+                  "altText": "Ford Figo 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:30:15.231Z"
+                },
+                {
+                  "id": "figo-gen1-front",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-front.jpg",
+                  "altText": "Ford Figo 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:30:15.231Z"
+                },
+                {
+                  "id": "figo-gen1-left-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-left-side.jpg",
+                  "altText": "Ford Figo 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:30:15.231Z"
+                },
+                {
+                  "id": "figo-gen1-right-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-right-side.jpg",
+                  "altText": "Ford Figo 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:30:15.231Z"
+                },
+                {
+                  "id": "figo-gen1-rear",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-rear.jpg",
+                  "altText": "Ford Figo 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:30:15.231Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-gen1-01",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.2L EXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-02",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.2L LXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-03",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-04",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.2L ZXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-05",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.4L EXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-06",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.4L LXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-07",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.4L TITANIUM MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1"
+                },
+                {
+                  "id": "ford-figo-gen1-08",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2010,
+                  "trim": "1.4L ZXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1"
+                }
+              ]
+            },
+            {
+              "id": "ford-figo-gen1-fl",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "name": "FORD FIGO 1ST GEN F/L",
+              "code": "SOHC PFI NA / DURATORQ-TDCI",
+              "startYear": 2012,
+              "endYear": 2015,
+              "launchDate": "2012-10-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "PETROL",
+                "DIESEL"
+              ],
+              "description": "10.2012 - 07.2015 • 1.2L - 1.4L Petrol & Diesel Hatchback Facelift (BS4, SOHC PFI NA / DURATORQ-TDCI).",
+              "createdAt": "2026-12-27T08:24:37.490Z",
+              "updatedAt": "2026-12-27T08:32:59.904Z",
+              "images": [
+                {
+                  "id": "figo-gen1-fl-crossway",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-fl-crossway.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-fl-crossway.jpg",
+                  "altText": "Ford Figo 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:32:59.904Z"
+                },
+                {
+                  "id": "figo-gen1-fl-front",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-fl-front.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-fl-front.jpg",
+                  "altText": "Ford Figo 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:32:59.904Z"
+                },
+                {
+                  "id": "figo-gen1-fl-left-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-fl-left-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-fl-left-side.jpg",
+                  "altText": "Ford Figo 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:32:59.904Z"
+                },
+                {
+                  "id": "figo-gen1-fl-right-side",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-fl-right-side.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-fl-right-side.jpg",
+                  "altText": "Ford Figo 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:32:59.904Z"
+                },
+                {
+                  "id": "figo-gen1-fl-rear",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "generationId": "ford-figo-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/ford-figo-gen1-fl-rear.jpg",
+                  "thumbUrl": "/cars/ford-figo-gen1-fl-rear.jpg",
+                  "altText": "Ford Figo 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:32:59.904Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "ford-figo-gen1-fl-01",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.2L CELEBRATION EDITION MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-02",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.2L EXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-03",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.2L LXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-04",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.2L TITANIUM MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-05",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.2L ZXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-06",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.4L CELEBRATION EDITION MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-07",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.4L EXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-08",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.4L LXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-09",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.4L TITANIUM MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1-fl"
+                },
+                {
+                  "id": "ford-figo-gen1-fl-10",
+                  "modelId": "cmx9quyej01phvppw3oo356u8",
+                  "year": 2012,
+                  "trim": "1.4L ZXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+                  "generationId": "ford-figo-gen1-fl"
+                }
+              ]
             },
             {
               "id": "cmx9quyen01pnvppwyzj0x5wx",
@@ -12204,6 +12597,132 @@
           ],
           "years": [
             {
+              "id": "ford-figo-gen1-01",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.2L EXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-02",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.2L LXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-03",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-04",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.2L ZXI MT | Petrol | BS4 | 03.2010 - 09.2012 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-05",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.4L EXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-06",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.4L LXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-07",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.4L TITANIUM MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-08",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2010,
+              "trim": "1.4L ZXI MT | Diesel | BS4 | 03.2010 - 09.2012 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1"
+            },
+            {
+              "id": "ford-figo-gen1-fl-01",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.2L CELEBRATION EDITION MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-02",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.2L EXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-03",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.2L LXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-04",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.2L TITANIUM MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-05",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.2L ZXI MT | Petrol | BS4 | 10.2012 - 07.2015 | 70 h.p. | SOHC PFI NA",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-06",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.4L CELEBRATION EDITION MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-07",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.4L EXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-08",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.4L LXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-09",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.4L TITANIUM MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
+              "id": "ford-figo-gen1-fl-10",
+              "modelId": "cmx9quyej01phvppw3oo356u8",
+              "year": 2012,
+              "trim": "1.4L ZXI MT | Diesel | BS4 | 10.2012 - 07.2015 | 68 h.p. | DURATORQ-TDCI",
+              "generationId": "ford-figo-gen1-fl"
+            },
+            {
               "id": "cmx9quyeo01prvppwf5h6qt5o",
               "modelId": "cmx9quyej01phvppw3oo356u8",
               "year": 2021,
@@ -12217,7 +12736,8 @@
               "trim": "Standard",
               "generationId": "cmx9quyen01pnvppwyzj0x5wx"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quykx01qdvppw4gwiv5pu",
@@ -12301,7 +12821,8 @@
               "trim": "Standard",
               "generationId": "cmx9quyl001qhvppwtc81z9c7"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quyak01p5vppw7068e04o",
@@ -12355,7 +12876,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -12484,7 +13006,8 @@
               "trim": "Standard",
               "generationId": "cmx9quuub016dvppwlz9x35gm"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wc6m00o3vpvsjl807gjn",
@@ -12681,7 +13204,8 @@
               "trim": "Standard",
               "generationId": "cmx9quug9014nvppwsjieqzbj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986k7n00z9vp7sbf1vu4m6",
@@ -12770,7 +13294,8 @@
               "trim": "Standard",
               "generationId": "cmx9quuoc015vvppw0g6himxq"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986k3100yxvp7sbnk3vd1g",
@@ -12841,7 +13366,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3j500btvppkorjwph39",
@@ -13103,7 +13629,8 @@
               "trim": "Standard",
               "generationId": "cmx97s3jc00c3vppk6zji982s"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986jyi00ybvp7szqnjlqgw",
@@ -13211,7 +13738,8 @@
               "trim": "Standard",
               "generationId": "cmx9quusb0167vppwnjios0zw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986jw700y3vp7snz771mj5",
@@ -13300,7 +13828,8 @@
               "trim": "Standard",
               "generationId": "cmx9quuwb016nvppwnfn3ttib"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx97s3lg00chvppkva9evqdz",
@@ -13415,7 +13944,8 @@
               "trim": "Standard",
               "generationId": "cmx9quuya016tvppwlxkutq6y"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986k0s00yjvp7skbcs2cyn",
@@ -13566,7 +14096,8 @@
               "trim": "Standard",
               "generationId": "cmx9quuif0159vppw234enfbq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986k5d00z3vp7si1luca5g",
@@ -13639,7 +14170,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986k9w00zhvp7spzmxw5go",
@@ -13770,7 +14302,8 @@
               "trim": "Standard",
               "generationId": "cmx9quumc015jvppwi79s7apl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -13855,7 +14388,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w9rx009svpvsc7mfme6x",
@@ -14020,7 +14554,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupy200fwvppwpuk3nvm6"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx97w9na008yvpvsxnx0nko0",
@@ -14201,7 +14736,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupf100cevppwaa5g3ug7"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx1z37m10009vpn4dslplsvm",
@@ -14380,7 +14916,8 @@
               "trim": "Standard",
               "generationId": "cmx97s2is0038vppk6d3hoz1h"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quppk00egvppwsej44yh2",
@@ -14449,7 +14986,8 @@
               "trim": "Standard",
               "generationId": "cmx9quppn00ekvppwgu1negfn"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qupnj00e8vppwtemnjjp7",
@@ -14518,7 +15056,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupnm00ecvppw4dwl30tv"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986fj600e0vp7s23d2zz6i",
@@ -14635,7 +15174,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupjb00dkvppwg4p6tkgw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986fpi00emvp7snw8407jh",
@@ -14706,7 +15246,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w9pk009gvpvsfouiho6n",
@@ -14823,7 +15364,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupw200fmvppwzj67m8cs"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986fh200duvp7skaeypam3",
@@ -14877,7 +15419,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qup2m00agvppw0c6bb9x0",
@@ -14931,7 +15474,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w9l0008gvpvsqqc4jfy4",
@@ -15091,7 +15635,8 @@
               "trim": "Standard",
               "generationId": "cmx9qup4o00aovppwvdmqb0s4"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986flc00eavp7s6t3fy874",
@@ -15163,7 +15708,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx1z37my000jvpn4q3fzpdn7",
@@ -15398,7 +15944,8 @@
               "trim": "Standard",
               "generationId": "cmx9qup6v00b8vppw2f7b14kc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qup8z00bovppwagkhr2x7",
@@ -15523,7 +16070,8 @@
               "trim": "Standard",
               "generationId": "cmx9qup9200bsvppwagxqiru1"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w9wp00aqvpvsajurpmfa",
@@ -15652,7 +16200,8 @@
               "trim": "Standard",
               "generationId": "cmx9quq2a00gsvppwkgcb9bf3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ftt00f0vp7skfy9szk8",
@@ -15777,7 +16326,8 @@
               "trim": "Standard",
               "generationId": "cmx986ftw00f4vp7sw6q5cbck"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986fng00egvp7saws5iqxb",
@@ -15830,7 +16380,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986fas00d6vp7sgsf02p1c",
@@ -15966,7 +16517,8 @@
               "trim": "Standard",
               "generationId": "cmx9quown00a0vppwwp3g27qe"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ff000dovp7sjh8jagqm",
@@ -16020,7 +16572,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w9ud00a8vpvscq8k88qv",
@@ -16200,7 +16753,8 @@
               "trim": "Standard",
               "generationId": "cmx9quq0600gcvppw3qo0byc3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s2ni004evppkb5zw1e40",
@@ -16380,7 +16934,8 @@
               "trim": "Standard",
               "generationId": "cmx97s2nm004ivppkibb6nryb"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quptx00f6vppwpjqbu21c",
@@ -16491,7 +17046,8 @@
               "trim": "Standard",
               "generationId": "cmx9qupu000favppwc99fmd07"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s2pz0050vppkhjw0ezkg",
@@ -16726,7 +17282,8 @@
               "trim": "Standard",
               "generationId": "cmx9quph500d0vppwuci2s92a"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986frk00esvp7snjp1uect",
@@ -16816,7 +17373,8 @@
               "trim": "Standard",
               "generationId": "cmx986frn00ewvp7s1yv3ano0"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -16967,7 +17525,8 @@
               "trim": "Standard",
               "generationId": "cmx9quy2801nbvppwl35lebcw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quy4701npvppwlfpa8g3r",
@@ -17106,7 +17665,8 @@
               "trim": "Standard",
               "generationId": "cmx9quy4a01ntvppw7dosoa6t"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     },
@@ -17258,7 +17818,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4us02nbvppworr54hy8"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4xq02npvppwvpbpul60",
@@ -17397,7 +17958,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4xt02ntvppwlu26uk3m"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv50c02o7vppwnmbc46us",
@@ -17522,7 +18084,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv50f02obvppw5f72wjzp"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4rg02mpvppwvzn3a8je",
@@ -17662,7 +18225,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4rl02mtvppw0g7qht1j"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4lx02lpvppwpvq55dxs",
@@ -17802,7 +18366,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4m102ltvppw3uk6t51n"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4oj02m7vppwxoa9xbt0",
@@ -17942,7 +18507,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4on02mbvppwp54s5vyw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -18153,7 +18719,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxjd01jtvppwm20t8ey9"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986n7701cjvp7sa9l7y5ep",
@@ -18331,7 +18898,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxpt01l7vppwm7iy24r8"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wdgc00w7vpvskk70la04",
@@ -18460,7 +19028,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxli01kdvppw8xcsjngm"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wdin00wlvpvsn34ij5yq",
@@ -18635,7 +19204,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxnk01krvppwfp85u37k"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -18778,7 +19348,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusw400vvvppwaplmh3mz"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx9qusy200w5vppwl6653a37",
@@ -18848,7 +19419,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusy400w9vppwmtv3wbck"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx97wbf100jnvpvsjbj7cfzd",
@@ -19026,7 +19598,8 @@
               "trim": "Standard",
               "generationId": "cmx9qut0400wfvppw27b14q4x"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wbc900j9vpvs0q894oez",
@@ -19155,7 +19728,8 @@
               "trim": "Standard",
               "generationId": "cmx9qut6500x9vppwp2xbktbs"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qut8900xjvppwqkwwrqhk",
@@ -19238,7 +19812,8 @@
               "trim": "Standard",
               "generationId": "cmx9qut8d00xnvppw9rg121tw"
             }
-          ]
+          ],
+          "seatingCapacity": "6 Seater"
         },
         {
           "id": "cmx97s39d009hvppkifbot5ih",
@@ -19417,7 +19992,8 @@
               "trim": "Standard",
               "generationId": "cmx97s39h009lvppkynar02k0"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3bv00a3vppk54s0kitn",
@@ -19577,7 +20153,8 @@
               "trim": "Standard",
               "generationId": "cmx97s3by00a7vppkmou9y1rc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986iib00rdvp7sf47kmid5",
@@ -19666,7 +20243,8 @@
               "trim": "Standard",
               "generationId": "cmx9qut2900wxvppwjcjwp3yq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qut4500x1vppwi6ze6rd2",
@@ -19719,7 +20297,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -19856,7 +20435,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv70b02zgvppwxnd4f9iz"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv75o030avppw2chy9pko",
@@ -19939,7 +20519,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv75r030evppwtz6pso2d"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv72r02zsvppw87qorwiy",
@@ -20079,7 +20660,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv72u02zwvppwk5w5gopk"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -20231,7 +20813,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv45802i0vppwc88yqyyx"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx9qv47k02ievppwj7jdjno3",
@@ -20371,7 +20954,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv47n02iivppwcbnoklz6"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qv49z02iwvppwasaulxsr",
@@ -20511,7 +21095,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4a202j0vppwmyjq6649"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qv4cd02jevppw849dmfgn",
@@ -20690,7 +21275,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4ci02jkvppwindm87uy"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4jm02l4vppwcmv0md50",
@@ -20849,7 +21435,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4jr02lavppw91txd39m"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4ev02k0vppwxhjuhjmk",
@@ -21028,7 +21615,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4ez02k6vppw5871tkjj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv4h902kmvppw5k51443t",
@@ -21168,7 +21756,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv4hc02kqvppw9xylrzlj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -21319,7 +21908,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv52s02osvppwbnvt9ppr"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv5ew02r0vppw5b38jlyo",
@@ -21402,7 +21992,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5f102r4vppwna0fat2u"
             }
-          ]
+          ],
+          "seatingCapacity": "4/7 Seater"
         },
         {
           "id": "cmx9qv55102p6vppwedawbqi9",
@@ -21541,7 +22132,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv55502pavppwjlmct6ts"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv5c102qmvppw3zeuagnq",
@@ -21652,7 +22244,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5c502qqvppwkugotzrn"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv57c02povppwlg4clcou",
@@ -21777,7 +22370,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv57g02psvppwk3rufmrr"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv59o02q4vppwkve6tbed",
@@ -21917,7 +22511,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv59s02q8vppwp7jjdchs"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -22058,7 +22653,8 @@
               "trim": "Standard",
               "generationId": "cmx9qus7q00s8vppw9dx7qu0g"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986hm100n6vp7skz9yevtn",
@@ -22111,7 +22707,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7/9 Seater"
         },
         {
           "id": "cmx9quslt00uavppw6oqq2w6f",
@@ -22180,7 +22777,8 @@
               "trim": "Standard",
               "generationId": "cmx9quslw00uevppwjmg6mvvh"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97waq800fwvpvsmr0x462y",
@@ -22355,7 +22953,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurlj00p2vppw1bc09yc4"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wat600gevpvszxz8igcw",
@@ -22498,7 +23097,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurnl00pivppwz6owyi8q"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qurpl00puvppwcb6fipka",
@@ -22609,7 +23209,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurpo00pyvppwyon0upfi"
             }
-          ]
+          ],
+          "seatingCapacity": "9 Seater"
         },
         {
           "id": "cmx986hye00oevp7s3pbijaev",
@@ -22727,7 +23328,8 @@
               "trim": "Standard",
               "generationId": "cmx9qus1q00rivppwrvcx0upc"
             }
-          ]
+          ],
+          "seatingCapacity": "5/6 Seater"
         },
         {
           "id": "cmx986i0o00oqvp7s5ty037zt",
@@ -22871,7 +23473,8 @@
               "trim": "Standard",
               "generationId": "cmx9qus5p00rwvppw8tzvhs1j"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx9qurzo00ravppwaimfgduj",
@@ -22924,7 +23527,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986hud00o0vp7s6759owjd",
@@ -22977,7 +23581,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qurha00nyvppw50qgzbm7",
@@ -23153,7 +23758,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurhd00o4vppwtw8bjq68"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx97s3700092vppkeuz7atq2",
@@ -23284,7 +23890,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurjh00oovppwmqvq0cj9"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx97waw400guvpvsvanwc01q",
@@ -23423,7 +24030,8 @@
               "trim": "Standard",
               "generationId": "cmx97waw800gyvpvsmbq8mp9d"
             }
-          ]
+          ],
+          "seatingCapacity": "7/9 Seater"
         },
         {
           "id": "cmx1z37pd001uvpn4gl8hoimq",
@@ -23602,7 +24210,8 @@
               "trim": "Standard",
               "generationId": "cmx97s31z0088vppkw6g2qfor"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx97wb1r00hovpvs6uutrpgc",
@@ -23705,7 +24314,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurtv00quvppwjxk3t6da"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986hwd00o6vp7sacd197s1",
@@ -23806,7 +24416,8 @@
               "trim": "Standard",
               "generationId": "cmx9qus3r00rovppwg7yx1p49"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qurxp00r4vppwmn631ddm",
@@ -23860,7 +24471,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ho700ncvp7s1fn2uhyj",
@@ -23931,7 +24543,8 @@
               "trim": "Standard",
               "generationId": "cmx986hoa00ngvp7s8uoieuqa"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qusnt00uivppwt7irajd4",
@@ -24000,7 +24613,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusnw00umvppwhz5q0rdk"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quspt00uqvppwctfex1b3",
@@ -24069,7 +24683,8 @@
               "trim": "Standard",
               "generationId": "cmx9quspw00uuvppwr3n9roo4"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wao100fmvpvss3bqvbht",
@@ -24172,7 +24787,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusbt00t0vppw64ec4ohn"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qusju00u4vppwrn730b1t",
@@ -24226,7 +24842,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx9qus9o00sivppw87pltwwr",
@@ -24352,7 +24969,8 @@
               "trim": "Standard",
               "generationId": "cmx9qus9r00smvppw80hbmmaj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97waz300hcvpvsvwu5i9n2",
@@ -24467,7 +25085,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusds00t8vppwu2pgk79a"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986hsb00nqvp7sbft80us3",
@@ -24589,7 +25208,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusft00tkvppwtv4tylaz"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx1z37pu0024vpn4n9z3accy",
@@ -24734,7 +25354,8 @@
               "trim": "Standard",
               "generationId": "cmx9qusht00tsvppwpvl95l9g"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx986hqb00nkvp7sgbcmur2g",
@@ -24805,7 +25426,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7/8 Seater"
         }
       ]
     },
@@ -25208,7 +25830,215 @@
               "trim": "1.0L ZXI MT (TYPE 2) | Petrol | BS3 | 08.2010 - 11.2013 | 66 h.p. | K10B",
               "generationId": "cmx986ebs007nvp7s6vv3uu2w"
             }
-          ]
+          ],
+          "detailedSpecs": [
+            {
+              "title": "Wiper Blades",
+              "items": [
+                {
+                  "label": "Driver Side (Front)",
+                  "value": "21\" (525 mm)",
+                  "note": "U-Hook (9×3 mm) • All variants"
+                },
+                {
+                  "label": "Passenger Side (Front)",
+                  "value": "14\" (350 mm)",
+                  "note": "U-Hook (9×3 mm) • All variants"
+                },
+                {
+                  "label": "Rear Wiper",
+                  "value": "12\" (300 mm)",
+                  "note": "Rear-specific arm • ZXi only (no rear wiper on LXi / VXi)"
+                }
+              ]
+            },
+            {
+              "title": "Wheels & Tyres",
+              "items": [
+                {
+                  "label": "Wheel Size",
+                  "value": "13 inch",
+                  "note": "All variants (LXi, VXi, VXi ABS, ZXi, AT)"
+                },
+                {
+                  "label": "Tyre Size",
+                  "value": "155/80 R13",
+                  "note": "Tubeless radial"
+                },
+                {
+                  "label": "Wheel Type (LXi / VXi / AT)",
+                  "value": "Steel",
+                  "note": "Full wheel covers on VXi / AT"
+                },
+                {
+                  "label": "Wheel Type (ZXi)",
+                  "value": "Alloy",
+                  "note": "13\" factory alloys (check early Type 1 variants)"
+                },
+                {
+                  "label": "PCD / Bolt Pattern",
+                  "value": "4 × 100"
+                },
+                {
+                  "label": "Recommended Tyre Pressure",
+                  "value": "32 PSI",
+                  "note": "Front & rear, unladen"
+                },
+                {
+                  "label": "Spare Wheel",
+                  "value": "Full-size steel",
+                  "note": "155/80 R13"
+                }
+              ]
+            },
+            {
+              "title": "Lighting & Bulbs",
+              "items": [
+                {
+                  "label": "Headlamp (High / Low)",
+                  "value": "H4",
+                  "note": "12V, 60/55W Halogen"
+                },
+                {
+                  "label": "Fog Lamp (ZXi)",
+                  "value": "H11 / H8",
+                  "note": "Verify bumper housing before ordering"
+                },
+                {
+                  "label": "Front Parking / Pilot",
+                  "value": "W5W / T10"
+                },
+                {
+                  "label": "Front Turn Signal",
+                  "value": "PY21W"
+                },
+                {
+                  "label": "Brake / Tail Lamp",
+                  "value": "P21/5W"
+                },
+                {
+                  "label": "Rear Turn Signal",
+                  "value": "PY21W"
+                },
+                {
+                  "label": "Reverse Lamp",
+                  "value": "P21W"
+                },
+                {
+                  "label": "Cabin / Dome Light",
+                  "value": "31 mm Festoon"
+                }
+              ]
+            },
+            {
+              "title": "Engine, Transmission & Fluids",
+              "items": [
+                {
+                  "label": "Engine",
+                  "value": "K10B, 998 cc",
+                  "note": "3-cyl, 12-valve, DOHC Petrol"
+                },
+                {
+                  "label": "Max Power",
+                  "value": "66 hp @ 6,200 rpm"
+                },
+                {
+                  "label": "Max Torque",
+                  "value": "90 Nm @ 3,500 rpm"
+                },
+                {
+                  "label": "Transmission",
+                  "value": "5-speed MT / 4-speed AT",
+                  "note": "AT offered on VXi AT (Type 2)"
+                },
+                {
+                  "label": "Engine Oil",
+                  "value": "5W-30 (2.9 L)",
+                  "note": "API SL/SM/SN, with filter"
+                },
+                {
+                  "label": "Coolant Capacity",
+                  "value": "~4.3 L",
+                  "note": "Ethylene glycol"
+                },
+                {
+                  "label": "Brake Fluid",
+                  "value": "DOT 3 / DOT 4"
+                },
+                {
+                  "label": "Battery",
+                  "value": "12V, 35 Ah",
+                  "note": "34B19L / 38B20L class"
+                },
+                {
+                  "label": "Fuel Tank Capacity",
+                  "value": "35 L"
+                }
+              ]
+            },
+            {
+              "title": "Dimensions & Capacity",
+              "items": [
+                {
+                  "label": "Length × Width × Height",
+                  "value": "3,500 × 1,600 × 1,490 mm"
+                },
+                {
+                  "label": "Wheelbase",
+                  "value": "2,360 mm"
+                },
+                {
+                  "label": "Ground Clearance",
+                  "value": "170 mm"
+                },
+                {
+                  "label": "Kerb Weight",
+                  "value": "~860–885 kg (MT)",
+                  "note": "~915 kg (AT)"
+                },
+                {
+                  "label": "Boot Space",
+                  "value": "129 L"
+                },
+                {
+                  "label": "Turning Radius",
+                  "value": "4.5 m"
+                },
+                {
+                  "label": "Seating Capacity",
+                  "value": "5",
+                  "note": "Best suited for 4 adults"
+                }
+              ]
+            },
+            {
+              "title": "Brakes & Suspension",
+              "items": [
+                {
+                  "label": "Front Brakes",
+                  "value": "Ventilated Disc"
+                },
+                {
+                  "label": "Rear Brakes",
+                  "value": "Drum"
+                },
+                {
+                  "label": "Front Suspension",
+                  "value": "MacPherson Strut"
+                },
+                {
+                  "label": "Rear Suspension",
+                  "value": "Isolated Trailing Link",
+                  "note": "With coil spring"
+                },
+                {
+                  "label": "Steering",
+                  "value": "Electric Power Steering (EPS)"
+                }
+              ]
+            }
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qunk80011vppw0q3ehvc0",
@@ -25262,7 +26092,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "4/5 Seater"
         },
         {
           "id": "cmx986e2x006nvp7smrefc803",
@@ -25393,7 +26224,8 @@
               "trim": "Standard",
               "generationId": "cmx9qunmo0019vppwpg6h61ks"
             }
-          ]
+          ],
+          "seatingCapacity": "4/5 Seater"
         },
         {
           "id": "cmx97w8o90023vpvsnuxysa3g",
@@ -26092,7 +26924,8 @@
               "trim": "1.0L VXI MT (TYPE 1) | Petrol | BS4 | 08.2010 - 09.2014 | 67 h.p. | K10B",
               "generationId": "cmxdicx180005vpi87p0j7gly"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s284000tvppkzr8em8uj",
@@ -27932,7 +28765,8 @@
               "trim": "1.6L MT (TYPE 1) | Petrol | BS2 | 12.1999 - 12.2002 | 94 h.p. | G16B",
               "generationId": "cmxv93f6y0005vpz8fnuc1fwo"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w8t60033vpvs6egk8ytt",
@@ -28990,7 +29824,8 @@
               "trim": "1.0L ZXI MT | Petrol | BS4 | 12.2013 - 09.2017 | 68 h.p. | K10B",
               "generationId": "cmxn2wkgc0005vp7ktj4jbvpc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w97d005rvpvs25s90t1f",
@@ -29570,7 +30405,8 @@
               "trim": "1.4L ZXI MT | Petrol | BS4 | 07.2014 - 07.2018 | 91 h.p. | K14B",
               "generationId": "cmxvo58jf0005vpokg71jowqd"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w8vs003lvpvsyk9h9b07",
@@ -29791,7 +30627,8 @@
               "trim": "Standard",
               "generationId": "cmx9quo0q0043vppwcsxzv9cu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quoob008hvppwxwfnmi0y",
@@ -30042,7 +30879,8 @@
               "trim": "61 KWh ZETA | Electric |  | 12.2025 - now | 171 h.p. | PERMANENT MAGNET SYNCHRONOUS MOTOR",
               "generationId": "cmx9quood008lvppwo2kmjgyt"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986efw007vvp7sbkdp9rpc",
@@ -30201,7 +31039,8 @@
               "trim": "Standard",
               "generationId": "cmx9quouh009hvppwb14xxdm2"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx97s2fo002fvppk3zi6p3ac",
@@ -31906,7 +32745,8 @@
               "trim": "1.4L ZXI MT (TYPE 1) | Petrol | BS4 | 03.2012 - 07.2015 | 91 h.p. | K14B",
               "generationId": "cmxewrghz0005vp5cvhshv72k"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986dyi006bvp7s4e9dwy2u",
@@ -32551,7 +33391,8 @@
               "trim": "1.5L DI | Diesel | BS2 | 07.2004 - 03.2005 | 57 h.p. | TUD5",
               "generationId": "cmx986dyl006fvp7sxab1yqsp"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w8y20043vpvsajq04i70",
@@ -32929,7 +33770,8 @@
               "trim": "1.2L SIGMA MT | Petrol/CNG | BS6.2 | 07.2023 - now | 89 h.p. | K12N",
               "generationId": "cmx97w8y50047vpvsgxzsmle4"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s2d90021vppktmmbesaa",
@@ -33062,7 +33904,8 @@
               "trim": "Standard",
               "generationId": "cmx9quofx007fvppwbbdfws7j"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ds0005tvp7s34w281xa",
@@ -33133,7 +33976,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "4/8 Seater"
         },
         {
           "id": "cmx97w92t004rvpvsfdiy78qt",
@@ -33770,7 +34614,8 @@
               "trim": "1.2L ZETA MT | Petrol | BS6 | 01.2020 - 04.2026 | 81 h.p. | K12M",
               "generationId": "cmx9quo570057vppwewpggmb3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w99k0069vpvsi9l0k6n3",
@@ -33818,8 +34663,94 @@
               ],
               "description": "07.2023 - now • 2.0L Strong Hybrid MPV (BS6.2, 150 h.p., M20A-FXS).",
               "createdAt": "2026-12-05T01:38:44.306Z",
-              "updatedAt": "2026-12-25T16:55:44.742Z",
-              "images": [],
+              "updatedAt": "2026-12-27T07:38:52.733Z",
+              "images": [
+                {
+                  "id": "invicto-crossway",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "generationId": "cmx9quok20081vppwqt8wpt29",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-invicto-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-invicto-crossway.jpg",
+                  "altText": "Maruti Suzuki Invicto - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:38:52.733Z"
+                },
+                {
+                  "id": "invicto-front",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "generationId": "cmx9quok20081vppwqt8wpt29",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-invicto-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-invicto-front.jpg",
+                  "altText": "Maruti Suzuki Invicto - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:38:52.733Z"
+                },
+                {
+                  "id": "invicto-left-side",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "generationId": "cmx9quok20081vppwqt8wpt29",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-invicto-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-invicto-left-side.jpg",
+                  "altText": "Maruti Suzuki Invicto - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:38:52.733Z"
+                },
+                {
+                  "id": "invicto-right-side",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "generationId": "cmx9quok20081vppwqt8wpt29",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-invicto-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-invicto-right-side.jpg",
+                  "altText": "Maruti Suzuki Invicto - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:38:52.733Z"
+                },
+                {
+                  "id": "invicto-rear",
+                  "modelId": "cmx97w99k0069vpvsi9l0k6n3",
+                  "generationId": "cmx9quok20081vppwqt8wpt29",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-invicto-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-invicto-rear.jpg",
+                  "altText": "Maruti Suzuki Invicto - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:38:52.733Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-invicto-01",
@@ -33867,7 +34798,8 @@
               "trim": "2.0L ZETA+ 8S e-CVT | Hybrid | BS6.2 | 07.2023 - now | 150 h.p. | M20A-FXS",
               "generationId": "cmx9quok20081vppwqt8wpt29"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx97w90d004fvpvs9vpx7850",
@@ -33915,8 +34847,60 @@
               ],
               "description": "06.2023 - now • 1.5L Petrol 5-door ladder-frame 4x4 SUV / Off-road vehicle (BS6.2, 105 h.p., K15B).",
               "createdAt": "2026-12-05T01:38:44.232Z",
-              "updatedAt": "2026-12-25T16:57:30.991Z",
-              "images": [],
+              "updatedAt": "2026-12-27T07:59:52.866Z",
+              "images": [
+                {
+                  "id": "jimny-crossway",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-jimny-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-jimny-crossway.jpg",
+                  "altText": "Maruti Suzuki Jimny - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:59:52.866Z"
+                },
+                {
+                  "id": "jimny-front",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-jimny-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-jimny-front.jpg",
+                  "altText": "Maruti Suzuki Jimny - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:59:52.866Z"
+                },
+                {
+                  "id": "jimny-rear",
+                  "modelId": "cmx97w90d004fvpvs9vpx7850",
+                  "generationId": "cmx9quoi0007rvppworq7m2ug",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-jimny-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-jimny-rear.jpg",
+                  "altText": "Maruti Suzuki Jimny - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:59:52.866Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-jimny-01",
@@ -33978,7 +34962,8 @@
               "trim": "1.5L ZETA MT | Petrol | BS6.2 | 06.2023 - now | 105 h.p. | K15B",
               "generationId": "cmx9quoi0007rvppworq7m2ug"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx986ei6008dvp7s6y3se80c",
@@ -34026,8 +35011,94 @@
               ],
               "description": "02.2011 - 12.2014 • 2.4L Petrol Saloon / Sedan (176 h.p., J24B).",
               "createdAt": "2026-12-04T16:55:58.450Z",
-              "updatedAt": "2026-12-25T16:58:59.763Z",
-              "images": [],
+              "updatedAt": "2026-12-27T08:10:39.135Z",
+              "images": [
+                {
+                  "id": "kizashi-crossway",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-kizashi-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-kizashi-crossway.jpg",
+                  "altText": "Maruti Suzuki Kizashi - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:10:39.135Z"
+                },
+                {
+                  "id": "kizashi-front",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-kizashi-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-kizashi-front.jpg",
+                  "altText": "Maruti Suzuki Kizashi - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:10:39.135Z"
+                },
+                {
+                  "id": "kizashi-left-side",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-kizashi-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-kizashi-left-side.jpg",
+                  "altText": "Maruti Suzuki Kizashi - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:10:39.135Z"
+                },
+                {
+                  "id": "kizashi-right-side",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-kizashi-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-kizashi-right-side.jpg",
+                  "altText": "Maruti Suzuki Kizashi - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:10:39.135Z"
+                },
+                {
+                  "id": "kizashi-rear",
+                  "modelId": "cmx986ei6008dvp7s6y3se80c",
+                  "generationId": "cmx986ei9008hvp7sgtwjtitw",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-kizashi-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-kizashi-rear.jpg",
+                  "altText": "Maruti Suzuki Kizashi - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:10:39.135Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-kizashi-01",
@@ -34061,7 +35132,8 @@
               "trim": "2.4L MT | Petrol |  | 02.2011 - 12.2014 | 176 h.p. | J24B",
               "generationId": "cmx986ei9008hvp7sgtwjtitw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986du5005zvp7srbui5he8",
@@ -34114,7 +35186,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986dnc005hvp7s7lflbmxi",
@@ -34550,7 +35623,8 @@
               "trim": "0.8L STD MT | Pre-BS | 12.1983 - 06.1986 | 40 h.p. | F8B",
               "generationId": "cmxbwvqbo0005vp7cc5xjaejg"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx986dpw005nvp7sn8mzcf1k",
@@ -34953,7 +36027,8 @@
               "trim": "0.8L MT | Petrol | BS1 | 12.1984 - 01.1999 | 35 h.p. | F8B",
               "generationId": "cmxj7emhy0005vp2kwz0xkygp"
             }
-          ]
+          ],
+          "seatingCapacity": "5/8 Seater"
         },
         {
           "id": "cmx986eds007pvp7ss4kjs9y8",
@@ -35002,8 +36077,94 @@
               ],
               "description": "04.2009 - 07.2012 • 1.2L - 1.3L Petrol & Diesel Hatchback (BS4, K12M / D13A).",
               "createdAt": "2026-12-25T16:52:21.387Z",
-              "updatedAt": "2026-12-25T16:52:21.387Z",
-              "images": [],
+              "updatedAt": "2026-12-27T05:26:30.884Z",
+              "images": [
+                {
+                  "id": "ritz-gen1-crossway",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T05:26:30.884Z"
+                },
+                {
+                  "id": "ritz-gen1-front",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-front.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T05:26:30.884Z"
+                },
+                {
+                  "id": "ritz-gen1-left-side",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T05:26:30.884Z"
+                },
+                {
+                  "id": "ritz-gen1-right-side",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T05:26:30.884Z"
+                },
+                {
+                  "id": "ritz-gen1-rear",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T05:26:30.884Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-ritz-gen1-01",
@@ -35085,8 +36246,94 @@
               ],
               "description": "08.2012 - 02.2017 • 1.2L - 1.3L Petrol & Diesel Hatchback Facelift (BS4, K12M / D13A).",
               "createdAt": "2026-12-25T16:54:27.477Z",
-              "updatedAt": "2026-12-25T16:54:27.477Z",
-              "images": [],
+              "updatedAt": "2026-12-27T07:20:30.900Z",
+              "images": [
+                {
+                  "id": "ritz-gen1-fl-crossway",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:20:30.900Z"
+                },
+                {
+                  "id": "ritz-gen1-fl-front",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-fl-front.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:20:30.900Z"
+                },
+                {
+                  "id": "ritz-gen1-fl-left-side",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:20:30.900Z"
+                },
+                {
+                  "id": "ritz-gen1-fl-right-side",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:20:30.900Z"
+                },
+                {
+                  "id": "ritz-gen1-fl-rear",
+                  "modelId": "cmx986eds007pvp7ss4kjs9y8",
+                  "generationId": "maruti-ritz-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-ritz-gen1-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-ritz-gen1-fl-rear.jpg",
+                  "altText": "Maruti Suzuki Ritz 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T07:20:30.900Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-ritz-fl-01",
@@ -35281,7 +36528,8 @@
               "trim": "1.3L ZDI MT (TYPE 2) | Diesel | BS4 | 09.2012 - 02.2017 | 74 h.p. | D13A",
               "generationId": "maruti-ritz-gen1-fl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986eka008jvp7s8f1fo6tc",
@@ -35329,8 +36577,94 @@
               ],
               "description": "08.2015 - 08.2017 • 1.3L - 1.6L Diesel Crossover / Hatchback (BS4, D13A / D16A).",
               "createdAt": "2026-12-25T17:00:19.914Z",
-              "updatedAt": "2026-12-25T17:00:19.914Z",
-              "images": [],
+              "updatedAt": "2026-12-27T08:13:40.968Z",
+              "images": [
+                {
+                  "id": "s-cross-gen1-crossway",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-crossway.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:13:40.968Z"
+                },
+                {
+                  "id": "s-cross-gen1-front",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-front.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:13:40.968Z"
+                },
+                {
+                  "id": "s-cross-gen1-left-side",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-left-side.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:13:40.968Z"
+                },
+                {
+                  "id": "s-cross-gen1-right-side",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-right-side.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:13:40.968Z"
+                },
+                {
+                  "id": "s-cross-gen1-rear",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-rear.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:13:40.968Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-scross-gen1-01",
@@ -35398,8 +36732,94 @@
               ],
               "description": "08.2017 - 10.2022 • 1.3L - 1.5L Diesel & Petrol Crossover / Hatchback Facelift (BS4 / BS6, D13A / K15B).",
               "createdAt": "2026-12-25T17:02:30.997Z",
-              "updatedAt": "2026-12-25T17:02:30.997Z",
-              "images": [],
+              "updatedAt": "2026-12-27T08:17:10.099Z",
+              "images": [
+                {
+                  "id": "s-cross-gen1-fl-crossway",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:17:10.099Z"
+                },
+                {
+                  "id": "s-cross-gen1-fl-front",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-fl-front.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:17:10.099Z"
+                },
+                {
+                  "id": "s-cross-gen1-fl-left-side",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:17:10.099Z"
+                },
+                {
+                  "id": "s-cross-gen1-fl-right-side",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:17:10.099Z"
+                },
+                {
+                  "id": "s-cross-gen1-fl-rear",
+                  "modelId": "cmx986eka008jvp7s8f1fo6tc",
+                  "generationId": "maruti-scross-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-s-cross-gen1-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-s-cross-gen1-fl-rear.jpg",
+                  "altText": "Maruti Suzuki S-Cross 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T08:17:10.099Z"
+                }
+              ],
               "variants": [
                 {
                   "id": "maruti-scross-gen1-fl-01",
@@ -35608,7 +37028,8 @@
               "trim": "1.5L ZETA MT | Petrol | BS6 | 07.2020 - 10.2022 | 103 h.p. | K15B",
               "generationId": "maruti-scross-gen1-fl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986emf008vvp7set138wg0",
@@ -36232,7 +37653,8 @@
               "trim": "1.0L VXI+ MT | Petrol | BS6 | 09.2019 - 06.2022 | 67 h.p. | K10B",
               "generationId": "cmx9qunr7001zvppwmjugdbqh"
             }
-          ]
+          ],
+          "seatingCapacity": "4/5 Seater"
         },
         {
           "id": "cmx1z37oe001bvpn4g550li97",
@@ -36430,7 +37852,8 @@
               "trim": "Standard",
               "generationId": "cmx97s25h000bvppktfumm9xt"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986e9n007dvp7samw2u9b7",
@@ -36757,6 +38180,176 @@
                   "generationId": "maruti-sx4-gen1"
                 }
               ]
+            },
+            {
+              "id": "maruti-sx4-gen1-fl",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "name": "MARUTI SX4 1ST GEN F/L",
+              "code": "D13A / M16A",
+              "startYear": 2013,
+              "endYear": 2013,
+              "launchDate": "2013-03-01T00:00:00.000Z",
+              "isFacelift": true,
+              "fuelTypes": [
+                "DIESEL",
+                "PETROL",
+                "CNG"
+              ],
+              "description": "03.2013 - 08.2013 • 1.3L - 1.6L Diesel, Petrol & Petrol/CNG Saloon Facelift (BS4, D13A / M16A).",
+              "createdAt": "2026-12-27T04:50:35.373Z",
+              "updatedAt": "2026-12-27T04:55:05.363Z",
+              "images": [
+                {
+                  "id": "sx4-gen1-fl-crossway",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-fl-crossway.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-fl-crossway.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen F/L - Front 3/4 View",
+                  "type": "HERO",
+                  "sortOrder": 0,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T04:55:05.363Z"
+                },
+                {
+                  "id": "sx4-gen1-fl-front",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-fl-front.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-fl-front.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen F/L - Front View",
+                  "type": "FRONT",
+                  "sortOrder": 1,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T04:55:05.363Z"
+                },
+                {
+                  "id": "sx4-gen1-fl-left-side",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-fl-left-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-fl-left-side.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen F/L - Left Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 2,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T04:55:05.363Z"
+                },
+                {
+                  "id": "sx4-gen1-fl-right-side",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-fl-right-side.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-fl-right-side.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen F/L - Right Side Profile",
+                  "type": "SIDE",
+                  "sortOrder": 3,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T04:55:05.363Z"
+                },
+                {
+                  "id": "sx4-gen1-fl-rear",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "generationId": "maruti-sx4-gen1-fl",
+                  "vehicleYearId": null,
+                  "url": "/cars/maruti-suzuki-sx4-gen1-fl-rear.jpg",
+                  "thumbUrl": "/cars/maruti-suzuki-sx4-gen1-fl-rear.jpg",
+                  "altText": "Maruti Suzuki SX4 1st Gen F/L - Rear View",
+                  "type": "REAR",
+                  "sortOrder": 4,
+                  "width": 1200,
+                  "height": 900,
+                  "credit": "ApexGear Studio",
+                  "licence": "CC0-1.0 / Own Asset",
+                  "sourceUrl": null,
+                  "createdAt": "2026-12-27T04:55:05.363Z"
+                }
+              ],
+              "variants": [
+                {
+                  "id": "maruti-sx4-gen1-fl-01",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-02",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.3L ZDI LEATHER MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-03",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.3L ZDI MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-04",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L VXI GREEN MT (TYPE 4) | Petrol/CNG | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-05",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L VXI MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-06",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L ZXI AT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-07",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L ZXI LEATHER AT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-08",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L ZXI LEATHER MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                },
+                {
+                  "id": "maruti-sx4-gen1-fl-09",
+                  "modelId": "cmx986e9n007dvp7samw2u9b7",
+                  "year": 2013,
+                  "trim": "1.6L ZXI MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+                  "generationId": "maruti-sx4-gen1-fl"
+                }
+              ]
             }
           ],
           "years": [
@@ -36878,8 +38471,72 @@
               "year": 2009,
               "trim": "1.6L ZXI MT (TYPE 3) | Petrol/CNG | BS4 | 09.2009 - 02.2013 | 102 h.p. | M16A",
               "generationId": "maruti-sx4-gen1"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-01",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.3L VDI MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-02",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.3L ZDI LEATHER MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-03",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.3L ZDI MT (TYPE 4) | Diesel | BS4 | 03.2013 - 08.2013 | 98 h.p. | D13A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-04",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L VXI GREEN MT (TYPE 4) | Petrol/CNG | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-05",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L VXI MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-06",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L ZXI AT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-07",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L ZXI LEATHER AT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-08",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L ZXI LEATHER MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
+            },
+            {
+              "id": "maruti-sx4-gen1-fl-09",
+              "modelId": "cmx986e9n007dvp7samw2u9b7",
+              "year": 2013,
+              "trim": "1.6L ZXI MT (TYPE 4) | Petrol | BS4 | 03.2013 - 08.2013 | 102 h.p. | M16A",
+              "generationId": "maruti-sx4-gen1-fl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986e5c0071vp7sv1hpalw3",
@@ -36932,7 +38589,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5/8 Seater"
         },
         {
           "id": "cmx9quom10089vppwei3vokrc",
@@ -37003,7 +38661,8 @@
               "trim": "Standard",
               "generationId": "cmx9quom4008dvppw6i6vgjiz"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmxj7uiv50003vp68yhnkgthn",
@@ -38045,7 +39704,8 @@
               "trim": "1.3L ZDI+ MT | Diesel | BS4 | 02.2016 - 02.2020 | 89 h.p. | D13A",
               "generationId": "cmxmpk8fq0005vpbg55jp8g7w"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w8qk002lvpvszkq0wxwe",
@@ -38242,7 +39902,8 @@
               "trim": "Standard",
               "generationId": "cmx9quntl002lvppw56hfgp0u"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97w94z0059vpvss5kox4hc",
@@ -38809,7 +40470,8 @@
               "trim": "1.5L ZETA MT | Petrol/CNG | BS6.2 | 07.2025 - now | 99 h.p. | K15C",
               "generationId": "cmx9quo9k0069vppwzo9b0uw7"
             }
-          ]
+          ],
+          "seatingCapacity": "6 Seater"
         },
         {
           "id": "cmx986dw90065vp7sddn3a0hi",
@@ -38881,7 +40543,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986e7j0077vp7swo862e5v",
@@ -38953,7 +40616,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -39105,7 +40769,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv8do0373vppwhr2jsber"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv8j5037zvppwz31iduy6",
@@ -39202,7 +40867,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv8j90383vppwn48jra5q"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv8ge037hvppw5r015rzt",
@@ -39341,7 +41007,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv8gi037lvppwqucee8aq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -39498,7 +41165,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv13k022bvppww4speywu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wedo011ivpvssveho0w6",
@@ -39696,7 +41364,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv19n022xvppw3fbkeyex"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv16i022nvppwpvkeraeh",
@@ -39750,7 +41419,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wegf0120vpvsb0cdb45a",
@@ -39967,7 +41637,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1cv023jvppwyg083zl3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv27r0285vppwpoqrkcx9",
@@ -40050,7 +41721,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv27w0289vppweqndsqod"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv2az028fvppwsbzfuhns",
@@ -40147,7 +41819,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2b3028jvppwmb2ulvwc"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         },
         {
           "id": "cmx9qv2dz028rvppw4899wc0e",
@@ -40244,7 +41917,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2e3028vvppwrk190aus"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986p3p01movp7sexnauu43",
@@ -40373,7 +42047,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2gu0295vppw7w04aqgm"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv2js029fvppwyms8hyxq",
@@ -40442,7 +42117,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv2jx029jvppwprsh76hk"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986p1901m6vp7sqqyjhcil",
@@ -40602,7 +42278,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv24t027rvppw2bttwfoz"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97weit012ivpvsdxw6nl1q",
@@ -40781,7 +42458,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1mj024zvppw6rqexjeh"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv1po025fvppwn4f8juvo",
@@ -40879,7 +42557,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1ps025jvppwacdyhrtf"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wel10130vpvsii95x2ry",
@@ -41058,7 +42737,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1sx025tvppwd0v3yryc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wena013ivpvsesvkczs6",
@@ -41236,7 +42916,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1vz026dvppw5gsjijti"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986oyu01lovp7s7xum3hgb",
@@ -41414,7 +43095,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1yy026vvppwivx1j8gv"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qv21s0279vppwa5t0inh1",
@@ -41539,7 +43221,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv21w027dvppwcc3tvbt5"
             }
-          ]
+          ],
+          "seatingCapacity": "4/5 Seater"
         },
         {
           "id": "cmx9qv1je024jvppw2cdct46j",
@@ -41650,7 +43333,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1jl024nvppw9zkbbicl"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx986owd01l6vp7s124jea1w",
@@ -41848,7 +43532,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv1g30243vppwnfbo9a31"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -42003,7 +43688,8 @@
               "trim": "Standard",
               "generationId": "cmx9quv4g017yvppwg0116kx5"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wcfz00pwvpvs63bbkbwy",
@@ -42118,7 +43804,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvan0198vppw49oti29s"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9quvgl019wvppwl96zuoxu",
@@ -42187,7 +43874,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvgo01a0vppwyl1fyo3g"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx97wci700q8vpvszdi9k11x",
@@ -42344,7 +44032,8 @@
               "trim": "Standard",
               "generationId": "cmx9quv6i018cvppwibmi8agm"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx97s3nn00cuvppkbjkyz8eq",
@@ -42506,7 +44195,8 @@
               "trim": "Standard",
               "generationId": "cmx97s3nq00cyvppkeb98ag2j"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986kpz011uvp7sy9phqv92",
@@ -42665,7 +44355,8 @@
               "trim": "Standard",
               "generationId": "cmx9quv2e017ivppw9j9t8zyz"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx9quvel019ovppw4poxjj9z",
@@ -42734,7 +44425,8 @@
               "trim": "Standard",
               "generationId": "cmx9quven019svppwr5sntr3y"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wckd00qqvpvs2ttilqs8",
@@ -42835,7 +44527,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvco019ivppw6qelmu4n"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3q000dgvppkfoz8r4dn",
@@ -42992,7 +44685,8 @@
               "trim": "Standard",
               "generationId": "cmx9quv8l018svppwve5lgewq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -43143,7 +44837,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv61k02v6vppwjoe00lmy"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv64n02vkvppw4egoqn2g",
@@ -43282,7 +44977,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv64r02vovppwzzkou1g8"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv67j02w2vppwmam2qlj6",
@@ -43421,7 +45117,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv67n02w6vppwioqv5qog"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv6dg02x2vppwbdpdfx98",
@@ -43518,7 +45215,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6dk02x6vppwi4np1mfa"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv6ae02wkvppwk8p1xu01",
@@ -43658,7 +45356,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6ai02wovppwpaba3qx5"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -43723,7 +45422,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quzmd01tpvppwa89ivx1y",
@@ -43792,7 +45492,8 @@
               "trim": "Standard",
               "generationId": "cmx9quzmg01ttvppw7wv2sem8"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     },
@@ -43857,7 +45558,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quxhb01jkvppwpzg0j7k6",
@@ -43910,7 +45612,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986my201b2vp7s8idyiqlx",
@@ -44042,7 +45745,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxba01iuvppwpanbeuf7"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s45z00govppkxho298mn",
@@ -44200,7 +45904,8 @@
               "trim": "Standard",
               "generationId": "cmx97s46200gsvppkit45fzuv"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mpd01a8vp7swc7shyk2",
@@ -44289,7 +45994,8 @@
               "trim": "Standard",
               "generationId": "cmx9qux5d01icvppwcsjpwwxl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mrk01agvp7sdike4bxk",
@@ -44378,7 +46084,8 @@
               "trim": "Standard",
               "generationId": "cmx9qux7c01iivppwxb2ka4eu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mn901a2vp7sbngz0oe2",
@@ -44431,7 +46138,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mvx01auvp7sbn4j5znn",
@@ -44520,7 +46228,8 @@
               "trim": "Standard",
               "generationId": "cmx9qux9b01iovppw5clfec3s"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wdbu00vivpvsd7chcmyq",
@@ -44621,7 +46330,8 @@
               "trim": "Standard",
               "generationId": "cmx9quxfc01jevppwvu9daskp"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     },
@@ -44772,7 +46482,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5tw02tnvppwqo7771qt"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv5w302u1vppwtxr3vo9n",
@@ -44911,7 +46622,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5w702u5vppwru45k01u"
             }
-          ]
+          ],
+          "seatingCapacity": "2 Seater"
         },
         {
           "id": "cmx9qv5rk02t1vppwp9ph761m",
@@ -45050,7 +46762,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5rn02t5vppwxe2h63rq"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv5hs02rbvppwi38j379m",
@@ -45190,7 +46903,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5hv02rfvppwr07wjob0"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv5kj02rtvppw7jnym1c4",
@@ -45329,7 +47043,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5km02rxvppwb6foshq6"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv5n102sbvppw15b0yy59",
@@ -45398,7 +47113,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5n402sfvppwpmc02rw4"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv5pb02sjvppw969cc2t7",
@@ -45537,7 +47253,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5pe02snvppwadwwwwyj"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx9qv5yh02ujvppw1v6l08g9",
@@ -45676,7 +47393,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv5yk02unvppwqi7yez3m"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         }
       ]
     },
@@ -45777,7 +47495,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwuy01gfvppw2ezl4h83"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986m83018bvp7srqvc3yc6",
@@ -45915,7 +47634,8 @@
               "trim": "Standard",
               "generationId": "cmx9qux3a01hzvppwwrepf015"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quwqz01g1vppw5gtr6e96",
@@ -45968,7 +47688,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s41e00fpvppkktthu2jv",
@@ -46112,7 +47833,8 @@
               "trim": "Standard",
               "generationId": "cmx97s41i00ftvppkdboridcq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wd7a00ujvpvskxtu02nn",
@@ -46306,7 +48028,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwx001gnvppw1770fqbm"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mek018zvp7suur5d4un",
@@ -46393,7 +48116,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwsz01g9vppwzr0s04lz"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx986ma8018nvp7sa2seba6u",
@@ -46466,7 +48190,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986mce018tvp7svipyrm2w",
@@ -46539,7 +48264,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s43m00g5vppkhljq02ge",
@@ -46697,7 +48423,8 @@
               "trim": "Standard",
               "generationId": "cmx97s43q00g9vppkh5gsoclq"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     },
@@ -46848,7 +48575,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7rv033ivppw1fr5nxlw"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv7kp032avppw0ym74gle",
@@ -47006,7 +48734,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7ku032evppw5iag28or"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv7o6032uvppwlbdjezkc",
@@ -47163,7 +48892,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7ob0330vppw8x6y9p7t"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv7v3033wvppwzma0d4hh",
@@ -47246,7 +48976,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv7v70340vppwfyxx9qvq"
             }
-          ]
+          ],
+          "seatingCapacity": "4 Seater"
         }
       ]
     },
@@ -47312,7 +49043,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wcr400rnvpvsss8968lj",
@@ -47491,7 +49223,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvqu01bjvppwev38zvlw"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97s3sd00dzvppkheb5y7ve",
@@ -47634,7 +49367,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvsv01bxvppw4dbjuioy"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quvwu01clvppwktvdi1pf",
@@ -47703,7 +49437,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvwx01cpvppwkzu1k7ph"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986l5a0145vp7s0xrt462z",
@@ -47757,7 +49492,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986l2m013rvp7sx1cflyau",
@@ -47946,7 +49682,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvmo01apvppwrv4j7n4u"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986ld4014nvp7s3upfim83",
@@ -48063,7 +49800,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvkk01abvppwmu95pe50"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3um00efvppkeja4ccfd",
@@ -48192,7 +49930,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvuw01cbvppwd5c87zpu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wcta00s5vpvskzb0sdl4",
@@ -48389,7 +50128,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvot01b7vppw2xgyhise"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986lag014hvp7si7yvs89x",
@@ -48460,7 +50200,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -48654,7 +50395,8 @@
               "trim": "Standard",
               "generationId": "cmx9ququc00k3vppwk6tnv2ot"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986gsl00jnvp7sngu5nj3u",
@@ -48725,7 +50467,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986gwy00k1vp7sx9f2w457",
@@ -48798,7 +50541,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97waez00e9vpvsixigi13t",
@@ -48902,7 +50646,8 @@
               "trim": "Standard",
               "generationId": "cmx9qur4s00m7vppw96lsr7wa"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qur6q00mdvppwx8qbvw9l",
@@ -48985,7 +50730,8 @@
               "trim": "Standard",
               "generationId": "cmx9qur6s00mhvppwvgtdmzwj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx1z37nx0012vpn4rsrssbwc",
@@ -49145,7 +50891,8 @@
               "trim": "Standard",
               "generationId": "cmx97s2ur006hvppkst7t8x2l"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quras00n1vppwduehuz5x",
@@ -49214,7 +50961,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurav00n5vppwcvdsho3r"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986gz200k7vp7sz1uions9",
@@ -49301,7 +51049,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqjw00i1vppw6pzqzjfj"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx986gjz00izvp7sxk5tfhoi",
@@ -49374,7 +51123,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986gm500j5vp7szkmmhrl6",
@@ -49447,7 +51197,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986gqh00jhvp7s9nvwu451",
@@ -49520,7 +51271,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986goe00jbvp7srnkk6pg2",
@@ -49592,7 +51344,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "4 Seater"
         },
         {
           "id": "cmx1z37ng000svpn4bmy4tye9",
@@ -49774,7 +51527,8 @@
               "trim": "Standard",
               "generationId": "cmx97s2si005vvppktnvt3xfj"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qur2m00llvppw0j8zi0s6",
@@ -49932,7 +51686,8 @@
               "trim": "Standard",
               "generationId": "cmx9qur2p00lpvppwzs2pj8og"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s2x1006zvppk3bkikrme",
@@ -50077,7 +51832,8 @@
               "trim": "Standard",
               "generationId": "cmx97s2x50073vppkn2llmpza"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quqyi00kxvppwov6f9ev4",
@@ -50160,7 +51916,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqyk00l1vppw4i0itd71"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s2zf007fvppkkqb6t8cm",
@@ -50343,7 +52100,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurd000ndvppwlu87o0c4"
             }
-          ]
+          ],
+          "seatingCapacity": "6/7 Seater"
         },
         {
           "id": "cmx986ghw00itvp7s7vmdi6fz",
@@ -50396,7 +52154,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986gdp00ihvp7s1505hfw8",
@@ -50503,7 +52262,8 @@
               "trim": "Standard",
               "generationId": "cmx9qurfb00ntvppwz8pxihqf"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986gft00invp7slh6935hm",
@@ -50574,7 +52334,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7/9 Seater"
         },
         {
           "id": "cmx97wa7z00crvpvs1jkee9fg",
@@ -50773,7 +52534,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqlw00i9vppwfo8rol6g"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quqny00ipvppw1rl1wq82",
@@ -50884,7 +52646,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqo100itvppwp6f38biq"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97waab00d9vpvsld47gcn1",
@@ -51064,7 +52827,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqq200j5vppwj33hpvrz"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quqs700jlvppw51h1vzxg",
@@ -51189,7 +52953,8 @@
               "trim": "Standard",
               "generationId": "cmx9quqsa00jpvppwd9grcjm9"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986guo00jtvp7s71rkk7ne",
@@ -51278,7 +53043,8 @@
               "trim": "Standard",
               "generationId": "cmx986gur00jxvp7stvbo6bp8"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -51359,7 +53125,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6rt02yqvppwm0ps9qst"
             }
-          ]
+          ],
+          "seatingCapacity": "5/7 Seater"
         }
       ]
     },
@@ -51548,7 +53315,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutpe0104vppw67zkit35"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986j5f00ucvp7sszudadc4",
@@ -51637,7 +53405,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutnc00zwvppwzrcb6nea"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986j9o00uqvp7s406gh21c",
@@ -51726,7 +53495,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutrg010kvppw1we60x8c"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986jbt00uyvp7slxycopho",
@@ -51815,7 +53585,8 @@
               "trim": "Standard",
               "generationId": "cmx9quttg010qvppwm7tsmiwg"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3gl00b8vppkf076a98k",
@@ -51994,7 +53765,8 @@
               "trim": "Standard",
               "generationId": "cmx97s3gq00bevppkljlbyj67"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9qutl700zevppwoekae0jr",
@@ -52119,7 +53891,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutla00zivppwzn0upcbb"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx97wbsp00lqvpvsbsvfi3te",
@@ -52298,7 +54071,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutxf0114vppw6z880mk8"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wbx800mivpvsrfl5gobt",
@@ -52427,7 +54201,8 @@
               "trim": "Standard",
               "generationId": "cmx9quu7q012svppw8xlvlmw7"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986j7l00ukvp7sw1nxhk4s",
@@ -52500,7 +54275,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx97s3e900aqvppkif6wzjac",
@@ -52678,7 +54454,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutev00y6vppw1bvpdpq4"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx97wbnr00kyvpvsdka9t8mn",
@@ -52828,7 +54605,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutgy00ymvppwyrq404dj"
             }
-          ]
+          ],
+          "seatingCapacity": "7/8 Seater"
         },
         {
           "id": "cmx986jkq00wavp7s90vu9ygu",
@@ -52986,7 +54764,8 @@
               "trim": "Standard",
               "generationId": "cmx986jkt00wevp7s2sd3w5ba"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986j3c00u6vp7swy8gsijv",
@@ -53057,7 +54836,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "7/8/10 Seater"
         },
         {
           "id": "cmx9quu5n012evppwitpbtby1",
@@ -53155,7 +54935,8 @@
               "trim": "Standard",
               "generationId": "cmx9quu5q012ivppwdy3nwvub"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986jg500vgvp7se9tk2804",
@@ -53270,7 +55051,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutzl011mvppwxwr1cw51"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wbq200lcvpvs9yns0y5p",
@@ -53403,7 +55185,8 @@
               "trim": "Standard",
               "generationId": "cmx9quu1n011wvppwnjh70vg4"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wbv100m8vpvsyrd9ivce",
@@ -53506,7 +55289,8 @@
               "trim": "Standard",
               "generationId": "cmx9quu3q0128vppwj5zsdipl"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986jie00vsvp7shrd43ufg",
@@ -53663,7 +55447,8 @@
               "trim": "Standard",
               "generationId": "cmx9quubt013ivppwg1s8lela"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx986jdw00v6vp7sywd5yr92",
@@ -53764,7 +55549,8 @@
               "trim": "Standard",
               "generationId": "cmx9qutvf010wvppwqt785vbu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -53845,7 +55631,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6ur02yzvppwicttose2"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv6xe02z3vppwu3x1qpas",
@@ -53914,7 +55701,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv6xi02z7vppwht9refqs"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -54015,7 +55803,8 @@
               "trim": "Standard",
               "generationId": "cmx9quw2z01dgvppw45k2rro1"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quwl201fkvppwzh6jxguu",
@@ -54084,7 +55873,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwl501fovppw3d558mgv"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986lqb0164vp7svrm60ayv",
@@ -54157,7 +55947,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986lnp015yvp7s9tx3nrhr",
@@ -54229,7 +56020,8 @@
               "variants": []
             }
           ],
-          "years": []
+          "years": [],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986lsx016avp7sbqd7qjfi",
@@ -54346,7 +56138,8 @@
               "trim": "Standard",
               "generationId": "cmx9quvyx01cwvppwc6bai34x"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quw8u01dsvppw4blvwrcb",
@@ -54443,7 +56236,8 @@
               "trim": "Standard",
               "generationId": "cmx9quw8x01dwvppw0o65thzy"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3wv00euvppkc2lafsbj",
@@ -54586,7 +56380,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwh001ewvppwc76pvibk"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wd0300tavpvsved86tcx",
@@ -54745,7 +56540,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwaz01e6vppwpcujof4g"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9quwcx01eavppwetk9vijm",
@@ -54842,7 +56638,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwcz01eevppwhev4k8gq"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         },
         {
           "id": "cmx9quwey01emvppwgh057nx1",
@@ -54911,7 +56708,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwf101eqvppwzopy4haa"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986lvi016mvp7seg4woqal",
@@ -55028,7 +56826,8 @@
               "trim": "Standard",
               "generationId": "cmx9quw0x01d6vppw7t1aenld"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97s3z300favppkmg9cetde",
@@ -55157,7 +56956,8 @@
               "trim": "Standard",
               "generationId": "cmx9quwj301favppwfulaniha"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         }
       ]
     },
@@ -55266,7 +57066,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3y502h7vppwwl9v3nud"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv42y02hnvppw8xp16wu5",
@@ -55335,7 +57136,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv43102hrvppw9nnymdll"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx9qv40c02hfvppwpfvqpej5",
@@ -55404,7 +57206,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv40f02hjvppw931fg9mu"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986pxf01rovp7s1jew453d",
@@ -55536,7 +57339,8 @@
               "trim": "Standard",
               "generationId": "cmx986pxi01rsvp7s8q56b8nv"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986pzr01s2vp7syukmap6q",
@@ -55694,7 +57498,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3le02f3vppws9iowzbc"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx986q2p01skvp7snwnp7l84",
@@ -55853,7 +57658,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3o402fjvppwf9pul2kn"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wf17016kvpvs3djuu49b",
@@ -55982,7 +57788,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3vu02gtvppw1cjc1nex"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wf3e016yvpvswk408pu4",
@@ -56140,7 +57947,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3qp02fxvppw2xqv77z3"
             }
-          ]
+          ],
+          "seatingCapacity": "5 Seater"
         },
         {
           "id": "cmx97wf5s017gvpvs6o9yw4tz",
@@ -56298,7 +58106,8 @@
               "trim": "Standard",
               "generationId": "cmx9qv3t502gdvppwzyax0lkf"
             }
-          ]
+          ],
+          "seatingCapacity": "7 Seater"
         }
       ]
     }
